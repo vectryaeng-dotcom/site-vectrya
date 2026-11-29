@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-11-28T09:41:56.434Z",
+  "atualizadoEm": "2026-11-29T09:44:21.328Z",
   "setor": [
+    {
+      "titulo": "Carro elétrico usado: por que olhar só a quilometragem é um erro",
+      "link": "https://insideevs.uol.com.br/news/817063/o-que-olhar-eletrico-usado/",
+      "resumo": "Saúde da bateria, histórico de utilização e condições de garantia estão entre os principais pontos a verificar antes da compra",
+      "imagem": "https://cdn.motor1.com/images/mgl/vxoxbG/s3/renault-kwid-e-tech---avaliacao---externas-2.jpg",
+      "data": "2026-11-28T12:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "O elétrico mais vendido quase não perdeu valor na Fipe. O imposto ajudou mais que a confiança",
       "link": "https://eixos.com.br/transicao-energetica/o-eletrico-mais-vendido-quase-nao-perdeu-valor-na-fipe-o-imposto-ajudou-mais-que-a-confianca/",
@@ -126,15 +135,6 @@
       "data": "2026-11-24T12:53:48.000Z",
       "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Vaisala completa 90 anos, chega a São Paulo e amplia presença no Brasil e na América Latina com nova operação",
-      "link": "https://www.osetoreletrico.com.br/vaisala-completa-90-anos-chega-a-sao-paulo-e-amplia-presenca-no-brasil-e-na-america-latina-com-nova-operacao/",
-      "resumo": "Empresa finlandesa reforça expansão estratégica local e aposta em setores- chave para acelerar o crescimento na América Latina, como farmacêutico, data centers, alimentos e energia…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/11/VAISALA-INAUGURACAO-00027-1024x683.jpg",
-      "data": "2026-11-23T18:58:48.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
     }
   ],
   "newsletter": []
