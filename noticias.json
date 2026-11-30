@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-11-29T09:44:21.328Z",
+  "atualizadoEm": "2026-11-30T10:08:59.073Z",
   "setor": [
+    {
+      "titulo": "Aneel reorganiza superintendência de inovação e transição energética",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-reorganiza-superintendencia-de-inovacao-e-transicao-energetica/",
+      "resumo": "Portaria detalha atribuições de cinco áreas da STE, responsável por temas como eficiência energética, pesquisa e desenvolvimento e regulação da transição energética O post Aneel…",
+      "imagem": "https://uploads.eixos.com.br/2026/02/Diretoria-colegiada-da-Aneel-durante-a-2a-Reuniao-Extraordinaria-de-2026-em-13-de-fevereiro-de-2026-Foto-Giuliana-Vinci-Aneel.jpg",
+      "data": "2026-11-30T08:35:24.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Já dirigimos: novo Opel Corsa virou um esportivo elétrico de quase 300 cv",
+      "link": "https://insideevs.uol.com.br/reviews/817080/opel-corsa-gse-ja-dirigimos/",
+      "resumo": "Agora elétrico, hatch da Opel resgata a receita dos pequenos esportivos que fizeram sucesso nos anos 1990",
+      "imagem": "https://cdn.motor1.com/images/mgl/g42x0P/s3/opel-corsa-gse-2027-primera-prueba.jpg",
+      "data": "2026-11-29T12:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "Carro elétrico usado: por que olhar só a quilometragem é um erro",
       "link": "https://insideevs.uol.com.br/news/817063/o-que-olhar-eletrico-usado/",
@@ -92,15 +110,6 @@
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "IA intensifica ataques cibernéticos ao setor elétrico e empresas montam grupo de defesa no Brasil",
-      "link": "https://eixos.com.br/energia-eletrica/ia-intensifica-ataques-ciberneticos-ao-setor-eletrico-e-empresas-montam-grupo-de-defesa-no-brasil/",
-      "resumo": "Axia, Cemig, ISA e Itaipu compartilham alertas para identificar ofensivas em comum O post IA intensifica ataques cibernéticos ao setor elétrico e empresas montam grupo de defesa no…",
-      "imagem": "https://uploads.eixos.com.br/2026/11/Profissional-gesticulando-diante-de-monitores.png",
-      "data": "2026-11-27T12:00:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
       "titulo": "Avanço de renováveis desafia a operação do setor elétrico e pauta debates no XIX EDAO",
       "link": "https://www.osetoreletrico.com.br/avanco-de-renovaveis-desafia-a-operacao-do-setor-eletrico-e-pauta-debates-no-xix-edao/",
       "resumo": "Setor elétrico brasileiro busca integração tecnológica, uso de inteligência artificial e automação para garantir estabilidade da rede; evento foi descarbonizado pela AXIA Energia A…",
@@ -117,15 +126,6 @@
       "data": "2026-11-26T19:52:32.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Primeiras Impressões: Porsche 718 Boxster elétrico ainda é um Boxster de verdade?",
-      "link": "https://insideevs.uol.com.br/reviews/816676/porsche-718-boxter-eletrico-impressoes/",
-      "resumo": "Novo esportivo tem sete marchas artificiais, som inspirado no antigo GTS e direção tão precisa quanto a do 911",
-      "imagem": "https://cdn.motor1.com/images/mgl/BX1RE4/s3/porsche-718-boxster-ev-prototype-first-drive-review.jpg",
-      "data": "2026-11-25T12:01:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Teison e RJ Postos firmam parceria para ampliar recarga elétrica em postos de combustíveis",
