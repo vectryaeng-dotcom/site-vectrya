@@ -1,14 +1,95 @@
 {
-  "atualizadoEm": "2026-11-30T10:08:59.073Z",
+  "atualizadoEm": "2026-12-01T11:11:50.730Z",
   "setor": [
     {
-      "titulo": "Aneel reorganiza superintendência de inovação e transição energética",
-      "link": "https://eixos.com.br/energia-eletrica/aneel-reorganiza-superintendencia-de-inovacao-e-transicao-energetica/",
-      "resumo": "Portaria detalha atribuições de cinco áreas da STE, responsável por temas como eficiência energética, pesquisa e desenvolvimento e regulação da transição energética O post Aneel…",
-      "imagem": "https://uploads.eixos.com.br/2026/02/Diretoria-colegiada-da-Aneel-durante-a-2a-Reuniao-Extraordinaria-de-2026-em-13-de-fevereiro-de-2026-Foto-Giuliana-Vinci-Aneel.jpg",
-      "data": "2026-11-30T08:35:24.000Z",
+      "titulo": "TRF1 nega liminar da Abeeólica em recurso contra leilões de baterias",
+      "link": "https://megawhat.uol.com.br/leiloes/trf1-nega-liminar-da-abeeolica-em-recurso-contra-leiloes-de-baterias/",
+      "resumo": "Justiça O Tribunal Regional Federal da 1ª Região (TRF1) negou o pedido de liminar apresentado em recurso pela Associação Brasileira de Energia Eólica (Abeeólica) para suspender os…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/06/Justica-martelo-decisao-judicial_pexels-ekaterina-bolovtsova-6077447.jpg",
+      "data": "2026-12-01T10:45:07.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Medidas de alívio à crise energética na União Europeia favorecem combustíveis fósseis em detrimento da eletrificação",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/01/eu-crisis-relief-favors-fossil-fuels-over-electrification/",
+      "resumo": "A maior parte das medidas adotadas pelos governos europeus para amenizar a crise de preços dos combustíveis fósseis neste ano foi destinada à redução do custo dos derivados de…",
+      "imagem": "",
+      "data": "2026-12-01T10:32:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "ONS lança ferramenta para simular cortes de geração eólica e solar",
+      "link": "https://megawhat.uol.com.br/geracao/ons-lanca-ferramenta-para-simular-cortes-de-geracao-eolica-e-solar/",
+      "resumo": "Sala de operação do ONS O Operador Nacional do Sistema Elétrico (ONS) disponibilizou uma ferramenta em código aberto que permite aos agentes do setor elétrico realizar simulações…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/07/sala-de-operacao-do-ONS.jpg",
+      "data": "2026-12-01T10:30:00.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Capacidade de armazenamento em baterias nos EUA cresce 49%, com adição de 18,2 GW em 12 meses",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/01/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
+      "resumo": "A capacidade de armazenamento de energia em baterias de grande porte nos Estados Unidos atingiu 55,7 GW em setembro de 2026, alta de 48,6% em relação ao mesmo mês do ano anterior…",
+      "imagem": "",
+      "data": "2026-12-01T10:22:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Aneel e CVM querem ampliar cooperação contra abusos no mercado de energia",
+      "link": "https://megawhat.uol.com.br/regulacao/aneel-e-cvm-querem-ampliar-cooperacao-contra-abusos-no-mercado-de-energia/",
+      "resumo": "A Agência Nacional de Energia Elétrica (Aneel) e a Comissão de Valores Mobiliários (CVM) pretendem ampliar a cooperação entre os dois reguladores para acompanhar o desenvolvimento…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Aperto-de-maos-negocios-imagem-de-rawpixel.com-no-FreePik-MegaWhat-16.jpg",
+      "data": "2026-12-01T09:30:00.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Cemig avança em licitação de microrredes e quer levar baterias a mais municípios",
+      "link": "https://eixos.com.br/energia-eletrica/cemig-avanca-em-licitacao-de-microrredes-e-quer-levar-baterias-a-mais-municipios/",
+      "resumo": "Primeiro lote, com três sistemas, está em fase final de homologação, segundo gestora de inovação O post Cemig avança em licitação de microrredes e quer levar baterias a mais…",
+      "imagem": "",
+      "data": "2026-11-30T21:49:40.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Lei das Estatais trava investimentos em inovação, diz Celesc",
+      "link": "https://eixos.com.br/energia-eletrica/lei-das-estatais-trava-investimentos-em-inovacao-diz-celesc/",
+      "resumo": "Diretora de regulação afirma que o rito de contratação dificulta fechar contratos com startups O post Lei das Estatais trava investimentos em inovação, diz Celesc apareceu primeiro…",
+      "imagem": "https://uploads.eixos.com.br/2026/11/Funcionrios-da-Celesc.png",
+      "data": "2026-11-30T21:39:13.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Zanin nega liminar contra regra de custeio de leilão de baterias",
+      "link": "https://eixos.com.br/energia-eletrica/zanin-nega-liminar-contra-regra-de-custeio-de-leilao-de-baterias/",
+      "resumo": "Para o ministro do STF, os certames de quarta e sexta não comprometem uma decisão final contra a regra, porque a cobrança começa em agosto de 2028 e o rateio ainda pode mudar no…",
+      "imagem": "https://uploads.eixos.com.br/2025/05/Palacio-do-Supremo-Tribunal-Federal-com-a-estatua-Justica.jpg",
+      "data": "2026-11-30T19:38:18.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "A energia que o Brasil joga fora e o futuro que precisamos armazenar",
+      "link": "https://www.pv-magazine-brasil.com/2026/11/30/a-energia-que-o-brasil-joga-fora-e-o-futuro-que-precisamos-armazenar/",
+      "resumo": "Enquanto os cortes de geração influenciam o aumento do preço da energia e levam à desistência de projetos em desenvolvimento, o leilão de armazenamento em baterias pode ser parte…",
+      "imagem": "",
+      "data": "2026-11-30T15:59:07.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Nissan N7 e NX8 viram Primera e Arizon: conheça os novos eletrificados da marca para 2027",
+      "link": "https://insideevs.uol.com.br/news/817117/nissan-primera-arizon-eletricos-brasil/",
+      "resumo": "Sedã elétrico e SUV com extensor de autonomia serão vendidos na América Latina; modelos já foram flagrados em testes no Brasil",
+      "imagem": "https://cdn.motor1.com/images/mgl/ojEMQ2/s3/nissan-primera.jpg",
+      "data": "2026-11-30T13:52:22.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Já dirigimos: novo Opel Corsa virou um esportivo elétrico de quase 300 cv",
@@ -27,87 +108,6 @@
       "data": "2026-11-28T12:01:00.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "O elétrico mais vendido quase não perdeu valor na Fipe. O imposto ajudou mais que a confiança",
-      "link": "https://eixos.com.br/transicao-energetica/o-eletrico-mais-vendido-quase-nao-perdeu-valor-na-fipe-o-imposto-ajudou-mais-que-a-confianca/",
-      "resumo": "O BYD Dolphin Mini caiu 1% em um ano, contra 8,5% dos carros a combustão mais vendidos. Mas a média esconde modelos que perderam mais de 27%, e quem compra usado sabe disso…",
-      "imagem": "",
-      "data": "2026-11-28T09:00:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Brasil pode atrair mais de R$ 147 bi em investimentos na transmissão de energia, diz PDE 2036",
-      "link": "https://eixos.com.br/politica/brasil-pode-atrair-mais-de-r-147-bi-em-investimentos-na-transmissao-de-energia-diz-pde-2036/",
-      "resumo": "Projeção pessimista, que considera somente a implantação dos empreendimentos outorgados, tem investimento esperado de R$ 72,8 bilhões O post Brasil pode atrair mais de R$ 147 bi em…",
-      "imagem": "https://uploads.eixos.com.br/2026/08/Linhas-de-transmissao-de-energia-conectadas-a-hidreletrica-de-Itaipu-Foto-Caio-Coronel-Itaipu-Binacional-e1786397710128.webp",
-      "data": "2026-11-27T21:25:30.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Empresas recorrem à Aneel para evitar exclusão de projetos em leilões de baterias",
-      "link": "https://megawhat.uol.com.br/armazenamento/empresas-recorrem-a-aneel-para-evitar-exclusao-de-projetos-em-leiloes-de-baterias/",
-      "resumo": "Martelo de leilões/ Crédito: Bill Oxford Pelo menos três empresas acionaram a Agência Nacional de Energia Elétrica (Aneel) após enfrentarem dificuldades para concluir o aporte das…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Martelo_leilao_Photo-by-Bill-Oxford-on-Unsplash-38.jpg",
-      "data": "2026-11-27T20:27:31.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "ANP propõe flexibilizar conteúdo local para estimular contratações nacionais",
-      "link": "https://megawhat.uol.com.br/oleo-e-gas/anp-propoe-flexibilizar-conteudo-local-para-estimular-contratacoes-nacionais/",
-      "resumo": "FPSO Anna Nery A possibilidade de compensar obrigações de conteúdo local entre diferentes projetos de exploração e produção de petróleo e gás natural pode estimular a contratação…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/fpso_anna_nery_3.jpg",
-      "data": "2026-11-27T20:22:47.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Associação alerta para risco de ‘falsa chancela’ na abertura do mercado livre de energia",
-      "link": "https://megawhat.uol.com.br/mercado-livre/associacao-alerta-para-risco-de-falsa-chancela-na-abertura-do-mercado-livre-de-energia/",
-      "resumo": "Foto: Diego PH/Unsplash A Associação Nacional dos Consumidores de Energia (Anace) alertou a Câmara de Comercialização de Energia Elétrica (CCEE) sobre o risco de uma “falsa…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lampada-na-mao_Foto-de-Diego-PH-na-Unsplash-3.jpg",
-      "data": "2026-11-27T19:46:51.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Expansão da transmissão demandará R$ 127 bilhões em investimentos até 2036",
-      "link": "https://www.pv-magazine-brasil.com/2026/11/27/expansao-da-transmissao-demandara-r-127-bilhoes-em-investimentos-ate-2036/",
-      "resumo": "Caderno de Transmissão do PDE 2036 prevê uma expansão de 16% das linhas de transmissão e de 19% na capacidade de transformação. Também apresenta cenários para eletrointensivos no…",
-      "imagem": "",
-      "data": "2026-11-27T18:26:14.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Após vender 56 unidades desde o lançamento, Toyota bZ4X ganha um Mobi de desconto",
-      "link": "https://insideevs.uol.com.br/news/817055/toyota-eletrico-bonus-70-mil/",
-      "resumo": "SUV elétrico chegou ao Brasil em junho com lote de apenas 99 exemplares e agora sai por R$ 349.990",
-      "imagem": "https://cdn.motor1.com/images/mgl/Qe74P1/s3/toyota-lanca-o-bz4x-no-brasil.jpg",
-      "data": "2026-11-27T14:53:19.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "UFF inaugura usina solar de R$ 10 milhões para pesquisa em tecnologias fotovoltaicas no RJ",
-      "link": "https://www.pv-magazine-brasil.com/2026/11/27/uff-inaugura-usina-solar-de-r-10-milhoes-para-pesquisa-em-tecnologias-fotovoltaicas-no-rj/",
-      "resumo": "Instalada em Iguaba Grande, unidade deverá gerar até 1,5 GWh por ano, equivalente ao consumo médio de 400 residências, e permitirá comparar o desempenho de diferentes tecnologias…",
-      "imagem": "",
-      "data": "2026-11-27T14:16:55.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Intelbras aposta em recarga de veículos elétricos como fonte de receita para estabelecimentos comerciais",
-      "link": "https://www.pv-magazine-brasil.com/2026/11/27/intelbras-aposta-em-recarga-de-veiculos-eletricos-como-fonte-de-receita-para-estabelecimentos-comerciais/",
-      "resumo": "Carregador City Pro permite cobrança pelo serviço e gestão remota, enquanto ecossistema Vaga Verde integra soluções de recarga, energia solar, conectividade e segurança para…",
-      "imagem": "",
-      "data": "2026-11-27T14:14:30.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
     },
     {
       "titulo": "Avanço de renováveis desafia a operação do setor elétrico e pauta debates no XIX EDAO",
