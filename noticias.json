@@ -1,84 +1,93 @@
 {
-  "atualizadoEm": "2026-12-01T11:11:50.730Z",
+  "atualizadoEm": "2026-12-02T11:06:22.351Z",
   "setor": [
     {
-      "titulo": "TRF1 nega liminar da Abeeólica em recurso contra leilões de baterias",
-      "link": "https://megawhat.uol.com.br/leiloes/trf1-nega-liminar-da-abeeolica-em-recurso-contra-leiloes-de-baterias/",
-      "resumo": "Justiça O Tribunal Regional Federal da 1ª Região (TRF1) negou o pedido de liminar apresentado em recurso pela Associação Brasileira de Energia Eólica (Abeeólica) para suspender os…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/06/Justica-martelo-decisao-judicial_pexels-ekaterina-bolovtsova-6077447.jpg",
-      "data": "2026-12-01T10:45:07.000Z",
+      "titulo": "Brasil realiza hoje seu primeiro leilão de baterias; entenda como funciona",
+      "link": "https://megawhat.uol.com.br/leiloes/brasil-realiza-hoje-seu-primeiro-leilao-de-baterias-entenda-como-funciona/",
+      "resumo": "O governo realiza hoje, 2 de dezembro, e na sexta-feira, 4 de dezembro, os primeiros leilões de reserva de capacidade na forma de potência (LRCap) destinados exclusivamente à…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/bess_2400x1160.jpg",
+      "data": "2026-12-02T10:57:06.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Medidas de alívio à crise energética na União Europeia favorecem combustíveis fósseis em detrimento da eletrificação",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/01/eu-crisis-relief-favors-fossil-fuels-over-electrification/",
-      "resumo": "A maior parte das medidas adotadas pelos governos europeus para amenizar a crise de preços dos combustíveis fósseis neste ano foi destinada à redução do custo dos derivados de…",
+      "titulo": "Aneel regulamenta transição da reforma tributária para contratos e tarifas de energia",
+      "link": "https://eixos.com.br/energia/aneel-regulamenta-transicao-da-reforma-tributaria-para-contratos-e-tarifas-de-energia/",
+      "resumo": "Resoluções publicadas nesta quarta-feira (2/12) determinam o desconto de PIS/Cofins nos contratos regulados a partir de janeiro de 2027 e o repasse de créditos tributários aos…",
+      "imagem": "https://uploads.eixos.com.br/2026/09/Linhas-de-transmissao-de-eletricidade-de-alta-tensao-com-por-do-sol-e-ceu-alaranjado-ao-fundo-Foto-MonikaP-Pixabay.jpg",
+      "data": "2026-12-02T09:24:44.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "O preço do gás passou a depender da rota e da hora",
+      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/o-preco-do-gas-passou-a-depender-da-rota-e-da-hora/",
+      "resumo": "Em 2026, o mercado livre aprendeu que o preço de curto prazo não responde só a quanto gás existe, mas a por onde ele entra na malha e a que hora é consumido. Outubro deixou isso…",
+      "imagem": "https://uploads.eixos.com.br/2026/08/Complexo-Termeletrico-do-Parnaiba-da-Eneva-em-Santo-Antonio-dos-Lopes-MA-Foto-Saulo-Cruz-MME-1.jpg",
+      "data": "2026-12-02T09:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Cleitinho exige cortes na Cemig e na Gasmig: ‘Você tem carro? Não consegue vir com o seu?’",
+      "link": "https://eixos.com.br/politica/cleitinho-exige-cortes-na-cemig-e-na-gasmig-voce-tem-carro-nao-consegue-vir-com-o-seu/",
+      "resumo": "Governador eleito de Minas Gerais promete cortar carros de diretores e o restaurante da diretoria e estuda fundo com o lucro das estatais para infraestrutura O post Cleitinho exige…",
+      "imagem": "https://uploads.eixos.com.br/2025/04/Cleitinho-a-tribuna-do-Senado-durante-sessao-plenaria-para-discussao-e-votacao-de-propostas-em-23-de-abril-de-2025-Foto-Jefferson-Rudy-Agencia-Senado.jpg",
+      "data": "2026-12-01T21:34:50.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "EDP desiste do leilão de baterias em meio a impasse sobre rateio dos custos",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/edp-desiste-leilao-baterias-impasse-rateio-custos/",
+      "resumo": "João Brito Martins, CEO da EDP na América do Sul, participa do MegaCast Convida, da MegaWhat. A EDP não participará do primeiro leilão de reserva de capacidade na forma de potência…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/09/IMG_1992.heic",
+      "data": "2026-12-01T21:06:56.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Petrobras oferece ‘teto de Brent’ e retiradas flexíveis em novos contratos de gás",
+      "link": "https://megawhat.uol.com.br/oleo-e-gas/petrobras-oferece-teto-de-brent-e-retiradas-flexiveis-em-novos-contratos-de-gas/",
+      "resumo": "Funcionário da Petrobras em instalação de gás A Petrobras aprovou uma atualização em sua política comercial de venda de gás para distribuidoras e clientes livres não termelétricos…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Funcionario-Petrobras-Instalacao-de-gas-2.jpg",
+      "data": "2026-12-01T20:12:51.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Aneel retira Tarifa Hora Certa de pauta e RED pede revisão das regras para geração distribuída",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/01/aneel-retira-tarifa-hora-certa-de-pauta-e-red-pede-revisao-das-regras-para-geracao-distribuida/",
+      "resumo": "Simulações da área técnica da agência indicam que 65,5% dos consumidores com geração distribuída analisados teriam aumento na conta de luz em 2028, caso mantivessem seus hábitos de…",
       "imagem": "",
-      "data": "2026-12-01T10:32:00.000Z",
+      "data": "2026-12-01T18:45:59.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "ONS lança ferramenta para simular cortes de geração eólica e solar",
-      "link": "https://megawhat.uol.com.br/geracao/ons-lanca-ferramenta-para-simular-cortes-de-geracao-eolica-e-solar/",
-      "resumo": "Sala de operação do ONS O Operador Nacional do Sistema Elétrico (ONS) disponibilizou uma ferramenta em código aberto que permite aos agentes do setor elétrico realizar simulações…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/07/sala-de-operacao-do-ONS.jpg",
-      "data": "2026-12-01T10:30:00.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
+      "titulo": "BorgWarner vai produzir baterias LFP para ônibus em Piracicaba (SP) em 2027",
+      "link": "https://insideevs.uol.com.br/news/817388/borgwarner-montagem-baterias-lfp-brasil/",
+      "resumo": "Sistema escalável de 88 kWh a 440 kWh usa células blade e atende de híbridos a elétricos; produção começa no quarto trimestre de 2027",
+      "imagem": "https://cdn.motor1.com/images/mgl/g4OXB4/s3/sao-paulo-500-onibus-eletricos.jpg",
+      "data": "2026-12-01T14:48:46.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Capacidade de armazenamento em baterias nos EUA cresce 49%, com adição de 18,2 GW em 12 meses",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/01/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
-      "resumo": "A capacidade de armazenamento de energia em baterias de grande porte nos Estados Unidos atingiu 55,7 GW em setembro de 2026, alta de 48,6% em relação ao mesmo mês do ano anterior…",
+      "titulo": "Assaí instala BESS em cinco lojas na Bahia e no Pará",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/01/assai-instala-bess-em-cinco-lojas-na-bahia-e-no-para/",
+      "resumo": "Projeto desenvolvido em parceria com a Matrix Energia utiliza os sistemas para reduzir a demanda nos horários de ponta e reforçar a segurança energética das unidades. Desde março…",
       "imagem": "",
-      "data": "2026-12-01T10:22:00.000Z",
+      "data": "2026-12-01T12:32:04.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Aneel e CVM querem ampliar cooperação contra abusos no mercado de energia",
-      "link": "https://megawhat.uol.com.br/regulacao/aneel-e-cvm-querem-ampliar-cooperacao-contra-abusos-no-mercado-de-energia/",
-      "resumo": "A Agência Nacional de Energia Elétrica (Aneel) e a Comissão de Valores Mobiliários (CVM) pretendem ampliar a cooperação entre os dois reguladores para acompanhar o desenvolvimento…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Aperto-de-maos-negocios-imagem-de-rawpixel.com-no-FreePik-MegaWhat-16.jpg",
-      "data": "2026-12-01T09:30:00.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Cemig avança em licitação de microrredes e quer levar baterias a mais municípios",
-      "link": "https://eixos.com.br/energia-eletrica/cemig-avanca-em-licitacao-de-microrredes-e-quer-levar-baterias-a-mais-municipios/",
-      "resumo": "Primeiro lote, com três sistemas, está em fase final de homologação, segundo gestora de inovação O post Cemig avança em licitação de microrredes e quer levar baterias a mais…",
+      "titulo": "ONS disponibiliza simulador para estimar curtailment de geração solar e eólica",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/01/ons-disponibiliza-simulador-para-estimar-curtailment-de-geracao-solar-e-eolica/",
+      "resumo": "Ferramenta de código aberto permite realizar projeções horárias dos cortes de geração por subsistema e fonte, considerando cenários de demanda, geração renovável, micro e…",
       "imagem": "",
-      "data": "2026-11-30T21:49:40.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Lei das Estatais trava investimentos em inovação, diz Celesc",
-      "link": "https://eixos.com.br/energia-eletrica/lei-das-estatais-trava-investimentos-em-inovacao-diz-celesc/",
-      "resumo": "Diretora de regulação afirma que o rito de contratação dificulta fechar contratos com startups O post Lei das Estatais trava investimentos em inovação, diz Celesc apareceu primeiro…",
-      "imagem": "https://uploads.eixos.com.br/2026/11/Funcionrios-da-Celesc.png",
-      "data": "2026-11-30T21:39:13.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Zanin nega liminar contra regra de custeio de leilão de baterias",
-      "link": "https://eixos.com.br/energia-eletrica/zanin-nega-liminar-contra-regra-de-custeio-de-leilao-de-baterias/",
-      "resumo": "Para o ministro do STF, os certames de quarta e sexta não comprometem uma decisão final contra a regra, porque a cobrança começa em agosto de 2028 e o rateio ainda pode mudar no…",
-      "imagem": "https://uploads.eixos.com.br/2025/05/Palacio-do-Supremo-Tribunal-Federal-com-a-estatua-Justica.jpg",
-      "data": "2026-11-30T19:38:18.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "A energia que o Brasil joga fora e o futuro que precisamos armazenar",
-      "link": "https://www.pv-magazine-brasil.com/2026/11/30/a-energia-que-o-brasil-joga-fora-e-o-futuro-que-precisamos-armazenar/",
-      "resumo": "Enquanto os cortes de geração influenciam o aumento do preço da energia e levam à desistência de projetos em desenvolvimento, o leilão de armazenamento em baterias pode ser parte…",
-      "imagem": "",
-      "data": "2026-11-30T15:59:07.000Z",
+      "data": "2026-12-01T12:30:51.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
@@ -97,15 +106,6 @@
       "resumo": "Agora elétrico, hatch da Opel resgata a receita dos pequenos esportivos que fizeram sucesso nos anos 1990",
       "imagem": "https://cdn.motor1.com/images/mgl/g42x0P/s3/opel-corsa-gse-2027-primera-prueba.jpg",
       "data": "2026-11-29T12:01:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Carro elétrico usado: por que olhar só a quilometragem é um erro",
-      "link": "https://insideevs.uol.com.br/news/817063/o-que-olhar-eletrico-usado/",
-      "resumo": "Saúde da bateria, histórico de utilização e condições de garantia estão entre os principais pontos a verificar antes da compra",
-      "imagem": "https://cdn.motor1.com/images/mgl/vxoxbG/s3/renault-kwid-e-tech---avaliacao---externas-2.jpg",
-      "data": "2026-11-28T12:01:00.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
     },
