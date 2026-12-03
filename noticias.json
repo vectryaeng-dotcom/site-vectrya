@@ -1,68 +1,104 @@
 {
-  "atualizadoEm": "2026-12-02T11:06:22.351Z",
+  "atualizadoEm": "2026-12-03T11:14:55.627Z",
   "setor": [
     {
-      "titulo": "Brasil realiza hoje seu primeiro leilão de baterias; entenda como funciona",
-      "link": "https://megawhat.uol.com.br/leiloes/brasil-realiza-hoje-seu-primeiro-leilao-de-baterias-entenda-como-funciona/",
-      "resumo": "O governo realiza hoje, 2 de dezembro, e na sexta-feira, 4 de dezembro, os primeiros leilões de reserva de capacidade na forma de potência (LRCap) destinados exclusivamente à…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/bess_2400x1160.jpg",
-      "data": "2026-12-02T10:57:06.000Z",
+      "titulo": "Aneel pede extinção de ação sobre acesso à rede de data centers de R$ 15 bi",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/aneel-pede-extincao-de-acao-sobre-acesso-a-rede-de-data-centers-de-r-15-bi/",
+      "resumo": "Data Centers / Crédito: Freepik A Agência Nacional de Energia Elétrica (Aneel) solicitou à Justiça Federal a extinção, sem resolução do mérito, do mandado de segurança apresentado…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/04/Data-Center.-Credito-Freepik.jpg",
+      "data": "2026-12-03T11:00:00.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Aneel regulamenta transição da reforma tributária para contratos e tarifas de energia",
-      "link": "https://eixos.com.br/energia/aneel-regulamenta-transicao-da-reforma-tributaria-para-contratos-e-tarifas-de-energia/",
-      "resumo": "Resoluções publicadas nesta quarta-feira (2/12) determinam o desconto de PIS/Cofins nos contratos regulados a partir de janeiro de 2027 e o repasse de créditos tributários aos…",
-      "imagem": "https://uploads.eixos.com.br/2026/09/Linhas-de-transmissao-de-eletricidade-de-alta-tensao-com-por-do-sol-e-ceu-alaranjado-ao-fundo-Foto-MonikaP-Pixabay.jpg",
-      "data": "2026-12-02T09:24:44.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "O preço do gás passou a depender da rota e da hora",
-      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/o-preco-do-gas-passou-a-depender-da-rota-e-da-hora/",
-      "resumo": "Em 2026, o mercado livre aprendeu que o preço de curto prazo não responde só a quanto gás existe, mas a por onde ele entra na malha e a que hora é consumido. Outubro deixou isso…",
-      "imagem": "https://uploads.eixos.com.br/2026/08/Complexo-Termeletrico-do-Parnaiba-da-Eneva-em-Santo-Antonio-dos-Lopes-MA-Foto-Saulo-Cruz-MME-1.jpg",
-      "data": "2026-12-02T09:00:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Cleitinho exige cortes na Cemig e na Gasmig: ‘Você tem carro? Não consegue vir com o seu?’",
-      "link": "https://eixos.com.br/politica/cleitinho-exige-cortes-na-cemig-e-na-gasmig-voce-tem-carro-nao-consegue-vir-com-o-seu/",
-      "resumo": "Governador eleito de Minas Gerais promete cortar carros de diretores e o restaurante da diretoria e estuda fundo com o lucro das estatais para infraestrutura O post Cleitinho exige…",
-      "imagem": "https://uploads.eixos.com.br/2025/04/Cleitinho-a-tribuna-do-Senado-durante-sessao-plenaria-para-discussao-e-votacao-de-propostas-em-23-de-abril-de-2025-Foto-Jefferson-Rudy-Agencia-Senado.jpg",
-      "data": "2026-12-01T21:34:50.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "EDP desiste do leilão de baterias em meio a impasse sobre rateio dos custos",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/edp-desiste-leilao-baterias-impasse-rateio-custos/",
-      "resumo": "João Brito Martins, CEO da EDP na América do Sul, participa do MegaCast Convida, da MegaWhat. A EDP não participará do primeiro leilão de reserva de capacidade na forma de potência…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/09/IMG_1992.heic",
-      "data": "2026-12-01T21:06:56.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Petrobras oferece ‘teto de Brent’ e retiradas flexíveis em novos contratos de gás",
-      "link": "https://megawhat.uol.com.br/oleo-e-gas/petrobras-oferece-teto-de-brent-e-retiradas-flexiveis-em-novos-contratos-de-gas/",
-      "resumo": "Funcionário da Petrobras em instalação de gás A Petrobras aprovou uma atualização em sua política comercial de venda de gás para distribuidoras e clientes livres não termelétricos…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Funcionario-Petrobras-Instalacao-de-gas-2.jpg",
-      "data": "2026-12-01T20:12:51.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel retira Tarifa Hora Certa de pauta e RED pede revisão das regras para geração distribuída",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/01/aneel-retira-tarifa-hora-certa-de-pauta-e-red-pede-revisao-das-regras-para-geracao-distribuida/",
-      "resumo": "Simulações da área técnica da agência indicam que 65,5% dos consumidores com geração distribuída analisados teriam aumento na conta de luz em 2028, caso mantivessem seus hábitos de…",
+      "titulo": "Instalações solares globais se aproximam de 650 GW em 2026, enquanto tarifas de 15% nos EUA e normas chinesas remodelam a oferta",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/03/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply/",
+      "resumo": "Nova análise da Intertek CEA mostra como os limites às importações nos Estados Unidos, a desativação de fábricas de polissilício na China e os avanços na eficiência das células de…",
       "imagem": "",
-      "data": "2026-12-01T18:45:59.000Z",
+      "data": "2026-12-03T10:20:00.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Power Roll anuncia recorde mundial de eficiência de 12,5% para módulo solar de perovskita imprimível de 48,2 cm²",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/03/power-roll-claims-world-record-efficiency-of-12-5-for-48-2-cm2-printable-peroskvite-solar-module/",
+      "resumo": "A tecnologia solar de perovskita flexível da Power Roll utiliza uma arquitetura de contato traseiro com microcanais, livre de índio, desenvolvida para fabricação de baixo custo e…",
+      "imagem": "",
+      "data": "2026-12-03T10:00:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Primeiro leilão de baterias do Brasil contrata 2,17 GW, com deságio de 53,58%",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/02/primeiro-leilao-de-baterias-do-brasil-contrata-217-gw-com-desagio-de-5358/",
+      "resumo": "Bessin, Engie e EDF concentram mais da metade da potência contratada na concorrência, destinada a sistemas de armazenamento com conteúdo nacional. Associação aponta demanda…",
+      "imagem": "",
+      "data": "2026-12-03T00:44:31.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Baterias contratadas em leilão podem reduzir cortes de geração renovável",
+      "link": "https://megawhat.uol.com.br/noticias/baterias-contratadas-em-leilao-podem-reduzir-cortes-de-geracao-renovavel/",
+      "resumo": "LRCap baterias A contratação de 2,17 GW de disponibilidade de potência no primeiro leilão de baterias do Brasil deverá contribuir para a redução dos cortes de geração de energia…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/IMG_1128.JPG.jpeg",
+      "data": "2026-12-03T00:31:52.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Primeiro leilão confirma Nordeste como destino de baterias",
+      "link": "https://eixos.com.br/energia-eletrica/primeiro-leilao-confirma-nordeste-como-destino-de-baterias/",
+      "resumo": "Região ficou com 62% dos 2,2 GW contratados, e todos os 42 projetos nordestinos estavam ligados a pontos com bônus de localização. A Bahia lidera, com 600 MW. O post Primeiro…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/torres-eolicas-santa-luzia-caetite-bahia-2019.jpg",
+      "data": "2026-12-02T23:54:39.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
+      "link": "https://eixos.com.br/energia-eletrica/leilao-de-baterias-contrata-2-2-gw-com-desagio-medio-de-54/",
+      "resumo": "No primeiro leilão de armazenamento do país, 69 sistemas com conteúdo nacional venderam potência por 15 anos a partir de 2028. O Nordeste ficou com 62% do total. O post Leilão de…",
+      "imagem": "https://uploads.eixos.com.br/2026/01/Modulos-de-grande-porte-do-primeiro-projeto-de-armazenamento-de-energia-em-baterias-em-larga-escala-no-sistema-de-transmissao-brasileiro-operado-pela-ISA-Energia-Brasil-Foto-Divulgacao.webp",
+      "data": "2026-12-02T23:31:32.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Leilão de baterias contrata 2,17 GW e movimenta R$ 15 bi em investimentos",
+      "link": "https://megawhat.uol.com.br/armazenamento/leilao-de-baterias-contrata-217-gw-com-desagio-medio-de-5358/",
+      "resumo": "O primeiro leilão de reserva de capacidade na forma de potência (LRCap) destinado à contratação de baterias no Brasil negociou 2.172,6 megawatts (MW) de disponibilidade de potência…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/IMG_1072.jpg",
+      "data": "2026-12-02T23:20:30.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Relator amplia PL das Baterias e revê pontos da reforma do setor elétrico",
+      "link": "https://eixos.com.br/energia-eletrica/relator-amplia-pl-das-baterias-e-reve-pontos-da-reforma-do-setor-eletrico/",
+      "resumo": "Parecer de Danilo Forte tira dos geradores o custo dos leilões de baterias e inclui regras sobre cortes de geração, tarifas de transmissão e data centers O post Relator amplia PL…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-pl-3716.jpg",
+      "data": "2026-12-02T20:10:21.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "ANEEL aprova medidas para adequar segmentos do setor elétrico à Reforma Tributária",
+      "link": "https://www.osetoreletrico.com.br/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria/",
+      "resumo": "A diretoria da Agência Nacional de Energia Elétrica (ANEEL) aprovou nesta terça-feira (01/12), durante reunião pública ordinária, o resultado da consulta pública nº 38/2026, que…",
+      "imagem": "",
+      "data": "2026-12-02T19:51:30.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Chevrolet Joy EV será produzido no Brasil em 2027 para enfrentar BYD Dolphin",
+      "link": "https://insideevs.uol.com.br/news/817533/chevrolet-joy-eletrico-confirmado-2027/",
+      "resumo": "Novo elétrico da GM será fabricado no Ceará e terá origem em projeto chinês e pode ampliar a disputa por elétricos abaixo de R$ 150 mil",
+      "imagem": "https://cdn.motor1.com/images/mgl/JO6GxE/s3/chevrolet-joy-ev-2027.jpg",
+      "data": "2026-12-02T14:31:46.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "BorgWarner vai produzir baterias LFP para ônibus em Piracicaba (SP) em 2027",
@@ -74,38 +110,11 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Assaí instala BESS em cinco lojas na Bahia e no Pará",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/01/assai-instala-bess-em-cinco-lojas-na-bahia-e-no-para/",
-      "resumo": "Projeto desenvolvido em parceria com a Matrix Energia utiliza os sistemas para reduzir a demanda nos horários de ponta e reforçar a segurança energética das unidades. Desde março…",
-      "imagem": "",
-      "data": "2026-12-01T12:32:04.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "ONS disponibiliza simulador para estimar curtailment de geração solar e eólica",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/01/ons-disponibiliza-simulador-para-estimar-curtailment-de-geracao-solar-e-eolica/",
-      "resumo": "Ferramenta de código aberto permite realizar projeções horárias dos cortes de geração por subsistema e fonte, considerando cenários de demanda, geração renovável, micro e…",
-      "imagem": "",
-      "data": "2026-12-01T12:30:51.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "Nissan N7 e NX8 viram Primera e Arizon: conheça os novos eletrificados da marca para 2027",
       "link": "https://insideevs.uol.com.br/news/817117/nissan-primera-arizon-eletricos-brasil/",
       "resumo": "Sedã elétrico e SUV com extensor de autonomia serão vendidos na América Latina; modelos já foram flagrados em testes no Brasil",
       "imagem": "https://cdn.motor1.com/images/mgl/ojEMQ2/s3/nissan-primera.jpg",
       "data": "2026-11-30T13:52:22.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Já dirigimos: novo Opel Corsa virou um esportivo elétrico de quase 300 cv",
-      "link": "https://insideevs.uol.com.br/reviews/817080/opel-corsa-gse-ja-dirigimos/",
-      "resumo": "Agora elétrico, hatch da Opel resgata a receita dos pequenos esportivos que fizeram sucesso nos anos 1990",
-      "imagem": "https://cdn.motor1.com/images/mgl/g42x0P/s3/opel-corsa-gse-2027-primera-prueba.jpg",
-      "data": "2026-11-29T12:01:00.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
     },
@@ -126,15 +135,6 @@
       "data": "2026-11-26T19:52:32.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Teison e RJ Postos firmam parceria para ampliar recarga elétrica em postos de combustíveis",
-      "link": "https://abve.org.br/teison-brasil-e-rj-postos-firmam-parceria-para-ampliar-a-recarga-eletrica-em-postos-de-combustiveis-no-rio/?utm_source=rss&utm_medium=rss&utm_campaign=teison-brasil-e-rj-postos-firmam-parceria-para-ampliar-a-recarga-eletrica-em-postos-de-combustiveis-no-rio",
-      "resumo": "A Teison Brasil, especializada em soluções de recarga para veículos elétricos, firmou uma parceria com a RJ POSTOS, sindicato que representa os revendedores de combustíveis do…",
-      "imagem": "",
-      "data": "2026-11-24T12:53:48.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
