@@ -1,84 +1,129 @@
 {
-  "atualizadoEm": "2026-12-03T11:14:55.627Z",
+  "atualizadoEm": "2026-12-04T09:58:05.144Z",
   "setor": [
     {
-      "titulo": "Aneel pede extinção de ação sobre acesso à rede de data centers de R$ 15 bi",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/aneel-pede-extincao-de-acao-sobre-acesso-a-rede-de-data-centers-de-r-15-bi/",
-      "resumo": "Data Centers / Crédito: Freepik A Agência Nacional de Energia Elétrica (Aneel) solicitou à Justiça Federal a extinção, sem resolução do mérito, do mandado de segurança apresentado…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/04/Data-Center.-Credito-Freepik.jpg",
-      "data": "2026-12-03T11:00:00.000Z",
+      "titulo": "Área elétrica cresce 1,1% em 2026 e sustenta desempenho da indústria eletroeletrônica, indica Abinee",
+      "link": "https://www.osetoreletrico.com.br/area-eletrica-cresce-11-em-2026-e-sustenta-desempenho-da-industria-eletroeletronica-indica-abinee/",
+      "resumo": "Investimentos em transmissão e distribuição impulsionaram a produção de equipamentos elétricos, que também concentrou as contratações do setor A ampliação e a modernização da…",
+      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-7.png",
+      "data": "2026-12-04T00:44:39.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Quem está por trás da maior vencedora do leilão de baterias",
+      "link": "https://megawhat.uol.com.br/armazenamento/quem-esta-por-tras-da-maior-vencedora-do-leilao-de-baterias/",
+      "resumo": "A goiana Enerwatt foi a maior vencedora do primeiro leilão de baterias do Brasil, realizado nesta quarta-feira, 2 de dezembro, com a contratação de 540 MW de potência por meio de…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Simulacao-de-baterias-e-paineis-solares_foto_8minute-Solar-Energy-2.jpg",
+      "data": "2026-12-03T21:55:57.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Instalações solares globais se aproximam de 650 GW em 2026, enquanto tarifas de 15% nos EUA e normas chinesas remodelam a oferta",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/03/global-solar-nears-650-gw-in-2026-while-15-u-s-tariffs-and-china-energy-standards-reshape-supply/",
-      "resumo": "Nova análise da Intertek CEA mostra como os limites às importações nos Estados Unidos, a desativação de fábricas de polissilício na China e os avanços na eficiência das células de…",
+      "titulo": "Hyundai inaugura fábrica de elétricos em Ulsan e já produz o GV90",
+      "link": "https://insideevs.uol.com.br/news/817718/hyundai-nova-fabrica-eletricos-gv90/",
+      "resumo": "Primeiro novo complexo da Hyundai na Coreia em 30 anos recebeu R$ 11 bi e produz o SUV elétrico desde outubro",
+      "imagem": "https://cdn.motor1.com/images/mgl/Oo9XwY/s3/2027-genesis-gv90-exterior.jpg",
+      "data": "2026-12-03T21:18:43.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Associações criticam inclusão de pleitos das renováveis no PL das baterias",
+      "link": "https://megawhat.uol.com.br/politica-energetica/associacoes-criticam-inclusao-de-pleitos-das-renovaveis-no-pl-das-baterias/",
+      "resumo": "Deputado federal Danilo Forte (PP-CE) Sete associações do setor elétrico divulgaram posicionamento contrário a trechos do substitutivo apresentado pelo deputado Danilo Forte…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/11/Hfss6SCp-VE_Audiencia-Publica-O-desenvolvimento-sustentavel-na-cadeia-de-valor-da-Cajucultura-Brasileira.-Dep.-Danilo-Forte-UNIAO-CE_Vinicius-Loures_Camara.jpg",
+      "data": "2026-12-03T20:47:31.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "ANP autoriza térmica do LRCap a injetar gás na rede",
+      "link": "https://megawhat.uol.com.br/destaques-do-diario/anp-autoriza-termica-do-lrcap-a-injetar-gas-na-rede/",
+      "resumo": "Térmica a gás natural | Foto: Acervo Agência Brasil A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) autorizou a UTE Pilar Geração de Energia, do grupo Mercurio…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Termica-a-Gas-Natural-Acervo-Agencia-Brasil-EBD-7.jpg",
+      "data": "2026-12-03T20:40:39.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Mercado de armazenamento por baterias deve crescer 68% em 2027, diz Absolar",
+      "link": "https://eixos.com.br/transicao-energetica/mercado-de-armazenamento-por-baterias-deve-crescer-68-em-2027-diz-absolar/",
+      "resumo": "Já a instalação de novos projetos fotovoltaicos deve cair 34% em 2027 em relação a 2026 O post Mercado de armazenamento por baterias deve crescer 68% em 2027, diz Absolar apareceu…",
+      "imagem": "https://uploads.eixos.com.br/2025/02/Bateria-de-grande-porte-para-armazenamento-de-energia-gerada-por-paineis-solares-fotovoltaicos-Foto-Sabine-van-Erp_Pixabay.jpg",
+      "data": "2026-12-03T20:14:49.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Leilão de baterias com conteúdo local teve 63% da potência cadastrada habilitada",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/03/leilao-de-baterias-com-conteudo-local-teve-63-da-potencia-cadastrada-habilitada/",
+      "resumo": "Foram habilitados 165,2 GW de capacidade para a concorrência, que contratou 2,1 GW. O volume inicialmente cadastrado, de 261,4 GW, foi o maior da história. Segundo leilão será…",
       "imagem": "",
-      "data": "2026-12-03T10:20:00.000Z",
+      "data": "2026-12-03T19:16:10.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Power Roll anuncia recorde mundial de eficiência de 12,5% para módulo solar de perovskita imprimível de 48,2 cm²",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/03/power-roll-claims-world-record-efficiency-of-12-5-for-48-2-cm2-printable-peroskvite-solar-module/",
-      "resumo": "A tecnologia solar de perovskita flexível da Power Roll utiliza uma arquitetura de contato traseiro com microcanais, livre de índio, desenvolvida para fabricação de baixo custo e…",
+      "titulo": "Chevrolet confirma JOY EV como seu próximo elétrico nacional",
+      "link": "https://abve.org.br/chevrolet-confirma-joy-ev-como-seu-proximo-eletrico-nacional/?utm_source=rss&utm_medium=rss&utm_campaign=chevrolet-confirma-joy-ev-como-seu-proximo-eletrico-nacional",
+      "resumo": "A Chevrolet confirma o JOY EV como seu próximo elétrico nacional e dá mais um passo na ampliação de seu portfólio eletrificado na América do Sul. O modelo resgata um […] O post…",
+      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/JOY-EV-1024x768.jpg",
+      "data": "2026-12-03T19:14:54.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Leilão da ANEEL contrata 2,17 mil MW em baterias com deságio de 53,58% e economia estimada de R$ 33,57 bilhões",
+      "link": "https://www.osetoreletrico.com.br/leilao-da-aneel-contrata-217-mil-mw-em-baterias-com-desagio-de-5358-e-economia-estimada-de-r-3357-bilhoes/",
+      "resumo": "O primeiro leilão brasileiro de reserva de capacidade voltado à contratação de sistemas de armazenamento de energia em baterias negociou 2,17 mil megawatts (MW) de potência e…",
       "imagem": "",
-      "data": "2026-12-03T10:00:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
+      "data": "2026-12-03T17:06:08.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Coalizão do Redata pede fim da exigência de usinas novas no PL das Baterias",
+      "link": "https://eixos.com.br/energia-eletrica/coalizao-do-redata-pede-fim-da-exigencia-de-usinas-novas-no-pl-3716/",
+      "resumo": "Grupo quer tirar do parecer de Danilo Forte a regra que limita data centers e novos arranjos de autoprodução a energia de usinas novas. Exigência para a autoprodução já foi vetada…",
+      "imagem": "https://uploads.eixos.com.br/2026/11/servidor-com-as-luzes-acesas-em-data-center-foto-kewl-pixabay-1600.jpg",
+      "data": "2026-12-03T15:37:26.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "ABVE e Sindipeças apoiam estratégia comum pela indústria nacional e eletromobilidade",
+      "link": "https://abve.org.br/abve-e-sindipecas-apoiam-estrategia-comum-para-desenvolver-a-eletromobilidade-e-a-industria-nacional-de-componentes/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindipecas-apoiam-estrategia-comum-para-desenvolver-a-eletromobilidade-e-a-industria-nacional-de-componentes",
+      "resumo": "Em reunião em São Paulo no final de novembro, os presidentes da ABVE, Ricardo Bastos, e do Sindipeças, Cláudio Sahad, defenderam uma estratégia comum para assegurar que o…",
+      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/ABVE-foto-Sindipecas-nov26-Credito-Sindipecas-2-1024x808.jpg",
+      "data": "2026-12-03T14:51:31.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Primeiro leilão de baterias do Brasil contrata 2,17 GW, com deságio de 53,58%",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/02/primeiro-leilao-de-baterias-do-brasil-contrata-217-gw-com-desagio-de-5358/",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/03/primeiro-leilao-de-baterias-do-brasil-contrata-217-gw-com-desagio-de-5358/",
       "resumo": "Bessin, Engie e EDF concentram mais da metade da potência contratada na concorrência, destinada a sistemas de armazenamento com conteúdo nacional. Associação aponta demanda…",
       "imagem": "",
-      "data": "2026-12-03T00:44:31.000Z",
+      "data": "2026-12-03T12:44:00.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Baterias contratadas em leilão podem reduzir cortes de geração renovável",
-      "link": "https://megawhat.uol.com.br/noticias/baterias-contratadas-em-leilao-podem-reduzir-cortes-de-geracao-renovavel/",
-      "resumo": "LRCap baterias A contratação de 2,17 GW de disponibilidade de potência no primeiro leilão de baterias do Brasil deverá contribuir para a redução dos cortes de geração de energia…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/IMG_1128.JPG.jpeg",
-      "data": "2026-12-03T00:31:52.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
+      "titulo": "Mercado solar deve recuar 30% em 2027, enquanto armazenamento cresce quase 70%, projeta Absolar",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/03/mercado-solar-deve-recuar-30-em-2027-enquanto-armazenamento-cresce-quase-70-projeta-absolar/",
+      "resumo": "Brasil deverá adicionar quase 7 GW de capacidade fotovoltaica no próximo ano, apesar da retração da geração centralizada e distribuída; baterias devem movimentar R$ 3,1 bilhões em…",
+      "imagem": "",
+      "data": "2026-12-03T12:32:48.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
     },
     {
-      "titulo": "Primeiro leilão confirma Nordeste como destino de baterias",
-      "link": "https://eixos.com.br/energia-eletrica/primeiro-leilao-confirma-nordeste-como-destino-de-baterias/",
-      "resumo": "Região ficou com 62% dos 2,2 GW contratados, e todos os 42 projetos nordestinos estavam ligados a pontos com bônus de localização. A Bahia lidera, com 600 MW. O post Primeiro…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/torres-eolicas-santa-luzia-caetite-bahia-2019.jpg",
-      "data": "2026-12-02T23:54:39.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Leilão de baterias contrata 2,2 GW com deságio médio de 54%",
-      "link": "https://eixos.com.br/energia-eletrica/leilao-de-baterias-contrata-2-2-gw-com-desagio-medio-de-54/",
-      "resumo": "No primeiro leilão de armazenamento do país, 69 sistemas com conteúdo nacional venderam potência por 15 anos a partir de 2028. O Nordeste ficou com 62% do total. O post Leilão de…",
-      "imagem": "https://uploads.eixos.com.br/2026/01/Modulos-de-grande-porte-do-primeiro-projeto-de-armazenamento-de-energia-em-baterias-em-larga-escala-no-sistema-de-transmissao-brasileiro-operado-pela-ISA-Energia-Brasil-Foto-Divulgacao.webp",
-      "data": "2026-12-02T23:31:32.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Leilão de baterias contrata 2,17 GW e movimenta R$ 15 bi em investimentos",
-      "link": "https://megawhat.uol.com.br/armazenamento/leilao-de-baterias-contrata-217-gw-com-desagio-medio-de-5358/",
-      "resumo": "O primeiro leilão de reserva de capacidade na forma de potência (LRCap) destinado à contratação de baterias no Brasil negociou 2.172,6 megawatts (MW) de disponibilidade de potência…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/IMG_1072.jpg",
-      "data": "2026-12-02T23:20:30.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Relator amplia PL das Baterias e revê pontos da reforma do setor elétrico",
-      "link": "https://eixos.com.br/energia-eletrica/relator-amplia-pl-das-baterias-e-reve-pontos-da-reforma-do-setor-eletrico/",
-      "resumo": "Parecer de Danilo Forte tira dos geradores o custo dos leilões de baterias e inclui regras sobre cortes de geração, tarifas de transmissão e data centers O post Relator amplia PL…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-pl-3716.jpg",
-      "data": "2026-12-02T20:10:21.000Z",
+      "titulo": "Primeiro leilão de baterias contrata 2,2 GW, mas disputa sobre custos continua",
+      "link": "https://eixos.com.br/newsletters/comece-seu-dia/primeiro-leilao-de-baterias-contrata-22-gw-mas-disputa-sobre-custos-continua/",
+      "resumo": "Certame teve deságio médio de 53,6% e concentração no Nordeste; parecer na Câmara propõe transferir a conta aos consumidores O post Primeiro leilão de baterias contrata 2,2 GW, mas…",
+      "imagem": "https://uploads.eixos.com.br/2025/01/20240119af99d5e1fca74240ac61bf0fdf73aa46_XxjwshE007011_20240119_CBMFN0A001.jpg",
+      "data": "2026-12-03T10:17:54.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -88,51 +133,6 @@
       "resumo": "A diretoria da Agência Nacional de Energia Elétrica (ANEEL) aprovou nesta terça-feira (01/12), durante reunião pública ordinária, o resultado da consulta pública nº 38/2026, que…",
       "imagem": "",
       "data": "2026-12-02T19:51:30.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Chevrolet Joy EV será produzido no Brasil em 2027 para enfrentar BYD Dolphin",
-      "link": "https://insideevs.uol.com.br/news/817533/chevrolet-joy-eletrico-confirmado-2027/",
-      "resumo": "Novo elétrico da GM será fabricado no Ceará e terá origem em projeto chinês e pode ampliar a disputa por elétricos abaixo de R$ 150 mil",
-      "imagem": "https://cdn.motor1.com/images/mgl/JO6GxE/s3/chevrolet-joy-ev-2027.jpg",
-      "data": "2026-12-02T14:31:46.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "BorgWarner vai produzir baterias LFP para ônibus em Piracicaba (SP) em 2027",
-      "link": "https://insideevs.uol.com.br/news/817388/borgwarner-montagem-baterias-lfp-brasil/",
-      "resumo": "Sistema escalável de 88 kWh a 440 kWh usa células blade e atende de híbridos a elétricos; produção começa no quarto trimestre de 2027",
-      "imagem": "https://cdn.motor1.com/images/mgl/g4OXB4/s3/sao-paulo-500-onibus-eletricos.jpg",
-      "data": "2026-12-01T14:48:46.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Nissan N7 e NX8 viram Primera e Arizon: conheça os novos eletrificados da marca para 2027",
-      "link": "https://insideevs.uol.com.br/news/817117/nissan-primera-arizon-eletricos-brasil/",
-      "resumo": "Sedã elétrico e SUV com extensor de autonomia serão vendidos na América Latina; modelos já foram flagrados em testes no Brasil",
-      "imagem": "https://cdn.motor1.com/images/mgl/ojEMQ2/s3/nissan-primera.jpg",
-      "data": "2026-11-30T13:52:22.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Avanço de renováveis desafia a operação do setor elétrico e pauta debates no XIX EDAO",
-      "link": "https://www.osetoreletrico.com.br/avanco-de-renovaveis-desafia-a-operacao-do-setor-eletrico-e-pauta-debates-no-xix-edao/",
-      "resumo": "Setor elétrico brasileiro busca integração tecnológica, uso de inteligência artificial e automação para garantir estabilidade da rede; evento foi descarbonizado pela AXIA Energia A…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/11/Antonio-Varejao-XIX-EDAO-1024x682.jpeg",
-      "data": "2026-11-26T19:58:47.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Congresso Brasileiro de Eficiência Energética debate inovação, políticas públicas e futuro do setor",
-      "link": "https://www.osetoreletrico.com.br/congresso-brasileiro-de-eficiencia-energetica-debate-inovacao-politicas-publicas-e-futuro-do-setor/",
-      "resumo": "COBEE 2026 reuniu mais de 300 participantes no CREA-SP e reforçou papel da eficiência energética como instrumento para desenvolvimento econômico, segurança energética e…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/11/f5cdec6c963814b34bb25400_22-COBEE-AUDITORIO-CREA-CASAL-ABOOTHY-FOTO-E-FILME-242-1024x683.jpg",
-      "data": "2026-11-26T19:52:32.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
     }
