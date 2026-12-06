@@ -1,6 +1,24 @@
 {
-  "atualizadoEm": "2026-12-05T09:44:24.974Z",
+  "atualizadoEm": "2026-12-06T09:44:02.435Z",
   "setor": [
+    {
+      "titulo": "BMW i3 x Mercedes-Benz Classe C EV: qual alemão tem o melhor conjunto elétrico?",
+      "link": "https://insideevs.uol.com.br/news/817395/compara-ficha-tecnica-i3-classec/",
+      "resumo": "BMW leva vantagem em autonomia e recarga, enquanto Mercedes-Benz entrega mais potência e espaço para bagagens",
+      "imagem": "https://cdn.motor1.com/images/mgl/zx0rn6/s3/bmw-i3-vs-mercedes-classe-c-ev.jpg",
+      "data": "2026-12-05T12:00:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Crescimento dos data centers pressiona infraestrutura elétrica e expõe desafios regulatórios no Brasil, avaliam especialistas no CDEC 2026",
+      "link": "https://www.osetoreletrico.com.br/crescimento-dos-data-centers-pressiona-infraestrutura-eletrica-e-expoe-desafios-regulatorios-no-brasil-avaliam-especialistas-no-cdec-2026/",
+      "resumo": "Debates do congresso destacaram o descompasso entre os prazos de implantação dos empreendimentos e a expansão da transmissão, além da necessidade de avançar na regulamentação e na…",
+      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-8-1024x512.png",
+      "data": "2026-12-05T11:03:00.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
     {
       "titulo": "Bessin, EDF e Engie lideram contratação nos primeiros leilões de baterias do Brasil",
       "link": "https://www.pv-magazine-brasil.com/2026/12/04/bessin-edf-e-engie-lideram-contratacao-nos-primeiros-leiloes-de-baterias-do-brasil/",
@@ -115,24 +133,6 @@
       "resumo": "Mesmo após muito tempo de uso, elétricos preservam boa parte da autonomia original, aponta pesquisa",
       "imagem": "https://cdn.motor1.com/images/mgl/y2ljpq/s3/byd-dolphin-se-2027.jpg",
       "data": "2026-12-04T13:26:38.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Área elétrica cresce 1,1% em 2026 e sustenta desempenho da indústria eletroeletrônica, indica Abinee",
-      "link": "https://www.osetoreletrico.com.br/area-eletrica-cresce-11-em-2026-e-sustenta-desempenho-da-industria-eletroeletronica-indica-abinee/",
-      "resumo": "Investimentos em transmissão e distribuição impulsionaram a produção de equipamentos elétricos, que também concentrou as contratações do setor A ampliação e a modernização da…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-7.png",
-      "data": "2026-12-04T00:44:39.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Hyundai inaugura fábrica de elétricos em Ulsan e já produz o GV90",
-      "link": "https://insideevs.uol.com.br/news/817718/hyundai-nova-fabrica-eletricos-gv90/",
-      "resumo": "Primeiro novo complexo da Hyundai na Coreia em 30 anos recebeu R$ 11 bi e produz o SUV elétrico desde outubro",
-      "imagem": "https://cdn.motor1.com/images/mgl/Oo9XwY/s3/2027-genesis-gv90-exterior.jpg",
-      "data": "2026-12-03T21:18:43.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
     }
