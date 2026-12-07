@@ -1,6 +1,33 @@
 {
-  "atualizadoEm": "2026-12-06T09:44:02.435Z",
+  "atualizadoEm": "2026-12-07T10:05:04.591Z",
   "setor": [
+    {
+      "titulo": "Governo sanciona lei que regula compartilhamento de postes entre distribuidoras e teles",
+      "link": "https://eixos.com.br/energia/governo-sanciona-lei-que-regula-compartilhamento-de-postes-entre-distribuidoras-e-teles/",
+      "resumo": "Regras preveem prazo de cinco anos para regularização de redes clandestinas, permitem cessão comercial da infraestrutura a terceiros e vedam subsídio cruzado entre os setores O…",
+      "imagem": "https://uploads.eixos.com.br/2026/01/Postes-de-rede-eletrica-proximo-ao-Colegio-Militar-de-Brasilia-no-bairo-da-Asa-Norte-Foto-Marcello-Casal-Jr_Agencia-Brasil.jpg",
+      "data": "2026-12-07T09:02:10.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Europa paga a conta da pressa energética",
+      "link": "https://eixos.com.br/energia-eletrica/europa-paga-a-conta-da-pressa-energetica/",
+      "resumo": "Fechamento acelerado de térmicas e dependência de gás importado deixam o sistema elétrico vulnerável em períodos de baixa solar e vento, elevando tarifas e expondo famílias…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/Fernando-Luiz-Zancan-presidente-da-Associacao-Brasileira-do-Carbono-Sustentavel-%E2%80%93-ABCS-Foto-Divulgacao.png",
+      "data": "2026-12-07T09:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Lucid Gravity roda mais de 1.000 km com uma carga e bate recorde mundial",
+      "link": "https://insideevs.uol.com.br/news/817724/suv-lucid-gravity-recorde-mundial/",
+      "resumo": "SUV elétrico percorreu 1.002 km em quase 30 horas e supera a marca anterior que era do Polestar 3",
+      "imagem": "https://cdn.motor1.com/images/mgl/VzbjkG/s3/lucid-gravity-grand-touring-range-record.jpg",
+      "data": "2026-12-06T12:00:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "BMW i3 x Mercedes-Benz Classe C EV: qual alemão tem o melhor conjunto elétrico?",
       "link": "https://insideevs.uol.com.br/news/817395/compara-ficha-tecnica-i3-classec/",
@@ -34,24 +61,6 @@
       "resumo": "Cerca de 90% da capacidade instalada corresponderá a fontes renováveis, sendo 47% composta por fontes renováveis não controláveis O post Capacidade instalada do SIN deve chegar a…",
       "imagem": "https://uploads.eixos.com.br/2026/07/Modulos-instalados-na-Usina-Fotovoltaica-de-Alto-Rodrigues-no-Rio-Grande-do-Norte-Foto-Luiz-Fernando-Almeida-Fontenele_Agencia-Petrobras-e1785358202215.jpg",
       "data": "2026-12-04T21:09:47.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Lula e Aillana se encontram 1ª vez e concordam em fechar acordo sobre tarifas de Itaipu",
-      "link": "https://eixos.com.br/politica/lula-e-aillana-se-encontram-1a-vez-e-concordam-em-fechar-acordo-sobre-tarifas-de-itaipu/",
-      "resumo": "Lula e o presidente paraguaio, Pedro Aillana, concordaram em priorizar a conclusão do Anexo C do Tratado de Itaipu em reunião nesta sexta O post Lula e Aillana se encontram 1ª vez…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/55689689123_fa73a80f22_o.jpg",
-      "data": "2026-12-04T21:05:32.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "EnerWatt, EDF e Engie lideram os leilões de baterias da semana",
-      "link": "https://eixos.com.br/energia-eletrica/projetos-bessin-levam-um-quarto-do-leilao-de-baterias/",
-      "resumo": "Os três grupos ficaram com 41% dos 3 GW contratados na semana. A CPFL confirmou projeto de 90 MW, o único do Sul. O post EnerWatt, EDF e Engie lideram os leilões de baterias da…",
-      "imagem": "https://uploads.eixos.com.br/2026/06/WhatsApp-Image-2026-06-15-at-15.09.09-1-e1781625596228.jpeg",
-      "data": "2026-12-04T20:45:54.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -126,15 +135,6 @@
       "data": "2026-12-04T14:58:58.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Estudo mostra quanta autonomia um carro elétrico usado perde após 7 anos",
-      "link": "https://insideevs.uol.com.br/news/817720/autonomia-carro-eletrico-degrada%C3%A7%C3%A3o-bateria/",
-      "resumo": "Mesmo após muito tempo de uso, elétricos preservam boa parte da autonomia original, aponta pesquisa",
-      "imagem": "https://cdn.motor1.com/images/mgl/y2ljpq/s3/byd-dolphin-se-2027.jpg",
-      "data": "2026-12-04T13:26:38.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
