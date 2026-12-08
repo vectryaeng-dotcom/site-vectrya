@@ -1,6 +1,96 @@
 {
-  "atualizadoEm": "2026-12-07T10:05:04.591Z",
+  "atualizadoEm": "2026-12-08T09:58:28.113Z",
   "setor": [
+    {
+      "titulo": "Consumidor com ‘gato solar’ pode perder descontos na conta de luz",
+      "link": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/consumidor-com-gato-solar-pode-perder-descontos-na-conta-de-luz/",
+      "resumo": "A Agência Nacional de Energia Elétrica (Aneel) deve apertar as regras para combater o chamado “gato solar”, prática de instalar mais painéis solares ou ampliar a capacidade de…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Painel-Solar-Fotovoltaico-Microgeracao-GD-MicroGD-Foto-Divulgacao-SunVolt-12.jpg",
+      "data": "2026-12-07T21:18:18.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "J&F quer transferir térmica para o Rio após erros no leilão de março",
+      "link": "https://megawhat.uol.com.br/geracao/termica/jf-quer-transferir-termica-para-o-rio-apos-erros-no-leilao-de-marco/",
+      "resumo": "UTE Santa Cruz foi uma das vencedoras do certame. A J&F apresentou à Agência Nacional de Energia Elétrica (Aneel) uma proposta que pode solucionar dois problemas ligados ao leilão…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/UTE-Santa-Cruz-1-3.jpg",
+      "data": "2026-12-07T20:49:48.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Indústria brasileira de iluminação projeta US$ 2 milhões em negócios no Canadá e amplia ações de exportação",
+      "link": "https://www.osetoreletrico.com.br/industria-brasileira-de-iluminacao-projeta-us-2-milhoes-em-negocios-no-canada-e-amplia-acoes-de-exportacao/",
+      "resumo": "A indústria brasileira de iluminação projeta mais de US$ 2 milhões em novos negócios a partir de uma missão comercial realizada em Toronto, no Canadá, entre os dias 16 e 19 de…",
+      "imagem": "",
+      "data": "2026-12-07T19:55:18.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Falhas na segurança de barragens em três estados geram multas de quase R$ 1 milhão",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/falha-na-seguranca-de-barragens-em-tres-estados-gera-multas-de-quase-r-1-milhao/",
+      "resumo": "Cédulas de dinheiro. Foto: Marcos Santos/USP A Agência Nacional de Energia Elétrica (Aneel) manteve quatro multas aplicadas à Celesc Geração, à Bahia PCH I e à Central Hidrelétrica…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Cedulas-de-dinheiro-Real4-Foto-Marcos-Santos-USP-Imagens-CC-44.jpg",
+      "data": "2026-12-07T19:49:22.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "EPE e ONS publicam documentos com metodologia, critérios e instruções para a 1ª Temporada de Acesso de 2027",
+      "link": "https://www.osetoreletrico.com.br/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1a-temporada-de-acesso-de-2027/",
+      "resumo": "Documentos orientam a avaliação da capacidade remanescente do SIN e o cadastramento de empreendimentos PNASTA Empresa de Pesquisa Energética (EPE) e o Operador Nacional do Sistema…",
+      "imagem": "",
+      "data": "2026-12-07T19:42:00.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Prysmian desenvolve soluções específicas para aplicações em sistemas BESS",
+      "link": "https://www.osetoreletrico.com.br/prysmian-desenvolve-solucoes-especificas-para-aplicacoes-em-sistemas-bess/",
+      "resumo": "A expansão dos sistemas de armazenamento de energia em baterias (BESS, na sigla em inglês) tem ampliado a demanda por componentes e soluções elétricas adequados às características…",
+      "imagem": "",
+      "data": "2026-12-07T19:41:19.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Brasil e China renovam acordo de cooperação para indústria solar por mais cinco anos",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/07/brasil-e-china-renovam-acordo-de-cooperacao-para-industria-solar-por-mais-cinco-anos/",
+      "resumo": "Entendimento entre Absolar, CPIA e CIETC dá continuidade à parceria iniciada em 2023, com foco em desenvolvimento sustentável, inovação e cooperação industrial. Encontro em São…",
+      "imagem": "",
+      "data": "2026-12-07T19:08:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Elera usa drones e IA para automatizar monitoramento de usinas solares",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/07/elera-usa-drones-e-ia-para-automatizar-monitoramento-de-usinas-solares/",
+      "resumo": "Com investimento de R$ 1,7 milhão, projeto de P&D alcançou 98% de assertividade na detecção de falhas e já inspecionou mais de 5 milhões de módulos fotovoltaicos. A internalização…",
+      "imagem": "",
+      "data": "2026-12-07T18:40:34.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "China reduz novas instalações solares em 53,9% e indústria prioriza criação de valor",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/07/china-reduz-novas-instalacoes-solares-em-539-e-industria-prioriza-criacao-de-valor/",
+      "resumo": "Dados dos três primeiros trimestres de 2026 mostram desaceleração das adições fotovoltaicas e retração na produção de módulos. Para Ru Jialin, diretor de Relações Internacionais da…",
+      "imagem": "",
+      "data": "2026-12-07T13:22:56.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "PL das baterias pode gerar R$ 47 bilhões em custos extras na conta de luz até 2030, diz Abrace",
+      "link": "https://eixos.com.br/politica/pl-das-baterias-pode-gerar-r-47-bilhoes-em-custos-extras-na-conta-de-luz-ate-2030-diz-abrace/",
+      "resumo": "Associação de grandes consumidores estima despesa adicional com ressarcimento de cortes de geração e sistemas de armazenamento, além de risco para valores destinados à modicidade…",
+      "imagem": "https://uploads.eixos.com.br/2025/01/Consumidora-segura-conta-de-luz-da-Celesc-distribuidora-de-Santa-Catarina-Foto-Julio-Cavalheiro_Celesc.png",
+      "data": "2026-12-07T12:57:40.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
     {
       "titulo": "Governo sanciona lei que regula compartilhamento de postes entre distribuidoras e teles",
       "link": "https://eixos.com.br/energia/governo-sanciona-lei-que-regula-compartilhamento-de-postes-entre-distribuidoras-e-teles/",
@@ -38,87 +128,6 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Crescimento dos data centers pressiona infraestrutura elétrica e expõe desafios regulatórios no Brasil, avaliam especialistas no CDEC 2026",
-      "link": "https://www.osetoreletrico.com.br/crescimento-dos-data-centers-pressiona-infraestrutura-eletrica-e-expoe-desafios-regulatorios-no-brasil-avaliam-especialistas-no-cdec-2026/",
-      "resumo": "Debates do congresso destacaram o descompasso entre os prazos de implantação dos empreendimentos e a expansão da transmissão, além da necessidade de avançar na regulamentação e na…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-8-1024x512.png",
-      "data": "2026-12-05T11:03:00.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Bessin, EDF e Engie lideram contratação nos primeiros leilões de baterias do Brasil",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/04/bessin-edf-e-engie-lideram-contratacao-nos-primeiros-leiloes-de-baterias-do-brasil/",
-      "resumo": "Vinte grupos empresariais conquistaram contratos nas duas concorrências, que somaram 3 GW de disponibilidade de potência e R$ 20 bilhões em investimentos previstos. Os cinco…",
-      "imagem": "",
-      "data": "2026-12-04T22:06:48.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Capacidade instalada do SIN deve chegar a 370 GW em 2036 e demandará flexibilidade, diz PDE",
-      "link": "https://eixos.com.br/energia-eletrica/capacidade-instalada-do-sin-deve-chegar-a-370-gw-em-2036-e-demandara-flexibilidade-diz-pde/",
-      "resumo": "Cerca de 90% da capacidade instalada corresponderá a fontes renováveis, sendo 47% composta por fontes renováveis não controláveis O post Capacidade instalada do SIN deve chegar a…",
-      "imagem": "https://uploads.eixos.com.br/2026/07/Modulos-instalados-na-Usina-Fotovoltaica-de-Alto-Rodrigues-no-Rio-Grande-do-Norte-Foto-Luiz-Fernando-Almeida-Fontenele_Agencia-Petrobras-e1785358202215.jpg",
-      "data": "2026-12-04T21:09:47.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Leilões contratam 3 GW de disponibilidade de baterias e confirmam competitividade do conteúdo local",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/04/leiloes-contratam-3-gw-de-disponibilidade-de-baterias-e-confirmam-competitividade-do-conteudo-local/",
-      "resumo": "Com deságio de 53% e 72,5% da potência contratada com conteúdo nacional, os primeiros leilões de baterias do Brasil sinalizam a competitividade da indústria de armazenamento…",
-      "imagem": "",
-      "data": "2026-12-04T20:03:41.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Tentativa de cancelar lance teria levado Tecnogera a confirmar oferta de R$ 1 ao ano",
-      "link": "https://megawhat.uol.com.br/armazenamento/tentativa-de-cancelar-lance-levou-tecnogera-a-confirmar-oferta-de-r-1-ao-ano/",
-      "resumo": "Uma tentativa de invalidar um lance registrado com valor equivocado teria levado a Tecnogera a ter uma oferta de receita fixa anual de R$ 1 entre as vencedoras do segundo leilão de…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Digitacao-Computador-Digital-Web-Foto-Algas-3.jpg",
-      "data": "2026-12-04T19:52:19.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Teto da CDE e o Encargo Complementar de Recursos: o que muda para os subsídios do setor elétrico a partir de 2027",
-      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/teto-da-cde-e-o-encargo-complementar-de-recursos-o-que-muda-para-os-subsidios-do-setor-eletrico-a-partir-de-2027/",
-      "resumo": "Opinião da Comunidade Por:* Bruno Salzano, Débora Yanasse e Luisa Tortolano Ao longo das últimas duas décadas, a Conta de Desenvolvimento Energético (CDE) consolidou-se como o…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/Thumb-Opiniao-da-Comunidade-V2-Azul-e-Roxo-2.png",
-      "data": "2026-12-04T19:39:21.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Expansão do setor elétrico impulsiona contratações e fabricante brasileira abre mais de 70 vagas",
-      "link": "https://www.osetoreletrico.com.br/expansao-do-setor-eletrico-impulsiona-contratacoes-e-fabricante-brasileira-abre-mais-de-70-vagas/",
-      "resumo": "Grupo Condumax Incesa amplia equipes industriais em Olímpia, reforça a área de engenharia e busca profissionais para acompanhar novo ciclo de crescimento A modernização das redes…",
-      "imagem": "",
-      "data": "2026-12-04T19:33:45.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Entidades do biometano defendem meta de descarbonização de 1,5% para 2027",
-      "link": "https://megawhat.uol.com.br/oleo-e-gas/biometano/entidades-do-biometano-defendem-meta-de-descarbonizacao-de-15-para-2027/",
-      "resumo": "Onebio, planta purificação de biometano da Edge e Orizon A Associação Brasileira do Biogás e do Biometano (Abiogás) e a Associação Brasileira de Resíduos e Meio Ambiente (Abrema)…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/08/Onebio-da-Edge.jpg",
-      "data": "2026-12-04T19:15:08.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Segundo leilão de reserva de capacidade de baterias contrata 824 MW",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/04/segundo-leilao-de-reserva-de-capacidade-de-baterias-contrata-824-mw/",
-      "resumo": "As duas concorrências viabilizaram R$ 20,4 bilhões em investimentos em 93 projetos, mas a contratação ficou abaixo da necessidade de potência estimada para 2028.",
-      "imagem": "",
-      "data": "2026-12-04T19:02:57.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "Produção nacionalizada de veículos eletrificados já chega a 41% do total em novembro",
       "link": "https://abve.org.br/producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro/?utm_source=rss&utm_medium=rss&utm_campaign=producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro",
       "resumo": "A produção ou montagem nacional de veículos eletrificados leves (em regime SKD ou CKD) vem ganhando mais participação nas vendas do mercado brasileiro. Em novembro, dos 56.794…",
@@ -126,15 +135,6 @@
       "data": "2026-12-04T18:38:18.000Z",
       "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Segurança energética, descarbonização da indústria e biocombustíveis entram na pauta do Seminário ANE-ABC, na próxima segunda (7), no Rio",
-      "link": "https://www.osetoreletrico.com.br/seguranca-energetica-descarbonizacao-da-industria-e-biocombustiveis-entram-na-pauta-do-seminario-ane-abc-na-proxima-segunda-7-no-rio/",
-      "resumo": "Em reta final de inscrições gratuitas para o auditório, encontro presencial na sede da Academia Brasileira de Ciências reúne o presidente da EPE, Thiago Prado, o diretor do ONS…",
-      "imagem": "",
-      "data": "2026-12-04T14:58:58.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
     }
   ],
   "newsletter": []
