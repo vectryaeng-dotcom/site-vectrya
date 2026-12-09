@@ -1,22 +1,76 @@
 {
-  "atualizadoEm": "2026-12-08T09:58:28.113Z",
+  "atualizadoEm": "2026-12-09T10:35:41.272Z",
   "setor": [
     {
-      "titulo": "Consumidor com ‘gato solar’ pode perder descontos na conta de luz",
-      "link": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/consumidor-com-gato-solar-pode-perder-descontos-na-conta-de-luz/",
-      "resumo": "A Agência Nacional de Energia Elétrica (Aneel) deve apertar as regras para combater o chamado “gato solar”, prática de instalar mais painéis solares ou ampliar a capacidade de…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Painel-Solar-Fotovoltaico-Microgeracao-GD-MicroGD-Foto-Divulgacao-SunVolt-12.jpg",
-      "data": "2026-12-07T21:18:18.000Z",
+      "titulo": "Armazenamento de energia renovável com pó de ferro",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/09/storing-renewables-with-iron-powder/",
+      "resumo": "Pesquisadores alemães concluíram que o uso de pó de ferro como vetor energético poderia reduzir os custos do sistema energético europeu em até 14%, além de facilitar o…",
+      "imagem": "",
+      "data": "2026-12-09T10:17:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Colombiana 8SOL planeja projeto agrovoltaico de 512 MW com armazenamento em baterias",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/09/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage/",
+      "resumo": "A 8SOL pretende combinar uma usina solar de 512 MWp, um sistema de armazenamento em baterias de 57,6 MW/228,6 MWh, criação de caprinos e 70 hectares de cultivos agrícolas em um…",
+      "imagem": "",
+      "data": "2026-12-09T10:14:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Governo renova concessão da Enel Rio por 30 anos, com exigências de digitalização e inclusão energética",
+      "link": "https://eixos.com.br/energia-eletrica/governo-renova-concessao-da-enel-rio-por-30-anos-com-exigencias-de-digitalizacao-e-inclusao-energetica/",
+      "resumo": "Com novo contrato e regras, Enel Rio prevê investimentos de aproximadamente R$ 5,94 bilhões até 2030 O post Governo renova concessão da Enel Rio por 30 anos, com exigências de…",
+      "imagem": "https://uploads.eixos.com.br/2025/06/Enel-Rio.jpg",
+      "data": "2026-12-08T23:22:46.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Enel Rio renova concessão por 30 anos e prevê R$ 5,9 bi em investimentos",
+      "link": "https://megawhat.uol.com.br/noticias/enel-rio-renova-concessao-ate-2056-e-preve-r-59-bi-em-investimentos/",
+      "resumo": "Sede da Enel em Niterói, no Rio de Janeiro - Divulgação O ministro de Minas e Energia, Alexandre Silveira, assinou nesta terça-feira, 8 de dezembro, a renovação da concessão da…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Edificio-Sede-Enel-Niteroi-Foto-Divulgacao.jpg",
+      "data": "2026-12-08T23:09:12.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "J&F quer transferir térmica para o Rio após erros no leilão de março",
-      "link": "https://megawhat.uol.com.br/geracao/termica/jf-quer-transferir-termica-para-o-rio-apos-erros-no-leilao-de-marco/",
-      "resumo": "UTE Santa Cruz foi uma das vencedoras do certame. A J&F apresentou à Agência Nacional de Energia Elétrica (Aneel) uma proposta que pode solucionar dois problemas ligados ao leilão…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/UTE-Santa-Cruz-1-3.jpg",
-      "data": "2026-12-07T20:49:48.000Z",
+      "titulo": "Conta de luz residencial vai subir 17,14% em Rondônia e 8,22% no Acre",
+      "link": "https://megawhat.uol.com.br/distribuicao/conta-de-luz-residencial-vai-subir-1714-em-rondonia-e-822-no-acre/",
+      "resumo": "Tarifa de energia / Crédito: Marcos Santos (USP) A diretoria da Agência Nacional de Energia Elétrica (Aneel) aprovou nesta terça-feira, 8 de dezembro, aumentos médios de 14,40% na…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Conta-de-Luz2-Marcos-Santos-USP-Imagens-84.jpg",
+      "data": "2026-12-08T21:39:44.000Z",
       "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Revisão tarifária da Light terá debate sobre impacto da violência nas tarifas",
+      "link": "https://megawhat.uol.com.br/distribuicao/revisao-tarifaria-da-light-tera-debate-sobre-impacto-da-violencia-nas-tarifas/",
+      "resumo": "Funcionário da Light A violência e a atuação do crime organizado no Rio de Janeiro poderão influenciar o valor da conta de luz de cerca de 4 milhões de unidades consumidoras…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Light_Poste_Furtos-5.jpg",
+      "data": "2026-12-08T21:21:32.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Aneel aprova ECR, que pode reduzir em 52,4% benefício tarifário da GD II em 2027",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/08/aneel-aprova-ecr-que-pode-reduzir-em-524-beneficio-tarifario-da-gd-ii-em-2027/",
+      "resumo": "Novo encargo começa a ser aplicado em janeiro para limitar despesas com subsídios da CDE. Durante reunião da agência, Bárbara Rubim, CEO da Absolar e da Bright Strategies, criticou…",
+      "imagem": "",
+      "data": "2026-12-08T21:07:28.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Aneel regulamenta teto da CDE e limita repasse de subsídios à conta de luz em R$ 48,7 bilhões para 2027",
+      "link": "https://eixos.com.br/politica/aneel-regulamenta-teto-da-cde-e-limita-repasse-de-subsidios-a-conta-de-luz-em-r-487-bilhoes-para-2027/",
+      "resumo": "Decisão aprovada por unanimidade nesta terça-feira (8/12) define que despesas excedentes de R$ 6,3 bilhões com fontes incentivadas e geração distribuída serão custeadas pelos…",
+      "imagem": "https://uploads.eixos.com.br/2024/12/Instalacao-de-paineis-solares-fotovoltaicos.jpg",
+      "data": "2026-12-08T16:37:25.000Z",
+      "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
@@ -26,15 +80,6 @@
       "imagem": "",
       "data": "2026-12-07T19:55:18.000Z",
       "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Falhas na segurança de barragens em três estados geram multas de quase R$ 1 milhão",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/falha-na-seguranca-de-barragens-em-tres-estados-gera-multas-de-quase-r-1-milhao/",
-      "resumo": "Cédulas de dinheiro. Foto: Marcos Santos/USP A Agência Nacional de Energia Elétrica (Aneel) manteve quatro multas aplicadas à Celesc Geração, à Bahia PCH I e à Central Hidrelétrica…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Cedulas-de-dinheiro-Real4-Foto-Marcos-Santos-USP-Imagens-CC-44.jpg",
-      "data": "2026-12-07T19:49:22.000Z",
-      "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
@@ -56,56 +101,11 @@
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Brasil e China renovam acordo de cooperação para indústria solar por mais cinco anos",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/07/brasil-e-china-renovam-acordo-de-cooperacao-para-industria-solar-por-mais-cinco-anos/",
-      "resumo": "Entendimento entre Absolar, CPIA e CIETC dá continuidade à parceria iniciada em 2023, com foco em desenvolvimento sustentável, inovação e cooperação industrial. Encontro em São…",
-      "imagem": "",
-      "data": "2026-12-07T19:08:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Elera usa drones e IA para automatizar monitoramento de usinas solares",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/07/elera-usa-drones-e-ia-para-automatizar-monitoramento-de-usinas-solares/",
-      "resumo": "Com investimento de R$ 1,7 milhão, projeto de P&D alcançou 98% de assertividade na detecção de falhas e já inspecionou mais de 5 milhões de módulos fotovoltaicos. A internalização…",
-      "imagem": "",
-      "data": "2026-12-07T18:40:34.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "China reduz novas instalações solares em 53,9% e indústria prioriza criação de valor",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/07/china-reduz-novas-instalacoes-solares-em-539-e-industria-prioriza-criacao-de-valor/",
-      "resumo": "Dados dos três primeiros trimestres de 2026 mostram desaceleração das adições fotovoltaicas e retração na produção de módulos. Para Ru Jialin, diretor de Relações Internacionais da…",
-      "imagem": "",
-      "data": "2026-12-07T13:22:56.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "PL das baterias pode gerar R$ 47 bilhões em custos extras na conta de luz até 2030, diz Abrace",
       "link": "https://eixos.com.br/politica/pl-das-baterias-pode-gerar-r-47-bilhoes-em-custos-extras-na-conta-de-luz-ate-2030-diz-abrace/",
       "resumo": "Associação de grandes consumidores estima despesa adicional com ressarcimento de cortes de geração e sistemas de armazenamento, além de risco para valores destinados à modicidade…",
       "imagem": "https://uploads.eixos.com.br/2025/01/Consumidora-segura-conta-de-luz-da-Celesc-distribuidora-de-Santa-Catarina-Foto-Julio-Cavalheiro_Celesc.png",
       "data": "2026-12-07T12:57:40.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Governo sanciona lei que regula compartilhamento de postes entre distribuidoras e teles",
-      "link": "https://eixos.com.br/energia/governo-sanciona-lei-que-regula-compartilhamento-de-postes-entre-distribuidoras-e-teles/",
-      "resumo": "Regras preveem prazo de cinco anos para regularização de redes clandestinas, permitem cessão comercial da infraestrutura a terceiros e vedam subsídio cruzado entre os setores O…",
-      "imagem": "https://uploads.eixos.com.br/2026/01/Postes-de-rede-eletrica-proximo-ao-Colegio-Militar-de-Brasilia-no-bairo-da-Asa-Norte-Foto-Marcello-Casal-Jr_Agencia-Brasil.jpg",
-      "data": "2026-12-07T09:02:10.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Europa paga a conta da pressa energética",
-      "link": "https://eixos.com.br/energia-eletrica/europa-paga-a-conta-da-pressa-energetica/",
-      "resumo": "Fechamento acelerado de térmicas e dependência de gás importado deixam o sistema elétrico vulnerável em períodos de baixa solar e vento, elevando tarifas e expondo famílias…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Fernando-Luiz-Zancan-presidente-da-Associacao-Brasileira-do-Carbono-Sustentavel-%E2%80%93-ABCS-Foto-Divulgacao.png",
-      "data": "2026-12-07T09:00:00.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -128,12 +128,12 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Produção nacionalizada de veículos eletrificados já chega a 41% do total em novembro",
-      "link": "https://abve.org.br/producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro/?utm_source=rss&utm_medium=rss&utm_campaign=producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro",
-      "resumo": "A produção ou montagem nacional de veículos eletrificados leves (em regime SKD ou CKD) vem ganhando mais participação nas vendas do mercado brasileiro. Em novembro, dos 56.794…",
-      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/ABVE_Quadro2_Out26_1105-2026-1024x923.jpeg",
-      "data": "2026-12-04T18:38:18.000Z",
-      "fonte": "ABVE",
+      "titulo": "Estudo mostra quanta autonomia um carro elétrico usado perde após 7 anos",
+      "link": "https://insideevs.uol.com.br/news/817720/autonomia-carro-eletrico-degrada%C3%A7%C3%A3o-bateria/",
+      "resumo": "Mesmo após muito tempo de uso, elétricos preservam boa parte da autonomia original, aponta pesquisa",
+      "imagem": "https://cdn.motor1.com/images/mgl/y2ljpq/s3/byd-dolphin-se-2027.jpg",
+      "data": "2026-12-04T13:26:38.000Z",
+      "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
     }
   ],
