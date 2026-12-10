@@ -1,75 +1,84 @@
 {
-  "atualizadoEm": "2026-12-09T10:35:41.272Z",
+  "atualizadoEm": "2026-12-10T10:38:53.663Z",
   "setor": [
     {
-      "titulo": "Armazenamento de energia renovável com pó de ferro",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/09/storing-renewables-with-iron-powder/",
-      "resumo": "Pesquisadores alemães concluíram que o uso de pó de ferro como vetor energético poderia reduzir os custos do sistema energético europeu em até 14%, além de facilitar o…",
-      "imagem": "",
-      "data": "2026-12-09T10:17:00.000Z",
+      "titulo": "CMSE antecipa 1,8 GW em térmicas e reduz níveis da CRef",
+      "link": "https://megawhat.uol.com.br/operacao/cmse-antecipa-18-gw-em-termicas-e-reduz-niveis-da-cref/",
+      "resumo": "O Comitê de Monitoramento do Setor Elétrico (CMSE) aprovou nesta quarta-feira, 9 de dezembro, a antecipação do início do suprimento de 12 termelétricas a gás natural contratadas…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/cmse.jpeg",
+      "data": "2026-12-10T10:26:26.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Além do payback: o que uma fábrica ucraniana revela sobre o valor da energia solar e do armazenamento",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/10/beyond-payback-what-a-ukrainian-factory-reveals-about-the-value-of-solar-and-storage/",
+      "resumo": "A energia solar e o armazenamento em baterias estão ajudando empresas ucranianas a gerenciar os custos com eletricidade e manter a produção durante interrupções no fornecimento…",
+      "imagem": "https://www.pv-magazine.com/wp-content/uploads/2026/12/image-17.png",
+      "data": "2026-12-10T10:10:00.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Colombiana 8SOL planeja projeto agrovoltaico de 512 MW com armazenamento em baterias",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/09/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage/",
-      "resumo": "A 8SOL pretende combinar uma usina solar de 512 MWp, um sistema de armazenamento em baterias de 57,6 MW/228,6 MWh, criação de caprinos e 70 hectares de cultivos agrícolas em um…",
+      "titulo": "Geradores solares chilenos acumulam perdas de US$ 5 milhões devido a restrições na rede",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/10/chilean-solar-generators-face-5-million-in-losses-from-grid-restrictions/",
+      "resumo": "Restrições na rede que afetam 109 usinas de geração distribuída no Chile, predominantemente solares, limitaram a injeção de energia a 16% de sua capacidade, provocando perdas de…",
       "imagem": "",
-      "data": "2026-12-09T10:14:00.000Z",
+      "data": "2026-12-10T10:10:00.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Governo renova concessão da Enel Rio por 30 anos, com exigências de digitalização e inclusão energética",
-      "link": "https://eixos.com.br/energia-eletrica/governo-renova-concessao-da-enel-rio-por-30-anos-com-exigencias-de-digitalizacao-e-inclusao-energetica/",
-      "resumo": "Com novo contrato e regras, Enel Rio prevê investimentos de aproximadamente R$ 5,94 bilhões até 2030 O post Governo renova concessão da Enel Rio por 30 anos, com exigências de…",
-      "imagem": "https://uploads.eixos.com.br/2025/06/Enel-Rio.jpg",
-      "data": "2026-12-08T23:22:46.000Z",
+      "titulo": "Contra o El Niño, governo antecipa mais 12 térmicas para 2027",
+      "link": "https://eixos.com.br/energia-eletrica/contra-o-el-nino-governo-antecipa-mais-12-termicas-para-2027/",
+      "resumo": "Usinas somam 1,8 GW e começam a fornecer em agosto de 2027, mais de um ano antes do previsto; é a terceira rodada de antecipações aprovada pelo CMSE desde 2025 O post Contra o El…",
+      "imagem": "https://uploads.eixos.com.br/2026/10/Termica-flutuante-a-gas-da-Karpowership-conectada-a-linha-de-transmissao-Foto-Divulgacao.jpeg",
+      "data": "2026-12-10T00:10:11.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Enel Rio renova concessão por 30 anos e prevê R$ 5,9 bi em investimentos",
-      "link": "https://megawhat.uol.com.br/noticias/enel-rio-renova-concessao-ate-2056-e-preve-r-59-bi-em-investimentos/",
-      "resumo": "Sede da Enel em Niterói, no Rio de Janeiro - Divulgação O ministro de Minas e Energia, Alexandre Silveira, assinou nesta terça-feira, 8 de dezembro, a renovação da concessão da…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Edificio-Sede-Enel-Niteroi-Foto-Divulgacao.jpg",
-      "data": "2026-12-08T23:09:12.000Z",
+      "titulo": "Líderes pedem urgência a PL que retoma contratação obrigatória de térmicas",
+      "link": "https://eixos.com.br/politica/congresso/lideres-pedem-urgencia-a-pl-que-retoma-contratacao-obrigatoria-de-termicas/",
+      "resumo": "Projeto que nasceu como desconto na conta de luz rural obriga a contratar 2,5 GW de térmicas a gás e 4,9 GW de hidrelétricas de até 50 MW O post Líderes pedem urgência a PL que…",
+      "imagem": "https://uploads.eixos.com.br/2026/07/Marcos-Rogerio-a-mesa-preside-audiencia-publica-da-CI-no-Senado-para-debate-acerca-do-orcamento-das-agencias-reguladoras-em-8-de-julho-de-2025-Foto-Andressa-Anholete-Agencia-Senado.jpg",
+      "data": "2026-12-09T23:31:21.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
+      "resumo": "O relator do AVS 1/2026, senador Eduardo Braga (MDB-AM), afirmou que a alíquota efetiva média será de 7,1%, porque diversos setores terão alíquotas zeradas ou reduzidas. A Comissão…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/eduardo-braga.jpg",
+      "data": "2026-12-09T20:54:11.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Conta de luz residencial vai subir 17,14% em Rondônia e 8,22% no Acre",
-      "link": "https://megawhat.uol.com.br/distribuicao/conta-de-luz-residencial-vai-subir-1714-em-rondonia-e-822-no-acre/",
-      "resumo": "Tarifa de energia / Crédito: Marcos Santos (USP) A diretoria da Agência Nacional de Energia Elétrica (Aneel) aprovou nesta terça-feira, 8 de dezembro, aumentos médios de 14,40% na…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Conta-de-Luz2-Marcos-Santos-USP-Imagens-84.jpg",
-      "data": "2026-12-08T21:39:44.000Z",
+      "titulo": "Vendedores de energia têm até 14/12 para declarar regime tributário",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/vendedores-de-energia-tem-ate-14-12-para-declarar-regime-tributario/",
+      "resumo": "Foto: FreePik Os vendedores de energia elétrica com contratos no mercado regulado têm até segunda-feira, 14 de dezembro, para informar à Câmara de Comercialização de Energia…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Financas-Dinheiro-Contabilidade-Calculo-Negocios-Foto-FreePik-19.jpg",
+      "data": "2026-12-09T20:50:07.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Revisão tarifária da Light terá debate sobre impacto da violência nas tarifas",
-      "link": "https://megawhat.uol.com.br/distribuicao/revisao-tarifaria-da-light-tera-debate-sobre-impacto-da-violencia-nas-tarifas/",
-      "resumo": "Funcionário da Light A violência e a atuação do crime organizado no Rio de Janeiro poderão influenciar o valor da conta de luz de cerca de 4 milhões de unidades consumidoras…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Light_Poste_Furtos-5.jpg",
-      "data": "2026-12-08T21:21:32.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel aprova ECR, que pode reduzir em 52,4% benefício tarifário da GD II em 2027",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/08/aneel-aprova-ecr-que-pode-reduzir-em-524-beneficio-tarifario-da-gd-ii-em-2027/",
-      "resumo": "Novo encargo começa a ser aplicado em janeiro para limitar despesas com subsídios da CDE. Durante reunião da agência, Bárbara Rubim, CEO da Absolar e da Bright Strategies, criticou…",
+      "titulo": "Absolar: fiscalização identificou apenas 88 MW de ampliações irregulares de GD",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/09/absolar-fiscalizacao-identificou-apenas-88-mw-de-ampliacoes-irregulares-de-gd/",
+      "resumo": "Segundo a associação, inspeções das distribuidoras confirmaram 88 MW de potência irregular, volume equivalente a 0,6% do limite superior da estimativa do ONS, de 14,6 GW…",
       "imagem": "",
-      "data": "2026-12-08T21:07:28.000Z",
+      "data": "2026-12-09T19:51:44.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Aneel regulamenta teto da CDE e limita repasse de subsídios à conta de luz em R$ 48,7 bilhões para 2027",
-      "link": "https://eixos.com.br/politica/aneel-regulamenta-teto-da-cde-e-limita-repasse-de-subsidios-a-conta-de-luz-em-r-487-bilhoes-para-2027/",
-      "resumo": "Decisão aprovada por unanimidade nesta terça-feira (8/12) define que despesas excedentes de R$ 6,3 bilhões com fontes incentivadas e geração distribuída serão custeadas pelos…",
-      "imagem": "https://uploads.eixos.com.br/2024/12/Instalacao-de-paineis-solares-fotovoltaicos.jpg",
-      "data": "2026-12-08T16:37:25.000Z",
+      "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí",
+      "link": "https://eixos.com.br/politica/confaz-autoriza-reducao-de-icms-para-linhas-de-transmissao-em-minas-gerais-parana-e-piaui/",
+      "resumo": "Convênio publicado nesta quarta-feira (9/12) inclui os três estados no regime que reduz a base de cálculo do imposto na aquisição de equipamentos destinados a obras de transmissão…",
+      "imagem": "https://uploads.eixos.com.br/2026/09/Linhas-de-transmissao-de-eletricidade-de-alta-tensao-com-por-do-sol-e-ceu-alaranjado-ao-fundo-Foto-ADD-Pixabay.jpg",
+      "data": "2026-12-09T11:42:37.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -101,15 +110,6 @@
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "PL das baterias pode gerar R$ 47 bilhões em custos extras na conta de luz até 2030, diz Abrace",
-      "link": "https://eixos.com.br/politica/pl-das-baterias-pode-gerar-r-47-bilhoes-em-custos-extras-na-conta-de-luz-ate-2030-diz-abrace/",
-      "resumo": "Associação de grandes consumidores estima despesa adicional com ressarcimento de cortes de geração e sistemas de armazenamento, além de risco para valores destinados à modicidade…",
-      "imagem": "https://uploads.eixos.com.br/2025/01/Consumidora-segura-conta-de-luz-da-Celesc-distribuidora-de-Santa-Catarina-Foto-Julio-Cavalheiro_Celesc.png",
-      "data": "2026-12-07T12:57:40.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
       "titulo": "Lucid Gravity roda mais de 1.000 km com uma carga e bate recorde mundial",
       "link": "https://insideevs.uol.com.br/news/817724/suv-lucid-gravity-recorde-mundial/",
       "resumo": "SUV elétrico percorreu 1.002 km em quase 30 horas e supera a marca anterior que era do Polestar 3",
@@ -128,12 +128,12 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Estudo mostra quanta autonomia um carro elétrico usado perde após 7 anos",
-      "link": "https://insideevs.uol.com.br/news/817720/autonomia-carro-eletrico-degrada%C3%A7%C3%A3o-bateria/",
-      "resumo": "Mesmo após muito tempo de uso, elétricos preservam boa parte da autonomia original, aponta pesquisa",
-      "imagem": "https://cdn.motor1.com/images/mgl/y2ljpq/s3/byd-dolphin-se-2027.jpg",
-      "data": "2026-12-04T13:26:38.000Z",
-      "fonte": "InsideEVs Brasil",
+      "titulo": "Produção nacionalizada de veículos eletrificados já chega a 41% do total em novembro",
+      "link": "https://abve.org.br/producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro/?utm_source=rss&utm_medium=rss&utm_campaign=producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro",
+      "resumo": "A produção ou montagem nacional de veículos eletrificados leves (em regime SKD ou CKD) vem ganhando mais participação nas vendas do mercado brasileiro. Em novembro, dos 56.794…",
+      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/ABVE_Quadro1_Nov26_1203-2026-853x1024.jpeg",
+      "data": "2026-12-04T18:38:18.000Z",
+      "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
     }
   ],
