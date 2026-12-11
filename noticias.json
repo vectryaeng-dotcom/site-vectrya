@@ -1,86 +1,95 @@
 {
-  "atualizadoEm": "2026-12-10T10:38:53.663Z",
+  "atualizadoEm": "2026-12-11T10:32:09.988Z",
   "setor": [
     {
-      "titulo": "CMSE antecipa 1,8 GW em térmicas e reduz níveis da CRef",
-      "link": "https://megawhat.uol.com.br/operacao/cmse-antecipa-18-gw-em-termicas-e-reduz-niveis-da-cref/",
-      "resumo": "O Comitê de Monitoramento do Setor Elétrico (CMSE) aprovou nesta quarta-feira, 9 de dezembro, a antecipação do início do suprimento de 12 termelétricas a gás natural contratadas…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/cmse.jpeg",
-      "data": "2026-12-10T10:26:26.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Além do payback: o que uma fábrica ucraniana revela sobre o valor da energia solar e do armazenamento",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/10/beyond-payback-what-a-ukrainian-factory-reveals-about-the-value-of-solar-and-storage/",
-      "resumo": "A energia solar e o armazenamento em baterias estão ajudando empresas ucranianas a gerenciar os custos com eletricidade e manter a produção durante interrupções no fornecimento…",
-      "imagem": "https://www.pv-magazine.com/wp-content/uploads/2026/12/image-17.png",
-      "data": "2026-12-10T10:10:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Geradores solares chilenos acumulam perdas de US$ 5 milhões devido a restrições na rede",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/10/chilean-solar-generators-face-5-million-in-losses-from-grid-restrictions/",
-      "resumo": "Restrições na rede que afetam 109 usinas de geração distribuída no Chile, predominantemente solares, limitaram a injeção de energia a 16% de sua capacidade, provocando perdas de…",
+      "titulo": "Rystad prevê adição de 159 GW em armazenamento em baterias e 462 GW em energia solar em 2027",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "resumo": "A Rystad Energy prevê a adição de 159 GW em sistemas de armazenamento em baterias e 462 GW em capacidade solar em todo o mundo em 2027. A crescente penetração das baterias deve…",
       "imagem": "",
-      "data": "2026-12-10T10:10:00.000Z",
+      "data": "2026-12-11T09:07:35.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Contra o El Niño, governo antecipa mais 12 térmicas para 2027",
-      "link": "https://eixos.com.br/energia-eletrica/contra-o-el-nino-governo-antecipa-mais-12-termicas-para-2027/",
-      "resumo": "Usinas somam 1,8 GW e começam a fornecer em agosto de 2027, mais de um ano antes do previsto; é a terceira rodada de antecipações aprovada pelo CMSE desde 2025 O post Contra o El…",
-      "imagem": "https://uploads.eixos.com.br/2026/10/Termica-flutuante-a-gas-da-Karpowership-conectada-a-linha-de-transmissao-Foto-Divulgacao.jpeg",
-      "data": "2026-12-10T00:10:11.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Líderes pedem urgência a PL que retoma contratação obrigatória de térmicas",
-      "link": "https://eixos.com.br/politica/congresso/lideres-pedem-urgencia-a-pl-que-retoma-contratacao-obrigatoria-de-termicas/",
-      "resumo": "Projeto que nasceu como desconto na conta de luz rural obriga a contratar 2,5 GW de térmicas a gás e 4,9 GW de hidrelétricas de até 50 MW O post Líderes pedem urgência a PL que…",
-      "imagem": "https://uploads.eixos.com.br/2026/07/Marcos-Rogerio-a-mesa-preside-audiencia-publica-da-CI-no-Senado-para-debate-acerca-do-orcamento-das-agencias-reguladoras-em-8-de-julho-de-2025-Foto-Andressa-Anholete-Agencia-Senado.jpg",
-      "data": "2026-12-09T23:31:21.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Comissão do Senado aprova alíquota de 10,5% para CBS em 2027",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/congresso/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/",
-      "resumo": "O relator do AVS 1/2026, senador Eduardo Braga (MDB-AM), afirmou que a alíquota efetiva média será de 7,1%, porque diversos setores terão alíquotas zeradas ou reduzidas. A Comissão…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/eduardo-braga.jpg",
-      "data": "2026-12-09T20:54:11.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Vendedores de energia têm até 14/12 para declarar regime tributário",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/vendedores-de-energia-tem-ate-14-12-para-declarar-regime-tributario/",
-      "resumo": "Foto: FreePik Os vendedores de energia elétrica com contratos no mercado regulado têm até segunda-feira, 14 de dezembro, para informar à Câmara de Comercialização de Energia…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Financas-Dinheiro-Contabilidade-Calculo-Negocios-Foto-FreePik-19.jpg",
-      "data": "2026-12-09T20:50:07.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Absolar: fiscalização identificou apenas 88 MW de ampliações irregulares de GD",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/09/absolar-fiscalizacao-identificou-apenas-88-mw-de-ampliacoes-irregulares-de-gd/",
-      "resumo": "Segundo a associação, inspeções das distribuidoras confirmaram 88 MW de potência irregular, volume equivalente a 0,6% do limite superior da estimativa do ONS, de 14,6 GW…",
+      "titulo": "Chile recebe 11 propostas em leilão para contratação de 2,6 TWh anuais de energia elétrica",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/11/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
+      "resumo": "O leilão de fornecimento de energia elétrica 2026/01 do Chile prevê a contratação de 2.625 GWh por ano para consumidores do mercado regulado, com contratos de 15 anos e início de…",
       "imagem": "",
-      "data": "2026-12-09T19:51:44.000Z",
+      "data": "2026-12-11T09:03:17.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí",
-      "link": "https://eixos.com.br/politica/confaz-autoriza-reducao-de-icms-para-linhas-de-transmissao-em-minas-gerais-parana-e-piaui/",
-      "resumo": "Convênio publicado nesta quarta-feira (9/12) inclui os três estados no regime que reduz a base de cálculo do imposto na aquisição de equipamentos destinados a obras de transmissão…",
-      "imagem": "https://uploads.eixos.com.br/2026/09/Linhas-de-transmissao-de-eletricidade-de-alta-tensao-com-por-do-sol-e-ceu-alaranjado-ao-fundo-Foto-ADD-Pixabay.jpg",
-      "data": "2026-12-09T11:42:37.000Z",
+      "titulo": "Armazenamento de energia: reconhecer o valor não basta, é preciso remunerar os serviços",
+      "link": "https://eixos.com.br/politica/armazenamento-de-energia-reconhecer-o-valor-nao-basta-e-preciso-remunerar-os-servicos/",
+      "resumo": "Com 37 TWh de renováveis restringidos em 2025, as UHR precisam de contratos de longo prazo, receitas empilhadas e alocação eficiente de riscos para sair do papel, escreve Flávia…",
+      "imagem": "https://uploads.eixos.com.br/2024/09/Webysther_20190718150451_-_Santana_de_Parnaiba-1.jpg",
+      "data": "2026-12-11T09:00:00.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Chamada de biometano da Gasmig atrai 26 propostas e potencial de mais de 800 mil m³/dia",
+      "link": "https://megawhat.uol.com.br/noticias/chamada-de-biometano-da-gasmig-atrai-26-propostas-e-potencial-de-mais-de-800-mil-m%c2%b3-dia/",
+      "resumo": "Gasmig gás (Divulgação) A Companhia de Gás de Minas Gerais (Gasmig) concluiu a fase de recebimento de propostas da segunda chamada pública de biometano de 2026, aberta a projetos…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/05/Gasmig-gas-Divulgacao.jpg",
+      "data": "2026-12-10T20:47:03.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Eneva, J&F e mais sete fecham acordo para trazer gás da Argentina pelo Gasbol",
+      "link": "https://megawhat.uol.com.br/oleo-e-gas/eneva-jf-e-mais-sete-fecham-acordo-para-trazer-gas-da-argentina-pelo-gasbol/",
+      "resumo": "Gás natural / Crédito: Gasbol (Divulgação) A estatal Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), que opera o lado boliviano do Gasoduto Bolívia-Brasil (Gasbol), firmou…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Gasoduto-Bolivia-Brasil-Gasbol-Gasoduto-Gas-Natural-Foto-Divulgacao-TBG.jpg",
+      "data": "2026-12-10T20:26:26.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Omterra fecha acordo de R$ 2,5 bi para fornecer turbinas a térmicas da Arxen",
+      "link": "https://megawhat.uol.com.br/geracao/termica/omterra-fecha-acordo-de-r-25-bi-para-fornecer-turbinas-a-termicas-da-arxen/",
+      "resumo": "Omterra é o novo nome da Siemens Energy (Divulgação) A Omterra (ex-Siemens Energy), fechou acordo com a Arxen para fornecimento de 1 GW em turbinas para as térmicas Lins 2 (732 MW)…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/07/Omterra-e-o-novo-nome-da-Siemens-Energy.jpg",
+      "data": "2026-12-10T20:20:54.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "PL 5017: relator tira térmicas a gás e garante 8,5 GW de outras fontes",
+      "link": "https://eixos.com.br/politica/congresso/relator-tira-termicas-a-gas-do-pl-5017-mas-garante-8-5-gw-de-outras-fontes/",
+      "resumo": "Novo parecer de Marcos Rogério ao PL 5017 mantém 4,9 GW de hidrelétricas pequenas e derruba a trava do planejamento sobre 3,55 GW de biomassa, hidrogênio e eólicas O post PL 5017…",
+      "imagem": "https://uploads.eixos.com.br/2025/08/Marcos-Rogerio-concede-coletiva-em-frente-a-entrada-do-Plenario-do-Senado-ocupado-pela-oposicao-que-obstrui-os-trabalhos-em-5-de-agosto-de-2025-Foto-Carlos-Moura-Agencia-Senado.jpg",
+      "data": "2026-12-10T19:14:19.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Powersafe entrega baterias para projeto de 723 kWh em hotel em Porto Seguro (BA)",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/10/powersafe-entrega-baterias-para-projeto-de-723-kwh-em-hotel-em-porto-seguro-ba/",
+      "resumo": "Desenvolvido em parceria com a integradora Teslo Energia, sistema de armazenamento integrado a uma usina solar deve proporcionar economia de R$ 564 mil por ano na conta de luz do…",
+      "imagem": "",
+      "data": "2026-12-10T18:37:03.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Rateio de custos de baterias volta em projeto para térmicas no Senado",
+      "link": "https://eixos.com.br/energia-eletrica/rateio-de-custos-de-baterias-volta-em-projeto-para-termicas-no-senado/",
+      "resumo": "Veja a diferença entre os textos defendidos por Marcos Rogério e Danilo Forte O post Rateio de custos de baterias volta em projeto para térmicas no Senado apareceu primeiro em…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-1920x1080-1.jpg",
+      "data": "2026-12-10T14:41:21.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "BMW encerra produção mundial do iX em dezembro; SUV já saiu de linha no Brasil",
+      "link": "https://insideevs.uol.com.br/news/818121/bmw-ix-eletrico-encerra-produ%C3%A7%C3%A3o/",
+      "resumo": "Primeiro SUV elétrico desenvolvido do zero pela BMW marcou uma fase da eletrificação da marca e dará lugar a modelos da nova plataforma Neue Klasse",
+      "imagem": "https://cdn.motor1.com/images/mgl/kolJge/s3/2026-bmw-ix.jpg",
+      "data": "2026-12-10T12:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Indústria brasileira de iluminação projeta US$ 2 milhões em negócios no Canadá e amplia ações de exportação",
@@ -125,15 +134,6 @@
       "imagem": "https://cdn.motor1.com/images/mgl/zx0rn6/s3/bmw-i3-vs-mercedes-classe-c-ev.jpg",
       "data": "2026-12-05T12:00:00.000Z",
       "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Produção nacionalizada de veículos eletrificados já chega a 41% do total em novembro",
-      "link": "https://abve.org.br/producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro/?utm_source=rss&utm_medium=rss&utm_campaign=producao-nacionalizada-de-eletrificados-ja-chega-a-41-do-total-em-novembro",
-      "resumo": "A produção ou montagem nacional de veículos eletrificados leves (em regime SKD ou CKD) vem ganhando mais participação nas vendas do mercado brasileiro. Em novembro, dos 56.794…",
-      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/ABVE_Quadro1_Nov26_1203-2026-853x1024.jpeg",
-      "data": "2026-12-04T18:38:18.000Z",
-      "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
     }
   ],
