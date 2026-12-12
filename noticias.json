@@ -1,86 +1,104 @@
 {
-  "atualizadoEm": "2026-12-11T10:32:09.988Z",
+  "atualizadoEm": "2026-12-12T10:08:23.788Z",
   "setor": [
     {
-      "titulo": "Rystad prevê adição de 159 GW em armazenamento em baterias e 462 GW em energia solar em 2027",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
-      "resumo": "A Rystad Energy prevê a adição de 159 GW em sistemas de armazenamento em baterias e 462 GW em capacidade solar em todo o mundo em 2027. A crescente penetração das baterias deve…",
-      "imagem": "",
-      "data": "2026-12-11T09:07:35.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Chile recebe 11 propostas em leilão para contratação de 2,6 TWh anuais de energia elétrica",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/11/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
-      "resumo": "O leilão de fornecimento de energia elétrica 2026/01 do Chile prevê a contratação de 2.625 GWh por ano para consumidores do mercado regulado, com contratos de 15 anos e início de…",
-      "imagem": "",
-      "data": "2026-12-11T09:03:17.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Armazenamento de energia: reconhecer o valor não basta, é preciso remunerar os serviços",
-      "link": "https://eixos.com.br/politica/armazenamento-de-energia-reconhecer-o-valor-nao-basta-e-preciso-remunerar-os-servicos/",
-      "resumo": "Com 37 TWh de renováveis restringidos em 2025, as UHR precisam de contratos de longo prazo, receitas empilhadas e alocação eficiente de riscos para sair do papel, escreve Flávia…",
-      "imagem": "https://uploads.eixos.com.br/2024/09/Webysther_20190718150451_-_Santana_de_Parnaiba-1.jpg",
-      "data": "2026-12-11T09:00:00.000Z",
+      "titulo": "Aneel vai incorporar mudanças sobre curtailment do PL das Baterias se texto virar lei, diz Sandoval",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-vai-incorporar-mudancas-sobre-curtailment-do-pl-das-baterias-se-texto-virar-lei-diz-sandoval/",
+      "resumo": "Agência prevê concluir em 2027 a regra para cortes desde novembro de 2025. Parecer de Danilo Forte alcança o mesmo período e amplia as hipóteses de compensação O post Aneel vai…",
+      "imagem": "https://uploads.eixos.com.br/2025/10/0E2r3qet-Sandoval-Feitosa-participa-da-cerimonia-de-assinatura-do-ato-autorizativo-para-Smart-Valves-em-18-9-2024-Foto-Cleia-Viana-Aneel-1024x576-1.webp",
+      "data": "2026-12-11T23:04:15.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Chamada de biometano da Gasmig atrai 26 propostas e potencial de mais de 800 mil m³/dia",
-      "link": "https://megawhat.uol.com.br/noticias/chamada-de-biometano-da-gasmig-atrai-26-propostas-e-potencial-de-mais-de-800-mil-m%c2%b3-dia/",
-      "resumo": "Gasmig gás (Divulgação) A Companhia de Gás de Minas Gerais (Gasmig) concluiu a fase de recebimento de propostas da segunda chamada pública de biometano de 2026, aberta a projetos…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/05/Gasmig-gas-Divulgacao.jpg",
-      "data": "2026-12-10T20:47:03.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Eneva, J&F e mais sete fecham acordo para trazer gás da Argentina pelo Gasbol",
-      "link": "https://megawhat.uol.com.br/oleo-e-gas/eneva-jf-e-mais-sete-fecham-acordo-para-trazer-gas-da-argentina-pelo-gasbol/",
-      "resumo": "Gás natural / Crédito: Gasbol (Divulgação) A estatal Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), que opera o lado boliviano do Gasoduto Bolívia-Brasil (Gasbol), firmou…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Gasoduto-Bolivia-Brasil-Gasbol-Gasoduto-Gas-Natural-Foto-Divulgacao-TBG.jpg",
-      "data": "2026-12-10T20:26:26.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Omterra fecha acordo de R$ 2,5 bi para fornecer turbinas a térmicas da Arxen",
-      "link": "https://megawhat.uol.com.br/geracao/termica/omterra-fecha-acordo-de-r-25-bi-para-fornecer-turbinas-a-termicas-da-arxen/",
-      "resumo": "Omterra é o novo nome da Siemens Energy (Divulgação) A Omterra (ex-Siemens Energy), fechou acordo com a Arxen para fornecimento de 1 GW em turbinas para as térmicas Lins 2 (732 MW)…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/07/Omterra-e-o-novo-nome-da-Siemens-Energy.jpg",
-      "data": "2026-12-10T20:20:54.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "PL 5017: relator tira térmicas a gás e garante 8,5 GW de outras fontes",
-      "link": "https://eixos.com.br/politica/congresso/relator-tira-termicas-a-gas-do-pl-5017-mas-garante-8-5-gw-de-outras-fontes/",
-      "resumo": "Novo parecer de Marcos Rogério ao PL 5017 mantém 4,9 GW de hidrelétricas pequenas e derruba a trava do planejamento sobre 3,55 GW de biomassa, hidrogênio e eólicas O post PL 5017…",
-      "imagem": "https://uploads.eixos.com.br/2025/08/Marcos-Rogerio-concede-coletiva-em-frente-a-entrada-do-Plenario-do-Senado-ocupado-pela-oposicao-que-obstrui-os-trabalhos-em-5-de-agosto-de-2025-Foto-Carlos-Moura-Agencia-Senado.jpg",
-      "data": "2026-12-10T19:14:19.000Z",
+      "titulo": "Aneel define Tarifa Hora Certa e pacifica disputa com solar distribuída",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-define-tarifa-hora-certa-e-pacifica-disputa-com-solar-distribuido/",
+      "resumo": "Quem já gera energia solar pelas regras de transição poderá ficar numa tarifa de preço único até 2045. Cobrança por horário vira padrão a partir de 2028 para quem consome mais. O…",
+      "imagem": "https://uploads.eixos.com.br/2026/01/Workshop-Nova-Tarifa-Brana-em-21-de-janeiro-de-2026-Fotos-Giuliana-Vinci-Aneel-1.jpg",
+      "data": "2026-12-11T22:43:27.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Powersafe entrega baterias para projeto de 723 kWh em hotel em Porto Seguro (BA)",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/10/powersafe-entrega-baterias-para-projeto-de-723-kwh-em-hotel-em-porto-seguro-ba/",
-      "resumo": "Desenvolvido em parceria com a integradora Teslo Energia, sistema de armazenamento integrado a uma usina solar deve proporcionar economia de R$ 564 mil por ano na conta de luz do…",
-      "imagem": "",
-      "data": "2026-12-10T18:37:03.000Z",
+      "titulo": "Leilões de energia somam quase R$ 100 bilhões em investimentos em 2026",
+      "link": "https://megawhat.uol.com.br/leiloes/leiloes-de-energia-somam-quase-r-100-bilhoes-em-investimentos-em-2026/",
+      "resumo": "Leilão / Crédito: Ricardo Botelho (MME) Os leilões de energia realizados ao longo de 2026 resultaram na contratação de empreendimentos que somam cerca de R$ 100 bilhões em…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/jbnMHsUJ-Martelo-do-leilao-na-B3.-Foto-Ricardo-Botelho-MME-scaled-1.webp",
+      "data": "2026-12-11T20:40:45.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Aneel flexibiliza tarifa horária para geração distribuída até 2045",
+      "link": "https://megawhat.uol.com.br/regulacao/aneel-flexibiliza-tarifa-horaria-para-geracao-distribuida-ate-2045/",
+      "resumo": "Sede da Agência Nacional de Energia Elétrica (Aneel) / Crédito: Divulgação Os consumidores com geração distribuída enquadrados como GD I poderão optar por uma tarifa de energia sem…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/sIjRACXU-Sede-da-Aneel-divulgacao.jpg",
+      "data": "2026-12-11T20:25:31.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Elétricos crescem em novembro, Geely dispara e BYD derrapa; veja o ranking dos mais vendidos",
+      "link": "https://insideevs.uol.com.br/news/818605/carros-eletricos-mais-vendidos-geely/",
+      "resumo": "Mercado soma 22.806 emplacamentos, alta de 5,3%; EX2 quase dobra e assume a vice-liderança entre os modelos",
+      "imagem": "https://cdn.motor1.com/images/mgl/YAO1We/s3/geely-ex2_-eletricos-ganham-forca-em-mercados-emergentes-como-o-brasil.jpg",
+      "data": "2026-12-11T20:04:22.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "A indústria do futuro será medida pelo que deixa para trás",
+      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/a-industria-do-futuro-sera-medida-pelo-que-deixa-para-tras-2/",
+      "resumo": "Rodrigues Junior, especialista em Relações Institucionais e Governamentais e Governança Corporativa na Aeris Energy Por: Rodrigues Junior Durante décadas, o sucesso da indústria…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/ThumRodrigues-Junior-especialista-em-Relacoes-Institucionais-e-Governamentais-e-Governanca-Corporativa-na-Aeris-Energyo.png",
+      "data": "2026-12-11T19:47:48.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Scatec busca baterias nacionalizadas e Fundo Clima para projetos de 180 MW/720 MWh",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/11/scatec-busca-baterias-nacionalizadas-e-fundo-clima-para-projetos-de-180-mw-720-mwh/",
+      "resumo": "Em parceria com a Vinci Compass, a companhia norueguesa prevê definir o fornecedor dos sistemas de armazenamento no primeiro trimestre de 2027. Revisão do modelo financeiro após o…",
+      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2024/04/Aleksander_cm-brazil-scaled-e1712107393106-821x1024.jpg",
+      "data": "2026-12-11T18:08:18.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Rateio de custos de baterias volta em projeto para térmicas no Senado",
-      "link": "https://eixos.com.br/energia-eletrica/rateio-de-custos-de-baterias-volta-em-projeto-para-termicas-no-senado/",
-      "resumo": "Veja a diferença entre os textos defendidos por Marcos Rogério e Danilo Forte O post Rateio de custos de baterias volta em projeto para térmicas no Senado apareceu primeiro em…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-1920x1080-1.jpg",
-      "data": "2026-12-10T14:41:21.000Z",
+      "titulo": "Sistema solar reduz em 60% custos de energia de cooperativa agrícola em SP",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/11/sistema-solar-reduz-em-60-custos-de-energia-de-cooperativa-agricola-em-sp/",
+      "resumo": "Sistema com 41 módulos fotovoltaicos e geração estimada de 35 MWh por ano beneficia a COOPJUQUI, em Juquitiba (SP), reduz despesas operacionais e libera recursos para a produção…",
+      "imagem": "",
+      "data": "2026-12-11T17:49:34.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Área técnica da Aneel recomenda tarifa de Itaipu provisória 27,7% menor em 2027 ante 2026",
+      "link": "https://eixos.com.br/energia-eletrica/area-tecnica-da-aneel-recomenda-tarifa-de-itaipu-provisoria-277-menor-em-2027-ante-2026/",
+      "resumo": "Sem acordo entre Brasil e Paraguai sobre o Anexo C, técnicos propõem tarifa de US$ 12,76/kW.mês, com queda de 27,7% ante 2026 e potência contratada pela ENBPar 27,9% menor O post…",
+      "imagem": "https://uploads.eixos.com.br/2026/06/Usina-Itaipu-Binacional-em-Foz-do-Iguacu-PR-conectada-ao-sistema-de-transmissao-de-energia-Foto-Tania-Rego-Agencia-Brasil-2.jpg",
+      "data": "2026-12-11T16:53:00.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Senado aprova crédito rural para cooperativas construírem pequenas usinas solares",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/11/senado-aprova-credito-rural-para-cooperativas-construirem-pequenas-usinas-solares/",
+      "resumo": "Texto prevê até R$ 400 milhões em garantias do Fundo Garantidor de Operações (FGO) para viabilizar empréstimos a cooperativas de geração compartilhada formadas por agricultores…",
+      "imagem": "",
+      "data": "2026-12-11T14:02:11.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Teste: Volvo ES90 mostra os bônus e ônus da influência chinesa",
+      "link": "https://insideevs.uol.com.br/reviews/818413/teste-volvo-es90-ultra-seda/",
+      "resumo": "Sedã de 680 cv evolui em eficiência energética e capacidade computacional, mas sacrifica a ergonomia",
+      "imagem": "https://cdn.motor1.com/images/mgl/YAz80J/s3/volvo-es90-ultra-performance-br.jpg",
+      "data": "2026-12-11T12:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "BMW encerra produção mundial do iX em dezembro; SUV já saiu de linha no Brasil",
@@ -117,24 +135,6 @@
       "data": "2026-12-07T19:41:19.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Lucid Gravity roda mais de 1.000 km com uma carga e bate recorde mundial",
-      "link": "https://insideevs.uol.com.br/news/817724/suv-lucid-gravity-recorde-mundial/",
-      "resumo": "SUV elétrico percorreu 1.002 km em quase 30 horas e supera a marca anterior que era do Polestar 3",
-      "imagem": "https://cdn.motor1.com/images/mgl/VzbjkG/s3/lucid-gravity-grand-touring-range-record.jpg",
-      "data": "2026-12-06T12:00:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "BMW i3 x Mercedes-Benz Classe C EV: qual alemão tem o melhor conjunto elétrico?",
-      "link": "https://insideevs.uol.com.br/news/817395/compara-ficha-tecnica-i3-classec/",
-      "resumo": "BMW leva vantagem em autonomia e recarga, enquanto Mercedes-Benz entrega mais potência e espaço para bagagens",
-      "imagem": "https://cdn.motor1.com/images/mgl/zx0rn6/s3/bmw-i3-vs-mercedes-classe-c-ev.jpg",
-      "data": "2026-12-05T12:00:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
