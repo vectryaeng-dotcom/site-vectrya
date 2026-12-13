@@ -1,21 +1,30 @@
 {
-  "atualizadoEm": "2026-12-12T10:08:23.788Z",
+  "atualizadoEm": "2026-12-13T10:17:47.953Z",
   "setor": [
+    {
+      "titulo": "Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval",
+      "link": "https://eixos.com.br/energia-eletrica/baterias-podem-ampliar-efeito-da-tarifa-hora-certa-diz-sandoval/",
+      "resumo": "Diretor-geral da Aneel diz que baterias entram onde o consumo não sai do horário de pico. A regra aprovada põe na tarifa por horário quem gasta a partir de 500 kWh por mês. O post…",
+      "imagem": "https://uploads.eixos.com.br/2025/06/Diretor-geral-da-Aneel-Sandoval-Feitosa-durante-a-22a-reuniao-publica-ordinaria-de-2025-da-diretoria-colegiada-em-24-de-junho-Foto-Michel-Jesus-Aneel-2.jpg",
+      "data": "2026-12-12T10:37:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias",
+      "link": "https://eixos.com.br/energia-eletrica/tarifa-hora-certa-desidrata-pressao-por-emendas-no-pl-das-baterias/",
+      "resumo": "A agência garantiu tarifa de preço único até 2045 a quem já gera energia solar. Na Câmara, segue em aberto o valor da energia guardada em baterias. O post Tarifa Hora Certa…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-1920x1080-1.jpg",
+      "data": "2026-12-12T10:13:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
     {
       "titulo": "Aneel vai incorporar mudanças sobre curtailment do PL das Baterias se texto virar lei, diz Sandoval",
       "link": "https://eixos.com.br/energia-eletrica/aneel-vai-incorporar-mudancas-sobre-curtailment-do-pl-das-baterias-se-texto-virar-lei-diz-sandoval/",
       "resumo": "Agência prevê concluir em 2027 a regra para cortes desde novembro de 2025. Parecer de Danilo Forte alcança o mesmo período e amplia as hipóteses de compensação O post Aneel vai…",
       "imagem": "https://uploads.eixos.com.br/2025/10/0E2r3qet-Sandoval-Feitosa-participa-da-cerimonia-de-assinatura-do-ato-autorizativo-para-Smart-Valves-em-18-9-2024-Foto-Cleia-Viana-Aneel-1024x576-1.webp",
       "data": "2026-12-11T23:04:15.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel define Tarifa Hora Certa e pacifica disputa com solar distribuída",
-      "link": "https://eixos.com.br/energia-eletrica/aneel-define-tarifa-hora-certa-e-pacifica-disputa-com-solar-distribuido/",
-      "resumo": "Quem já gera energia solar pelas regras de transição poderá ficar numa tarifa de preço único até 2045. Cobrança por horário vira padrão a partir de 2028 para quem consome mais. O…",
-      "imagem": "https://uploads.eixos.com.br/2026/01/Workshop-Nova-Tarifa-Brana-em-21-de-janeiro-de-2026-Fotos-Giuliana-Vinci-Aneel-1.jpg",
-      "data": "2026-12-11T22:43:27.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -72,15 +81,6 @@
       "data": "2026-12-11T17:49:34.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Área técnica da Aneel recomenda tarifa de Itaipu provisória 27,7% menor em 2027 ante 2026",
-      "link": "https://eixos.com.br/energia-eletrica/area-tecnica-da-aneel-recomenda-tarifa-de-itaipu-provisoria-277-menor-em-2027-ante-2026/",
-      "resumo": "Sem acordo entre Brasil e Paraguai sobre o Anexo C, técnicos propõem tarifa de US$ 12,76/kW.mês, com queda de 27,7% ante 2026 e potência contratada pela ENBPar 27,9% menor O post…",
-      "imagem": "https://uploads.eixos.com.br/2026/06/Usina-Itaipu-Binacional-em-Foz-do-Iguacu-PR-conectada-ao-sistema-de-transmissao-de-energia-Foto-Tania-Rego-Agencia-Brasil-2.jpg",
-      "data": "2026-12-11T16:53:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
     },
     {
       "titulo": "Senado aprova crédito rural para cooperativas construírem pequenas usinas solares",
