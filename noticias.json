@@ -1,6 +1,42 @@
 {
-  "atualizadoEm": "2026-12-13T10:17:47.953Z",
+  "atualizadoEm": "2026-12-14T10:44:34.932Z",
   "setor": [
+    {
+      "titulo": "A próxima evolução das células solares",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/14/the-next-evolution-for-solar-cells/",
+      "resumo": "Apesar das condições adversas de mercado e das discussões sobre a chegada da tecnologia tandem de perovskita ao mercado, fabricantes de células e módulos continuam buscando elevar…",
+      "imagem": "https://www.pv-magazine.com/wp-content/uploads/2026/12/shared-image-2-768x1024.jpg",
+      "data": "2026-12-14T10:22:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Indústria chinesa: exportações crescem 16,9% apesar da queda na produção",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/14/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls/",
+      "resumo": "A Associação da Indústria Fotovoltaica da China (CPIA) informa que o valor das exportações chinesas de produtos fotovoltaicos cresceu 16,9% na comparação anual nos primeiros dez…",
+      "imagem": "",
+      "data": "2026-12-14T10:14:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Aneel define requisitos mínimos para medidores inteligentes na baixa tensão",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-define-requisitos-minimos-para-medidores-inteligentes-na-baixa-tensao/",
+      "resumo": "Exigências incluem corte e religamento remotos, alarme antifraude e envio de dados de consumo e qualidade da energia ao consumidor em até 24 horas O post Aneel define requisitos…",
+      "imagem": "https://uploads.eixos.com.br/2025/11/Tecnicos-da-Light-realizam-medicoes-e-fotografam-relogio-de-energia-Foto-Divulgacao.jpg",
+      "data": "2026-12-14T09:01:26.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Vai comprar um carro elétrico usado? Veja o que você deve prestar muita atenção",
+      "link": "https://abve.org.br/vai-comprar-um-carro-eletrico-usado-saiba-o-que-voce-deve-saber/?utm_source=rss&utm_medium=rss&utm_campaign=vai-comprar-um-carro-eletrico-usado-saiba-o-que-voce-deve-saber",
+      "resumo": "Estado de saúde da bateria, histórico de manutenção, garantia e condições de recarga estão entre os principais pontos que o consumidor deve avaliar antes de adquirir um veículo…",
+      "imagem": "",
+      "data": "2026-12-13T16:45:32.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval",
       "link": "https://eixos.com.br/energia-eletrica/baterias-podem-ampliar-efeito-da-tarifa-hora-certa-diz-sandoval/",
@@ -16,15 +52,6 @@
       "resumo": "A agência garantiu tarifa de preço único até 2045 a quem já gera energia solar. Na Câmara, segue em aberto o valor da energia guardada em baterias. O post Tarifa Hora Certa…",
       "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-1920x1080-1.jpg",
       "data": "2026-12-12T10:13:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel vai incorporar mudanças sobre curtailment do PL das Baterias se texto virar lei, diz Sandoval",
-      "link": "https://eixos.com.br/energia-eletrica/aneel-vai-incorporar-mudancas-sobre-curtailment-do-pl-das-baterias-se-texto-virar-lei-diz-sandoval/",
-      "resumo": "Agência prevê concluir em 2027 a regra para cortes desde novembro de 2025. Parecer de Danilo Forte alcança o mesmo período e amplia as hipóteses de compensação O post Aneel vai…",
-      "imagem": "https://uploads.eixos.com.br/2025/10/0E2r3qet-Sandoval-Feitosa-participa-da-cerimonia-de-assinatura-do-ato-autorizativo-para-Smart-Valves-em-18-9-2024-Foto-Cleia-Viana-Aneel-1024x576-1.webp",
-      "data": "2026-12-11T23:04:15.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -74,24 +101,6 @@
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Sistema solar reduz em 60% custos de energia de cooperativa agrícola em SP",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/11/sistema-solar-reduz-em-60-custos-de-energia-de-cooperativa-agricola-em-sp/",
-      "resumo": "Sistema com 41 módulos fotovoltaicos e geração estimada de 35 MWh por ano beneficia a COOPJUQUI, em Juquitiba (SP), reduz despesas operacionais e libera recursos para a produção…",
-      "imagem": "",
-      "data": "2026-12-11T17:49:34.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Senado aprova crédito rural para cooperativas construírem pequenas usinas solares",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/11/senado-aprova-credito-rural-para-cooperativas-construirem-pequenas-usinas-solares/",
-      "resumo": "Texto prevê até R$ 400 milhões em garantias do Fundo Garantidor de Operações (FGO) para viabilizar empréstimos a cooperativas de geração compartilhada formadas por agricultores…",
-      "imagem": "",
-      "data": "2026-12-11T14:02:11.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "Teste: Volvo ES90 mostra os bônus e ônus da influência chinesa",
       "link": "https://insideevs.uol.com.br/reviews/818413/teste-volvo-es90-ultra-seda/",
       "resumo": "Sedã de 680 cv evolui em eficiência energética e capacidade computacional, mas sacrifica a ergonomia",
@@ -124,15 +133,6 @@
       "resumo": "Documentos orientam a avaliação da capacidade remanescente do SIN e o cadastramento de empreendimentos PNASTA Empresa de Pesquisa Energética (EPE) e o Operador Nacional do Sistema…",
       "imagem": "",
       "data": "2026-12-07T19:42:00.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Prysmian desenvolve soluções específicas para aplicações em sistemas BESS",
-      "link": "https://www.osetoreletrico.com.br/prysmian-desenvolve-solucoes-especificas-para-aplicacoes-em-sistemas-bess/",
-      "resumo": "A expansão dos sistemas de armazenamento de energia em baterias (BESS, na sigla em inglês) tem ampliado a demanda por componentes e soluções elétricas adequados às características…",
-      "imagem": "",
-      "data": "2026-12-07T19:41:19.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
     }
