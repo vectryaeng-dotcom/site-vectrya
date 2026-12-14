@@ -210,8 +210,9 @@ section{padding:104px 0}
 .sv .midia .chip svg{width:14px;height:14px}
 .sv.alto .midia{aspect-ratio:4/5}
 .sv.largo .midia{aspect-ratio:16/10}
-@media(min-width:720px){.sv.alto{grid-row:span 2}.sv.alto .midia{aspect-ratio:auto;flex:1;min-height:340px}.sv.largo{grid-column:1/-1}}
-@media(min-width:900px){.sv.largo{display:grid;grid-template-columns:1.05fr 1fr;column-gap:36px;align-items:center;padding:0 32px 0 0}
+@media(min-width:720px){.sv.alto{grid-row:span 2}.sv.alto .midia{aspect-ratio:auto;flex:1;min-height:340px}}
+@media(min-width:1060px){.sv.largo{grid-column:span 2}}
+@media(min-width:1060px){.sv.largo{display:grid;grid-template-columns:1.05fr 1fr;column-gap:36px;align-items:center;padding:0 32px 0 0}
   .sv.largo .midia{margin:0;height:100%;aspect-ratio:auto;min-height:340px}
   .sv.largo .corpo{padding:30px 0}}
 .sv .corpo{display:flex;flex-direction:column;flex:0 0 auto}
@@ -614,6 +615,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
   <symbol id="i-building" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M11 21v-3h2v3"/></symbol>
   <symbol id="i-guard" viewBox="0 0 24 24"><path d="M12 2.8l7.5 2.9v5.7c0 4.6-3.2 8.6-7.5 9.8-4.3-1.2-7.5-5.2-7.5-9.8V5.7z"/><path d="M7.5 12.2h2.3l1.3-2.6 2 5 1.4-2.4h2"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M10.3 4.2 2.6 17.6A2 2 0 0 0 4.3 20.6h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4.2"/><path d="M12 17h.01"/></symbol>
   <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
   <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12.6V4h8.6l9.4 9.4-8.6 8.6z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
   <symbol id="i-capacete" viewBox="0 0 24 24"><path d="M2.5 18.5h19"/><path d="M4.5 18.5v-2.5a7.5 7.5 0 0 1 15 0v2.5"/><path d="M10 8.9V6.2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2.7"/><path d="M8 11.5v4M16 11.5v4"/></symbol>
@@ -662,7 +664,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     </div>
     <nav class="atalhos" aria-label="Atalhos para os serviços">
       <a href="#servicos"><svg class="i"><use href="#i-sun"/></svg><span><b>Energia solar</b><small>Projeto e dimensionamento</small></span></a>
-      <a href="#servicos"><svg class="i"><use href="#i-chave"/></svg><span><b>Manutenção preventiva</b><small>Inspeção, limpeza e relatório</small></span></a>
+      <a href="#servicos"><svg class="i"><use href="#i-chave"/></svg><span><b>Manutenção</b><small>Preventiva e corretiva</small></span></a>
       <a href="#vectrya-guard"><svg class="i"><use href="#i-guard"/></svg><span><b>Vectrya Guard</b><small>Monitoramento mensal</small></span></a>
       <a href="#servicos"><svg class="i"><use href="#i-wave"/></svg><span><b>Diagnóstico elétrico</b><small>Medição e análise</small></span></a>
       <a href="#servicos"><svg class="i"><use href="#i-ev"/></svg><span><b>Mobilidade elétrica</b><small>Viabilidade de carregadores</small></span></a>
@@ -763,7 +765,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     <div class="cab rv">
       <span class="rot">Nossos serviços</span>
       <h2 id="h-serv">Do estudo à execução, com responsabilidade técnica.</h2>
-      <p>Seis frentes de atuação que se complementam. Escolha uma ou combine conforme a necessidade do seu imóvel.</p>
+      <p>Sete frentes de atuação que se complementam. Escolha uma ou combine conforme a necessidade do seu imóvel.</p>
     </div>
     <div class="serv-grid" id="serv-grid"></div>
   </div>
@@ -988,6 +990,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     </div>
     <div class="faq">
       <details><summary>Com que frequência devo fazer manutenção no sistema solar?<span class="mais"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>A recomendação usual é uma manutenção preventiva por ano, ou antes disso se houver queda de geração, muita poeira ou maresia. Ao final de cada visita, o relatório já indica a data recomendada para a próxima.</p></details>
+      <details><summary>Qual a diferença entre manutenção preventiva e corretiva?<span class="mais"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>A preventiva é feita com o sistema funcionando, para evitar problemas: inspeção, limpeza, testes e relatório. A corretiva é feita quando algo já deu errado, como sistema parado, queda de geração ou falha elétrica: localizamos a causa, fazemos o reparo ou a troca do componente e deixamos a instalação operando com segurança.</p></details>
       <details><summary>O que vem no relatório de manutenção?<span class="mais"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Checklist de inspeção, medições, registro fotográfico, serviços executados, não conformidades encontradas com recomendações e parecer técnico. Você pode ver um exemplo na seção de projetos.</p></details>
       <details><summary>O que é o Vectrya Guard e quanto custa?<span class="mais"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>É o nosso plano de monitoramento para sistemas solares on-grid. Com planos a partir de R$ 19,90 por mês, acompanhamos a geração, avisamos quando algo sai do normal, enviamos relatórios mensais de geração e financeiro, damos suporte junto ao fabricante e à concessionária e você ganha 10% de desconto em serviços avulsos. O inversor precisa estar conectado à internet.</p></details>
       <details><summary>Como funciona o estudo de viabilidade para carregador de carro elétrico?<span class="mais"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Fazemos uma visita técnica, instalamos um analisador de energia por alguns dias para medir o consumo real e avaliamos se a instalação suporta o carregador. No final, você recebe um relatório com os resultados e as conclusões.</p></details>
@@ -1014,7 +1017,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
         </div>
       </div>
       <div><h4>Navegação</h4><ul><li><a href="#sobre">Quem somos</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
-      <div><h4>Serviços</h4><ul><li><a href="#servicos">Energia solar</a></li><li><a href="#servicos">Manutenção preventiva</a></li><li><a href="#vectrya-guard">Vectrya Guard</a></li><li><a href="#servicos">Diagnóstico elétrico</a></li><li><a href="#servicos">Mobilidade elétrica</a></li><li><a href="#servicos">Projetos elétricos</a></li></ul></div>
+      <div><h4>Serviços</h4><ul><li><a href="#servicos">Energia solar</a></li><li><a href="#servicos">Manutenção preventiva</a></li><li><a href="#servicos">Manutenção corretiva</a></li><li><a href="#vectrya-guard">Vectrya Guard</a></li><li><a href="#servicos">Diagnóstico elétrico</a></li><li><a href="#servicos">Mobilidade elétrica</a></li><li><a href="#servicos">Projetos elétricos</a></li></ul></div>
       <div><h4>Contato</h4><ul><li><a data-wa="geral" href="#" target="_blank" rel="noopener">(11) 94178-9691</a></li><li><a class="mail" href="mailto:vectrya.eng@gmail.com" target="_top">vectrya.eng@gmail.com</a></li><li><a href="https://instagram.com/vectrya.engenharia" target="_blank" rel="noopener">@vectrya.engenharia</a></li><li><a id="back" href="index.html" target="_top">Página de links</a></li></ul></div>
     </div>
     <div class="ft-base"><span>© <span id="ano">2026</span> Vectrya Engenharia. Todos os direitos reservados.</span><span>Engenharia que impulsiona o futuro.</span></div>
@@ -1085,8 +1088,10 @@ const SERVICOS = [
   {ic:"i-sun", t:"Sistemas solares fotovoltaicos", d:"Dimensionamento sob medida para o seu consumo, com análise de retorno do investimento.", cls:"alto",
    midia:{video:"vecto-solar.mp4", poster:"vecto-solar-poster.webp", chip:"Vecto em campo", alt:"Vecto apresentando um sistema solar instalado em telhado residencial"},
    inc:["Estudo de consumo e dimensionamento","Sistemas on-grid e híbridos com bateria","Projeto, homologação e acompanhamento"]},
-  {ic:"i-chave", t:"Manutenção preventiva fotovoltaica", d:"Seu sistema gerando o esperado, com segurança e garantia preservada.", dest:true,
+  {ic:"i-chave", t:"Manutenção preventiva fotovoltaica", d:"Seu sistema gerando o esperado, com segurança e garantia preservada.", 
    inc:["Inspeção de módulos, estruturas e cabeamento","Limpeza, testes e atualização do inversor","Relatório com fotos e próxima manutenção"]},
+  {ic:"i-alerta", t:"Manutenção corretiva", d:"Sistema parado, gerando menos ou com falha elétrica? Encontramos a causa e corrigimos com segurança.",
+   inc:["Visita técnica para localizar a falha","Reparo ou troca de componentes danificados","Apoio no acionamento de garantia com o fabricante"]},
   {ic:"i-wave", t:"Análise e diagnóstico elétrico", d:"Medição e avaliação das condições reais da instalação.",
    inc:["Medição de tensão, corrente e fator de potência","Identificação de não conformidades","Relatório técnico com recomendações"]},
   {ic:"i-building", t:"Soluções energéticas", d:"Para residências, condomínios e comércios que querem gastar menos com energia.", sim:true,
