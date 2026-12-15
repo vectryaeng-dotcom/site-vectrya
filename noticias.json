@@ -1,32 +1,122 @@
 {
-  "atualizadoEm": "2026-12-14T10:44:34.932Z",
+  "atualizadoEm": "2026-12-15T10:32:48.640Z",
   "setor": [
     {
-      "titulo": "A próxima evolução das células solares",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/14/the-next-evolution-for-solar-cells/",
-      "resumo": "Apesar das condições adversas de mercado e das discussões sobre a chegada da tecnologia tandem de perovskita ao mercado, fabricantes de células e módulos continuam buscando elevar…",
-      "imagem": "https://www.pv-magazine.com/wp-content/uploads/2026/12/shared-image-2-768x1024.jpg",
-      "data": "2026-12-14T10:22:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Indústria chinesa: exportações crescem 16,9% apesar da queda na produção",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/14/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls/",
-      "resumo": "A Associação da Indústria Fotovoltaica da China (CPIA) informa que o valor das exportações chinesas de produtos fotovoltaicos cresceu 16,9% na comparação anual nos primeiros dez…",
+      "titulo": "“O armazenamento está se tornando um ativo complementar indispensável para a rede elétrica”",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/15/o-armazenamento-esta-se-tornando-um-ativo-complementar-indispensavel-para-a-rede-eletrica/",
+      "resumo": "À medida que as redes elétricas em todo o mundo buscam equilibrar a crescente demanda e integrar mais fontes renováveis, os sistemas de armazenamento de energia em baterias (BESS)…",
       "imagem": "",
-      "data": "2026-12-14T10:14:00.000Z",
+      "data": "2026-12-15T10:21:00.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Aneel define requisitos mínimos para medidores inteligentes na baixa tensão",
-      "link": "https://eixos.com.br/energia-eletrica/aneel-define-requisitos-minimos-para-medidores-inteligentes-na-baixa-tensao/",
-      "resumo": "Exigências incluem corte e religamento remotos, alarme antifraude e envio de dados de consumo e qualidade da energia ao consumidor em até 24 horas O post Aneel define requisitos…",
-      "imagem": "https://uploads.eixos.com.br/2025/11/Tecnicos-da-Light-realizam-medicoes-e-fotografam-relogio-de-energia-Foto-Divulgacao.jpg",
-      "data": "2026-12-14T09:01:26.000Z",
+      "titulo": "China Huaneng conclui projeto demonstrativo híbrido eólico-solar offshore resistente a tufões",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/15/china-huaneng-completes-typhoon-resistant-offshore-wind-solar-demonstration-project/",
+      "resumo": "A instalação fotovoltaica offshore fixa de 600 kW conta com 960 módulos bifaciais de vidro duplo e deverá gerar 800 MWh por ano. O sistema foi projetado para uma vida útil de pelo…",
+      "imagem": "",
+      "data": "2026-12-15T10:20:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "AgRadiance usa IA para mapear 284 GW de projetos agrovoltaicos no mundo e lança ferramenta online",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/15/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+      "resumo": "A consultoria especializada em agrovoltaica AgRadiance ampliou sua base de dados global, quadruplicando a estimativa da capacidade de projetos agrovoltaicos em operação e…",
+      "imagem": "https://www.pv-magazine.com/wp-content/uploads/2026/12/agradiance-yield-impact-1024x527.png",
+      "data": "2026-12-15T10:15:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Aneel aprimora regras de conexão na distribuição, recarga de veículos elétricos e combate a irregularidades na GD",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-aprimora-regras-de-conexao-na-distribuicao-recarga-de-veiculos-eletricos-e-combate-a-irregularidades-na-gd/",
+      "resumo": "Resolução cria mapas de capacidade das distribuidoras O post Aneel aprimora regras de conexão na distribuição, recarga de veículos elétricos e combate a irregularidades na GD…",
+      "imagem": "https://uploads.eixos.com.br/2025/04/Paineis-solares-fotovoltaicos-para-geracao-distribuida-Foto-Solarimo_Pixabay.jpeg",
+      "data": "2026-12-15T09:20:27.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Falta de gás pode custar mais US$ 110 milhões à Alunorte",
+      "link": "https://megawhat.uol.com.br/noticias/falta-de-gas-pode-custar-mais-us-110-milhoes-a-alunorte/",
+      "resumo": "Planta da Alunorte, no Pará A Norsk Hydro estima um custo adicional de US$ 90 milhões a US$ 110 milhões no primeiro trimestre de 2027 em função dos problemas no fornecimento de gás…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/ALUNORTE_Barcarena_NFE.jpeg",
+      "data": "2026-12-14T20:15:01.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Abertura do mercado livre e curtailment podem ampliar judicialização no setor elétrico",
+      "link": "https://megawhat.uol.com.br/videos/abertura-do-mercado-livre-e-curtailment-podem-ampliar-judicializacao-no-setor-eletrico/",
+      "resumo": "Vitor Ferreira Alves de Brito, sócio do Bermudes Advogados *Conteúdo oferecido por Bermudes Advogados A abertura do mercado livre de energia, os cortes de geração renovável, o…",
+      "imagem": "https://www.youtube.com/embed/ZzVCuXkfrDI",
+      "data": "2026-12-14T20:12:07.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Indústria pede ao Congresso que rejeite novos custos na conta de luz",
+      "link": "https://eixos.com.br/politica/congresso/industria-pede-ao-congresso-que-rejeite-novos-custos-na-conta-de-luz/",
+      "resumo": "Coalizão União Pela Energia, que reúne mais de 70 entidades, alerta para impacto de até R$ 94 bilhões em 15 anos no PL das Baterias e de R$ 10,7 bilhões ao ano com contratação…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/Conta-de-luz-incluindo-valor-de-bandeira-vermelha-de-escassez-hidrica-Foto-Agencia-Brasil.jpg",
+      "data": "2026-12-14T19:44:12.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Âmbar, da J&F, consegue reembolso dos custos de gás da térmica Mauá 3",
+      "link": "https://megawhat.uol.com.br/destaques-do-diario/ambar-da-jf-consegue-reembolso-dos-custos-de-gas-da-termica-maua-3/",
+      "resumo": "Termelétrica Uruguaiana da Âmbar Energia A Âmbar Energia, empresa do grupo J&F, terá direito a reembolso dos custos de transporte e da margem de distribuição do gás natural…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Ambar-energia-UTE-uruguaiana-foto-divulgacao-2.jpg",
+      "data": "2026-12-14T19:42:00.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Consumidores pedem ao governo redução da tarifa de Itaipu pela metade em 2027",
+      "link": "https://eixos.com.br/energia-eletrica/consumidores-pedem-ao-governo-reducao-da-tarifa-de-itaipu-pela-metade-em-2027/",
+      "resumo": "Em carta aberta enviada ao presidente Lula, FNCE cobra fim de despesas extraordinárias, revisão do Anexo C e aponta custo extra de R$ 27,9 bilhões desde 2024 O post Consumidores…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/Usina-Itaipu-Binacional-em-Foz-do-Iguacu-PR-conectada-ao-sistema-de-transmissao-de-energia-Foto-Tania-Rego-Agencia-Brasil-1-2.jpg",
+      "data": "2026-12-14T19:13:53.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "ABDAN e FASE enviam carta a Lula e pedem conclusão de Angra 3",
+      "link": "https://www.osetoreletrico.com.br/abdan-e-fase-enviam-carta-a-lula-e-pedem-conclusao-de-angra-3/",
+      "resumo": "Documento assinado por 12 associações do setor elétrico cobra deliberação do CNPE e aponta o compromisso de triplicar a capacidade nuclear mundial até 2050 A Associação Brasileira…",
+      "imagem": "",
+      "data": "2026-12-14T14:24:08.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "SENDI 2027 abre inscrições de trabalhos técnicos sobre o futuro da distribuição de energia no Brasil",
+      "link": "https://www.osetoreletrico.com.br/sendi-2027-abre-inscricoes-de-trabalhos-tecnicos-sobre-o-futuro-da-distribuicao-de-energia-no-brasil/",
+      "resumo": "Profissionais, pesquisadores e especialistas poderão submeter estudos e soluções inovadoras até 10 de março O SENDI 2027 (Seminário Nacional de Distribuição e Inovação de Energia…",
+      "imagem": "",
+      "data": "2026-12-14T13:52:06.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Grupo Equatorial abre inscrições para Programa de Estágio Superior 2027 com vagas nas cinco regiões do país",
+      "link": "https://www.osetoreletrico.com.br/grupo-equatorial-abre-inscricoes-para-programa-de-estagio-superior-2027-com-vagas-nas-cinco-regioes-do-pais/",
+      "resumo": "Inscrições gratuitas vão até 7 de janeiro de 2027 pela plataforma Eureca; iniciativa oferece bolsa-auxílio, trilha de desenvolvimento e início previsto para março O Grupo…",
+      "imagem": "",
+      "data": "2026-12-14T13:39:36.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "China quer aumentar a segurança das baterias de elétricos e híbridos; veja como",
+      "link": "https://insideevs.uol.com.br/news/818751/china-quer-aumentar-seguranca-baterias/",
+      "resumo": "Proposta prevê testes de impacto mais detalhados e maior resistência a incêndios",
+      "imagem": "https://cdn.motor1.com/images/mgl/9mW2bl/s3/byd-atto-2-dm-i-no-euro-ncap-1.jpg",
+      "data": "2026-12-14T13:18:50.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Vai comprar um carro elétrico usado? Veja o que você deve prestar muita atenção",
@@ -38,42 +128,6 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Baterias podem ampliar efeito da Tarifa Hora Certa, diz Sandoval",
-      "link": "https://eixos.com.br/energia-eletrica/baterias-podem-ampliar-efeito-da-tarifa-hora-certa-diz-sandoval/",
-      "resumo": "Diretor-geral da Aneel diz que baterias entram onde o consumo não sai do horário de pico. A regra aprovada põe na tarifa por horário quem gasta a partir de 500 kWh por mês. O post…",
-      "imagem": "https://uploads.eixos.com.br/2025/06/Diretor-geral-da-Aneel-Sandoval-Feitosa-durante-a-22a-reuniao-publica-ordinaria-de-2025-da-diretoria-colegiada-em-24-de-junho-Foto-Michel-Jesus-Aneel-2.jpg",
-      "data": "2026-12-12T10:37:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Tarifa Hora Certa desidrata pressão por emendas no PL das Baterias",
-      "link": "https://eixos.com.br/energia-eletrica/tarifa-hora-certa-desidrata-pressao-por-emendas-no-pl-das-baterias/",
-      "resumo": "A agência garantiu tarifa de preço único até 2045 a quem já gera energia solar. Na Câmara, segue em aberto o valor da energia guardada em baterias. O post Tarifa Hora Certa…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/danilo-forte-tribuna-camara-1920x1080-1.jpg",
-      "data": "2026-12-12T10:13:00.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Leilões de energia somam quase R$ 100 bilhões em investimentos em 2026",
-      "link": "https://megawhat.uol.com.br/leiloes/leiloes-de-energia-somam-quase-r-100-bilhoes-em-investimentos-em-2026/",
-      "resumo": "Leilão / Crédito: Ricardo Botelho (MME) Os leilões de energia realizados ao longo de 2026 resultaram na contratação de empreendimentos que somam cerca de R$ 100 bilhões em…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/jbnMHsUJ-Martelo-do-leilao-na-B3.-Foto-Ricardo-Botelho-MME-scaled-1.webp",
-      "data": "2026-12-11T20:40:45.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel flexibiliza tarifa horária para geração distribuída até 2045",
-      "link": "https://megawhat.uol.com.br/regulacao/aneel-flexibiliza-tarifa-horaria-para-geracao-distribuida-ate-2045/",
-      "resumo": "Sede da Agência Nacional de Energia Elétrica (Aneel) / Crédito: Divulgação Os consumidores com geração distribuída enquadrados como GD I poderão optar por uma tarifa de energia sem…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/sIjRACXU-Sede-da-Aneel-divulgacao.jpg",
-      "data": "2026-12-11T20:25:31.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
       "titulo": "Elétricos crescem em novembro, Geely dispara e BYD derrapa; veja o ranking dos mais vendidos",
       "link": "https://insideevs.uol.com.br/news/818605/carros-eletricos-mais-vendidos-geely/",
       "resumo": "Mercado soma 22.806 emplacamentos, alta de 5,3%; EX2 quase dobra e assume a vice-liderança entre os modelos",
@@ -81,60 +135,6 @@
       "data": "2026-12-11T20:04:22.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "A indústria do futuro será medida pelo que deixa para trás",
-      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/a-industria-do-futuro-sera-medida-pelo-que-deixa-para-tras-2/",
-      "resumo": "Rodrigues Junior, especialista em Relações Institucionais e Governamentais e Governança Corporativa na Aeris Energy Por: Rodrigues Junior Durante décadas, o sucesso da indústria…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/ThumRodrigues-Junior-especialista-em-Relacoes-Institucionais-e-Governamentais-e-Governanca-Corporativa-na-Aeris-Energyo.png",
-      "data": "2026-12-11T19:47:48.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Scatec busca baterias nacionalizadas e Fundo Clima para projetos de 180 MW/720 MWh",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/11/scatec-busca-baterias-nacionalizadas-e-fundo-clima-para-projetos-de-180-mw-720-mwh/",
-      "resumo": "Em parceria com a Vinci Compass, a companhia norueguesa prevê definir o fornecedor dos sistemas de armazenamento no primeiro trimestre de 2027. Revisão do modelo financeiro após o…",
-      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2024/04/Aleksander_cm-brazil-scaled-e1712107393106-821x1024.jpg",
-      "data": "2026-12-11T18:08:18.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Teste: Volvo ES90 mostra os bônus e ônus da influência chinesa",
-      "link": "https://insideevs.uol.com.br/reviews/818413/teste-volvo-es90-ultra-seda/",
-      "resumo": "Sedã de 680 cv evolui em eficiência energética e capacidade computacional, mas sacrifica a ergonomia",
-      "imagem": "https://cdn.motor1.com/images/mgl/YAz80J/s3/volvo-es90-ultra-performance-br.jpg",
-      "data": "2026-12-11T12:01:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "BMW encerra produção mundial do iX em dezembro; SUV já saiu de linha no Brasil",
-      "link": "https://insideevs.uol.com.br/news/818121/bmw-ix-eletrico-encerra-produ%C3%A7%C3%A3o/",
-      "resumo": "Primeiro SUV elétrico desenvolvido do zero pela BMW marcou uma fase da eletrificação da marca e dará lugar a modelos da nova plataforma Neue Klasse",
-      "imagem": "https://cdn.motor1.com/images/mgl/kolJge/s3/2026-bmw-ix.jpg",
-      "data": "2026-12-10T12:01:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Indústria brasileira de iluminação projeta US$ 2 milhões em negócios no Canadá e amplia ações de exportação",
-      "link": "https://www.osetoreletrico.com.br/industria-brasileira-de-iluminacao-projeta-us-2-milhoes-em-negocios-no-canada-e-amplia-acoes-de-exportacao/",
-      "resumo": "A indústria brasileira de iluminação projeta mais de US$ 2 milhões em novos negócios a partir de uma missão comercial realizada em Toronto, no Canadá, entre os dias 16 e 19 de…",
-      "imagem": "",
-      "data": "2026-12-07T19:55:18.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "EPE e ONS publicam documentos com metodologia, critérios e instruções para a 1ª Temporada de Acesso de 2027",
-      "link": "https://www.osetoreletrico.com.br/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1a-temporada-de-acesso-de-2027/",
-      "resumo": "Documentos orientam a avaliação da capacidade remanescente do SIN e o cadastramento de empreendimentos PNASTA Empresa de Pesquisa Energética (EPE) e o Operador Nacional do Sistema…",
-      "imagem": "",
-      "data": "2026-12-07T19:42:00.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
     }
   ],
   "newsletter": []
