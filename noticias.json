@@ -1,104 +1,131 @@
 {
-  "atualizadoEm": "2026-12-16T09:41:55.117Z",
+  "atualizadoEm": "2026-12-17T15:34:02.870Z",
   "setor": [
     {
-      "titulo": "J&F quer transformar autorização de usina de 57 MW em projeto de 1 GW",
-      "link": "https://megawhat.uol.com.br/noticias/jf-quer-transformar-autorizacao-de-usina-de-57-mw-em-projeto-de-1-gw/",
-      "resumo": "Termelétrica Mário Covas, conhecida como usina Cuiabá, cumpre contratos do PCS que a J&F comprou da EPP em 2021. O grupo J&F tenta reaproveitar a outorga de uma das termelétricas…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/07/3CLAkWnv-UTE-Cuiaba.-Credito-Ambar-Energia.jpg",
-      "data": "2026-12-15T21:34:55.000Z",
+      "titulo": "Retrospectiva 2026: pesquisa brasileira avança em baterias, perovskitas e novas aplicações solares",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/17/retrospectiva-2026-pesquisa-brasileira-avanca-em-baterias-perovskitas-e-novas-aplicacoes-solares/",
+      "resumo": "Universidades, centros de pesquisa e instituições de inovação desenvolveram estudos, protótipos e soluções experimentais em armazenamento, inteligência artificial, eficiência…",
+      "imagem": "",
+      "data": "2026-12-17T15:23:51.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "ONS dá mais prazo para distribuidoras implantarem cortes na GD",
+      "link": "https://megawhat.uol.com.br/operacao/ons-da-mais-prazo-para-distribuidoras-implantarem-cortes-na-gd/",
+      "resumo": "Usina Solar | Foto: Marcos Santos / USP Imagens O Operador Nacional do Sistema Elétrico (ONS) ampliou os prazos para que as distribuidoras de energia implantem o mecanismo de corte…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Usina-Solar-Fotovoltaica-540-kW-Painel-Solar-Microgeracao-MicroGD-Instituto-de-Energia-e-Ambiente2-Foto-Marcos-Santos-USP-Imagens-2.jpg",
+      "data": "2026-12-17T15:23:18.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Parceria entre AXIA Energia e INMET entrega novo centro de previsão do tempo e ampliará em um terço a rede de estações meteorológicas",
-      "link": "https://www.osetoreletrico.com.br/parceria-entre-axia-energia-e-inmet-entrega-novo-centro-de-previsao-do-tempo-e-ampliara-em-um-terco-a-rede-de-estacoes-meteorologicas/",
-      "resumo": "Novo espaço em Brasília é a primeira etapa de um projeto que prevê a instalação de 220 estações meteorológicas automáticas a partir de 2027, com recursos dos fundos dos Programas…",
-      "imagem": "",
-      "data": "2026-12-15T21:15:07.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Argentina e EUA fecham acordos em minerais críticos, energia nuclear, IA e setor espacial",
-      "link": "https://eixos.com.br/internacional/argentina-e-eua-fecham-acordos-em-minerais-criticos-energia-nuclear-ia-e-setor-espacial/",
-      "resumo": "Países assinam dois acordos durante a cúpula do G20 para cooperar em hidrocarbonetos, minerais críticos, energia nuclear, IA e espaço. O post Argentina e EUA fecham acordos em…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Javier-Milei-e-Marco-Rubio-participam-de-assinatura-de-MoU-entre-EUA-e-Argentina-durante-cupula-do-G20-de-2026-em-Miami-Florida-em-15-de-dezembro-Foto-Freddie-Everett-Departamento-de-Estado.jpg",
-      "data": "2026-12-15T21:01:00.000Z",
+      "titulo": "Aneel atende pedido de J&F e suspende prazos para aporte relacionado à usina Araucária II",
+      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/aneel-atende-pedido-de-jf-e-suspende-prazos-para-aporte-relacionado-a-usina-araucaria-ii/",
+      "resumo": "Medida cautelar suspende garantia prévia e manifestação sobre contrato de transmissão até decisão sobre mudança de capacidade e transferência para o Rio O post Aneel atende pedido…",
+      "imagem": "https://uploads.eixos.com.br/2024/08/Usina-Eletrica-a-Gas-de-Araucaria-UEG-Araucaria-no-Parana-Foto-Divulgacao.webp",
+      "data": "2026-12-17T15:12:00.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Grupo Equatorial encerra Operação Equi-cobre 2026 com mais de 10 toneladas de cabos recuperados e 101 prisões em sete estados",
-      "link": "https://www.osetoreletrico.com.br/grupo-equatorial-encerra-operacao-equi-cobre-2026-com-mais-de-10-toneladas-de-cabos-recuperados-e-101-prisoes-em-sete-estados/",
-      "resumo": "Balanço anual registra aumento de 12% nas fiscalizações e queda de 20% nas ocorrências de furto; última edição nacional fiscalizou 66 estabelecimentos e resultou em quatro prisões…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/operacao-equicobre-768x1024.jpeg",
-      "data": "2026-12-15T21:00:07.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Ministro paraguaio vai a Brasília para reunião sobre tarifa de Itaipu",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/ministro-paraguaio-vai-a-brasilia-para-reuniao-sobre-tarifa-de-itaipu/",
-      "resumo": "Entrada da usina de Itaipu O ministro das Relações Exteriores do Paraguai, Rubén Ramírez Lezcano, viaja nesta quarta-feira, 16 de dezembro, a Brasília para participar da reunião…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Entrada-principal-UHE-usina-hidreletrica-Itaipu-Binacional-Foto-Divulgacao.jpg",
-      "data": "2026-12-15T20:36:44.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Cemig reúne especialistas internacionais para debater abertura do Mercado Livre de Energia a milhões de consumidores brasileiros",
-      "link": "https://www.osetoreletrico.com.br/cemig-reune-especialistas-internacionais-para-debater-abertura-do-mercado-livre-de-energia-a-milhoes-de-consumidores-brasileiros/",
-      "resumo": "Encontro realizado em Belo Horizonte apresenta experiências de Portugal e Espanha e discute competitividade, segurança de mercado e liberdade de escolha dos consumidores A abertura…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/Sergio-Lopes-1024x663.jpeg",
-      "data": "2026-12-15T20:20:42.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Importação de módulos fotovoltaicos cai 41% no Brasil até setembro, aponta Greener",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/15/importacao-de-modulos-fotovoltaicos-cai-41-no-brasil-ate-setembro-aponta-greener/",
-      "resumo": "País importou 7,65 GWp nos primeiros nove meses de 2026, ante 13,06 GWp no mesmo período de 2025. Ritmo de retração diminuiu no terceiro trimestre, enquanto o preço médio dos…",
+      "titulo": "Câmara aprova projeto que prevê compartilhamento dos custos de armazenamento de energia em baterias",
+      "link": "https://www.osetoreletrico.com.br/camara-aprova-projeto-que-preve-compartilhamento-dos-custos-de-armazenamento-de-energia-em-baterias/",
+      "resumo": "Proposta estabelece que os custos dos sistemas de armazenamento de energia sejam rateados entre todos os consumidores finais, e não apenas entre os geradores. Texto segue para…",
       "imagem": "",
-      "data": "2026-12-15T19:48:27.000Z",
+      "data": "2026-12-17T14:46:44.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Câmara aprova mudança no rateio dos custos das baterias após pressão do setor",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/17/camara-aprova-mudanca-no-rateio-dos-custos-das-baterias-apos-pressao-do-setor/",
+      "resumo": "Projeto segue para o Senado e prevê a aplicação da regra geral de custeio da reserva de capacidade aos sistemas de armazenamento. Absae cobra apoio do governo à medida, que…",
+      "imagem": "",
+      "data": "2026-12-17T14:45:32.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Aneel dá aval para ONS iniciar cortes automáticos na GD",
-      "link": "https://megawhat.uol.com.br/geracao/micro-e-minigeracao-distribuida/aneel-da-aval-para-ons-iniciar-cortes-automaticos-na-gd/",
-      "resumo": "Sala de Controle do ONS em Recife | Foto: Divulgação A área técnica da Agência Nacional de Energia Elétrica (Aneel) deu aval nesta terça-feira, 15 de dezembro, para que o Operador…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Sala-de-Controle-Centro-de-Operacao-do-Sistema-ONS-Recife2-Foto-Divulgacao-2-scaled-1.jpg",
-      "data": "2026-12-15T19:37:57.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
+      "titulo": "Energia solar e baterias viabilizam fábrica de açaí em comunidade ribeirinha no Amazonas",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/17/energia-solar-e-baterias-viabilizam-fabrica-de-acai-em-comunidade-ribeirinha-no-amazonas/",
+      "resumo": "Microrrede isolada de 49,6 kWp e armazenamento de 165 kWh atende unidade de beneficiamento e estruturas comunitárias em Beruri (AM). Projeto prevê elevar o processamento de açaí de…",
+      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2026/12/Projeto-FAS-Acai-2.jpeg",
+      "data": "2026-12-17T14:09:09.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
     },
     {
-      "titulo": "António Costa: uso da energia como arma é uma das principais ameaças à abundância energética",
-      "link": "https://eixos.com.br/internacional/antonio-costa-uso-da-energia-como-arma-e-uma-das-principais-ameacas-a-abundancia-energetica/",
-      "resumo": "Presidente do Conselho Europeu, António Costa afirmou no G20 que o uso da energia como arma ameaça a abundância energética global e defendeu diversificar fornecedores. O post…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Antonio-Costa-e-eurodeputados-debatem-cupula-da-UE-e-necessidade-de-um-orcamento-ambicioso-para-2028-2034-em-21-de-outubro-de-2026-Foto-Uniao-Europeia-PE-1.jpg",
-      "data": "2026-12-15T19:17:00.000Z",
+      "titulo": "Motoristas de app com carros elétricos e híbridos mais que triplicam em um ano",
+      "link": "https://insideevs.uol.com.br/news/819086/eletricos-hibridos-disparam-motoristas-app/",
+      "resumo": "Número de eletrificados em atividade na 99 saltou de 34 mil para 115,2 mil, antecipando projeções feitas para 2030",
+      "imagem": "https://cdn.motor1.com/images/mgl/L3M4E3/s3/99.jpg",
+      "data": "2026-12-17T14:05:14.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Aneel encaminha ao MME recomendação para renovar concessões de geração da Light",
+      "link": "https://eixos.com.br/energia-eletrica/aneel-encaminha-ao-mme-recomendacao-para-renovar-concessoes-de-geracao-da-light/",
+      "resumo": "Diretoria avaliou que a companhia cumpre os requisitos técnicos para prorrogar outorgas do Complexo de Lajes, Ilha dos Pombos e Santa Branca, que vencem em 2028 O post Aneel…",
+      "imagem": "https://uploads.eixos.com.br/2025/11/Fachada-da-sede-e-do-Centro-Cultural-Light-na-avenida-Marechal-Floriano-no-centro-do-Rio-Foto-Fulviusbsas-Wiki-Commons.jpg",
+      "data": "2026-12-17T13:11:18.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Acesso à rede e contratos de energia definem competitividade de data centers no Brasil",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/15/acesso-a-rede-e-contratos-de-energia-definem-competitividade-de-data-centers-no-brasil/",
-      "resumo": "Disponibilidade de conexão e previsibilidade dos custos de eletricidade são determinantes para a avaliação dos ativos por investidores. Expansão da infraestrutura digital abre…",
-      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2026/12/Thales-Souza-vice-presidente-da-ADVISIA-Investimentos-1024x683.png",
-      "data": "2026-12-15T17:44:12.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
+      "titulo": "Licenciamento ambiental pode ser desafio para baterias vencedoras do LRCap",
+      "link": "https://megawhat.uol.com.br/armazenamento/licenciamento-ambiental-pode-ser-desafio-para-baterias-vencedoras-do-lrcap/",
+      "resumo": "Baterias associadas a painéis solares A Empresa de Pesquisa Energética (EPE) avalia que o licenciamento ambiental pode representar um desafio para os projetos de sistemas de…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Simulacao-de-baterias-e-paineis-solares_foto_8minute-Solar-Energy-5.jpg",
+      "data": "2026-12-17T12:38:51.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Usina solar de 1,39 MWp vai abastecer rede de eletropostos públicos no Espírito Santo",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/15/usina-solar-de-139-mwp-vai-abastecer-rede-de-eletropostos-publicos-no-espirito-santo/",
-      "resumo": "Projeto prevê instalação de pontos de recarga para veículos elétricos na Defensoria Pública e em outras unidades estaduais, utilizando excedentes de geração fotovoltaica do…",
+      "titulo": "Aneel suspende prazo para J&F aportar garantia por térmica do LRCap",
+      "link": "https://megawhat.uol.com.br/leiloes/aneel-suspende-prazo-para-jf-aportar-garantia-por-termica-do-lrcap/",
+      "resumo": "UTE Araucária / Crédito: Âmbar Energia, do grupo J&F (Divulgação) A Agência Nacional de Energia Elétrica (Aneel) concedeu nesta quarta-feira, 16 de dezembro, uma medida cautelar à…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/07/XQLv85CR-UTE-Araucaria.-Credito-Ambar-Energia-Divulgacao.jpg",
+      "data": "2026-12-17T12:30:00.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Câmara reduz PL das Baterias à proposta original de rateio de custos",
+      "link": "https://eixos.com.br/energia-eletrica/com-apoio-do-governo-camara-reduz-pl-das-baterias-a-divisao-do-custo-das-baterias/",
+      "resumo": "Plenário trocou o texto do relator, Danilo Forte, pela versão original de Arnaldo Jardim, que divide com os consumidores o custo das baterias e deixa de fora o ressarcimento às…",
+      "imagem": "https://uploads.eixos.com.br/2024/12/Danilo-Forte-a-tribuna-do-plenario-participa-de-sessao-para-discussao-e-votacao-de-propostas-na-Camara-em-10-7-2024-Foto-Mario-Agra_Camara-dos-Deputados.jpg",
+      "data": "2026-12-17T01:18:44.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Brasil registra ganho de 15,5% em eficiência energética em 20 anos, aponta Atlas da EPE",
+      "link": "https://www.osetoreletrico.com.br/brasil-registra-ganho-de-155-em-eficiencia-energetica-em-20-anos-aponta-atlas-da-epe/",
+      "resumo": "O Brasil apresentou um ganho de 15,5% em eficiência energética entre 2005 e 2025, segundo o Atlas da Eficiência Energética Brasil 2026, publicado pela Empresa de Pesquisa…",
+      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-50.png",
+      "data": "2026-12-16T20:42:05.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Natal Seguro: distribuidoras de energia alertam para riscos de choques elétricos e incêndios com decorações natalinas",
+      "link": "https://www.osetoreletrico.com.br/natal-seguro-distribuidoras-de-energia-alertam-para-riscos-de-choques-eletricos-e-incendios-com-decoracoes-natalinas/",
+      "resumo": "Grupo Equatorial, Enel, Energisa, Neoenergia e Abradee reúnem orientações para a instalação segura de pisca-piscas e enfeites elétricos, a prevenção de acidentes domésticos e o…",
       "imagem": "",
-      "data": "2026-12-15T14:52:12.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
+      "data": "2026-12-16T19:40:45.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Na contramão dos SUVs, BMW prepara nova perua elétrica de até 810 cv",
+      "link": "https://insideevs.uol.com.br/news/819078/bmw-i3-perua-imagens-patente/",
+      "resumo": "Imagens de patente revelam o visual da i3 Touring, que também terá uma configuração esportiva desenvolvida pela divisão M",
+      "imagem": "https://cdn.motor1.com/images/mgl/AkOrQN/s3/bmw-i3-touring-patent-image.jpg",
+      "data": "2026-12-16T15:48:01.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
     },
     {
       "titulo": "Avaliação: Toyota Hilux elétrica é mais confortável, mas perde capacidade de trabalho",
@@ -107,33 +134,6 @@
       "imagem": "https://cdn.motor1.com/images/mgl/1ZPOKM/s3/toyota-hilux-bev-2026-im-test.jpg",
       "data": "2026-12-15T14:39:45.000Z",
       "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Tesouro certifica condições para emissão de até 10 bilhões de yuans em Panda Bonds",
-      "link": "https://eixos.com.br/internacional/tesouro-certifica-condicoes-para-emissao-de-ate-10-bilhoes-de-yuans-em-panda-bonds/",
-      "resumo": "Expectativa é abrir uma nova fonte de recursos para financiar projetos ligados à transição energética O post Tesouro certifica condições para emissão de até 10 bilhões de yuans em…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Lula-e-Xi-Jinping-durante-a-cerimonia-de-assinatura-de-atos-no-Palacio-do-Povo-em-Pequim-na-China-em-13-de-maio-de-2025-Foto-Ricardo-Stuckert-PR.jpg",
-      "data": "2026-12-15T11:12:37.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "China quer aumentar a segurança das baterias de elétricos e híbridos; veja como",
-      "link": "https://insideevs.uol.com.br/news/818751/china-quer-aumentar-seguranca-baterias/",
-      "resumo": "Proposta prevê testes de impacto mais detalhados e maior resistência a incêndios",
-      "imagem": "https://cdn.motor1.com/images/mgl/9mW2bl/s3/byd-atto-2-dm-i-no-euro-ncap-1.jpg",
-      "data": "2026-12-14T13:18:50.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Vai comprar um carro elétrico usado? Veja o que você deve prestar muita atenção",
-      "link": "https://abve.org.br/vai-comprar-um-carro-eletrico-usado-saiba-o-que-voce-deve-saber/?utm_source=rss&utm_medium=rss&utm_campaign=vai-comprar-um-carro-eletrico-usado-saiba-o-que-voce-deve-saber",
-      "resumo": "Estado de saúde da bateria, histórico de manutenção, garantia e condições de recarga estão entre os principais pontos que o consumidor deve avaliar antes de adquirir um veículo…",
-      "imagem": "",
-      "data": "2026-12-13T16:45:32.000Z",
-      "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
     }
   ],
