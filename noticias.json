@@ -1,14 +1,77 @@
 {
-  "atualizadoEm": "2026-12-18T15:32:58.403Z",
+  "atualizadoEm": "2026-12-19T14:50:48.961Z",
   "setor": [
     {
-      "titulo": "Tarifa de energia supera inflação prevista e sobe 9,3% em 2026",
-      "link": "https://megawhat.uol.com.br/regulacao/tarifa-de-energia-supera-inflacao-prevista-e-sobe-93-em-2026/",
-      "resumo": "Conta de luz / Crédito: Marcus Santos (USP) As tarifas de energia elétrica subiram, em média, 9,3% no Brasil em 2026, ante uma inflação de 5,2% projetada para o ano pelo Índice…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Fatura-de-energia-conta-de-luz-Foto-Marcus-Santos-USP-Imagens-CC-15.jpg",
-      "data": "2026-12-18T15:15:58.000Z",
+      "titulo": "ABVE e Sindicato do ABC unem-se para levar a eletromobilidade aos trabalhadores",
+      "link": "https://abve.org.br/abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores",
+      "resumo": "O presidente da ABVE, Ricardo Bastos, e o novo presidente do Sindicato dos Metalúrgicos do ABC, Wellington Damasceno, reuniram-se esta semana em São Bernardo do Campo e combinaram…",
+      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/Sindicato-001-1-300x297.jpg",
+      "data": "2026-12-18T21:31:34.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Eneva realiza primeiro acendimento da turbina da UTE Azulão II, do Complexo no Amazonas",
+      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/eneva-realiza-primeiro-acendimento-da-turbina-da-ute-azulao-ii-do-complexo-no-amazonas/",
+      "resumo": "Primeiro acendimento da turbina a gás marca transição para testes operacionais da usina de 590 MW em Silves (AM), com operação comercial prevista para julho de 2027 e modelo R2W O…",
+      "imagem": "https://uploads.eixos.com.br/2024/08/Primeiro-gas-do-projeto-de-Azulao-e-produzido-para-comissionamento-da-Unidade-de-Tratamento-Primario-Foto-Cortesia-Eneva.jpg",
+      "data": "2026-12-18T20:15:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Revisão das tarifas de transporte de gás esbarra em novo impasse na ANP",
+      "link": "https://megawhat.uol.com.br/oleo-e-gas/revisao-das-tarifas-de-transporte-de-gas-esbarra-em-novo-impasse-na-anp/",
+      "resumo": "Imagem de gasoduto. Redes da NTS e da TAG têm interconexão em operação Uma divergência entre os diretores da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) sobre…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/gasoduto-640x360_Foto_Engie_TAG-1.jpg",
+      "data": "2026-12-18T19:41:54.000Z",
       "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Vai e vem na Justiça trava desligamento de comercializadoras inadimplentes",
+      "link": "https://megawhat.uol.com.br/regulacao/vai-e-vem-na-justica-trava-desligamento-de-comercializadoras-inadimplentes/",
+      "resumo": "A tentativa de retirar comercializadoras inadimplentes do mercado de energia tem esbarrado em sucessivas decisões judiciais, em uma disputa sobre os limites das proteções…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lampada_Inovacao_Foto-Nejc-Soklic-on-Unsplash-18.jpg",
+      "data": "2026-12-18T19:06:48.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "A internacionalização da Petrobras como vetor da integração latino-americana",
+      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/a-internacionalizacao-da-petrobras-como-vetor-da-integracao-latino-americana/",
+      "resumo": "Por: Fernanda Brozoski Após concentrar suas operações no Brasil por quase dez anos, a Petrobras iniciou um novo ciclo de internacionalização, movimento retomado a partir de 2023…",
+      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/Thumb-Opiniao-da-Comunidade-V2-Azul-e-Roxo-1.png",
+      "data": "2026-12-18T18:59:31.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "GM anuncia aquisição da PACE e investimento adicional de R$ 1,4 bilhão no Brasil",
+      "link": "https://abve.org.br/general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil",
+      "resumo": "A General Motors anuncia um acordo para adquirir a PACE (Planta Automotiva do Ceará), localizada em Horizonte, no Ceará, onde já são produzidos os modelos Chevrolet Spark EUV…",
+      "imagem": "",
+      "data": "2026-12-18T18:42:27.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Tarifa de energia sobe 9,3% em 2026 e fica acima da inflação, pressionada pela CDE",
+      "link": "https://eixos.com.br/energia-eletrica/tarifa-de-energia-sobe-93-em-2026-e-fica-acima-da-inflacao-pressionada-pela-cde/",
+      "resumo": "Subsídios na conta de luz somam R$ 57,14 bilhões em 12 meses, aponta boletim divulgado pela Aneel nesta sexta-feira (18/12) O post Tarifa de energia sobe 9,3% em 2026 e fica acima…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/Conta-de-luz-incluindo-valor-de-bandeira-vermelha-de-escassez-hidrica-Foto-Agencia-Brasil.jpg",
+      "data": "2026-12-18T17:11:24.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Ônibus elétrico da UFSC completa 10 anos com mais de 180 mil km rodados movidos a energia solar",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/18/onibus-eletrico-da-ufsc-completa-10-anos-com-mais-de-180-mil-km-rodados-movidos-a-energia-solar/",
+      "resumo": "Primeiro ônibus 100% elétrico do país abastecido exclusivamente por energia solar já realizou cerca de 50 mil embarques, e suas baterias originais ganham agora uma segunda vida na…",
+      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2026/12/eBus_UFSC_01-819x1024.png",
+      "data": "2026-12-18T17:08:22.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
     },
     {
       "titulo": "Vai viajar de carro elétrico nas férias? Veja como planejar o trajeto e evitar imprevistos",
@@ -29,24 +92,6 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Raízen conclui recuperação extrajudicial após nove meses de restruturação",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/empresas/raizen-conclui-recuperacao-extrajudicial-apos-nove-meses-de-restruturacao/",
-      "resumo": "Planta de etanol de segunda geração da Raízen A Raízen anunciou que concluirá nesta sexta-feira, 18 de dezembro, seu processo de recuperação extrajudicial, iniciado em março deste…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/07/Planta-E2G-Bioparque-Bonfim-Etanol.-Foto-Tauan-Alencar-MME.jpg",
-      "data": "2026-12-18T12:59:35.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Hidrelétricas do rio Paraná terão novas regras para preservar reservatórios",
-      "link": "https://megawhat.uol.com.br/destaques-do-diario/hidreletricas-do-rio-parana-terao-novas-regras-para-preservar-reservatorios/",
-      "resumo": "Hidrelétrica de Jupiá / Crédito: CTG Brasil Norma para Jupiá e Porto Primavera entra em vigor em fevereiro de 2027 e prevê reduções adicionais das vazões mínimas diante de riscos à…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/02/Hidreletrica-de-Jupia_Foto_CTG.jpg",
-      "data": "2026-12-18T12:35:05.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
       "titulo": "América Latina e Caribe devem gerar 64,7% da eletricidade com renováveis em 2026 e Brasil alcança 90,9%",
       "link": "https://www.pv-magazine-brasil.com/2026/12/18/america-latina-e-caribe-devem-gerar-647-da-eletricidade-com-renovaveis-em-2026-e-brasil-alcanca-909/",
       "resumo": "Participação das fontes renováveis na região é quase o dobro da média mundial, de 33,8%. Brasil está entre os países com maior índice, ao lado de Paraguai, Uruguai e Costa Rica. Os…",
@@ -65,38 +110,11 @@
       "categoria": "Energia Solar"
     },
     {
-      "titulo": "Onyx conclui instalação de 16,64 kW em vidros fotovoltaicos em edifício histórico na Espanha",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/18/onyx-completes-16-64-kw-solar-glass-installation-at-historic-building-in-spain/",
-      "resumo": "A fabricante espanhola especializada em fotovoltaica integrada a edificações (BIPV) forneceu 491 m² de vidro fotovoltaico semitransparente para a reforma de um edifício do século…",
-      "imagem": "",
-      "data": "2026-12-18T10:05:14.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "Renováveis pressionam Senado para aprovar PL das Baterias",
       "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/renovaveis-pressionam-senado-para-aprovar-pl-das-baterias/",
       "resumo": "Câmara aprova PL das Baterias e texto vai ao Senado. Associações tentam articular votação antes do recesso O post Renováveis pressionam Senado para aprovar PL das Baterias apareceu…",
       "imagem": "https://uploads.eixos.com.br/2026/12/55711648297_7a81cbdba6_b.jpg",
       "data": "2026-12-17T21:03:57.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "ONS define diretrizes para corte automático de geração distribuída",
-      "link": "https://eixos.com.br/energia-eletrica/ons-define-diretrizes-para-corte-automatico-de-geracao-distribuida/",
-      "resumo": "Esquema Regional de Alívio de Geração (Erag) vaia abranger 3 GW de minigeração em 15 distribuidoras e será acionado como último recurso contra excesso de energia no SIN O post ONS…",
-      "imagem": "https://uploads.eixos.com.br/2025/06/Paineis-solares-fotovoltaicos-instalados-sobre-telhado-de-residencia-Foto-schropferoval_Pixabay.jpg",
-      "data": "2026-12-17T18:25:49.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel prorroga até fim de 2028 programa que permite ‘contratar’ redução de demanda por energia",
-      "link": "https://eixos.com.br/energia-eletrica/aneel-prorroga-ate-fim-de-2028-programa-que-permite-contratar-reducao-de-demanda-por-energia/",
-      "resumo": "Aneel prorroga até dezembro de 2028 o programa de Resposta da Demanda, que remunera indústrias por reduzir consumo em horários de pico O post Aneel prorroga até fim de 2028…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Diretoria-colegiada-da-Aneel-durante-a-2a-reuniao-publica-extraordinaria-de-2026-em-22-de-junho-de-2026-Foto-Alain-Aneel.jpg",
-      "data": "2026-12-17T15:41:00.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
     },
@@ -117,24 +135,6 @@
       "data": "2026-12-17T14:05:14.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Brasil registra ganho de 15,5% em eficiência energética em 20 anos, aponta Atlas da EPE",
-      "link": "https://www.osetoreletrico.com.br/brasil-registra-ganho-de-155-em-eficiencia-energetica-em-20-anos-aponta-atlas-da-epe/",
-      "resumo": "O Brasil apresentou um ganho de 15,5% em eficiência energética entre 2005 e 2025, segundo o Atlas da Eficiência Energética Brasil 2026, publicado pela Empresa de Pesquisa…",
-      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-50.png",
-      "data": "2026-12-16T20:42:05.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Natal Seguro: distribuidoras de energia alertam para riscos de choques elétricos e incêndios com decorações natalinas",
-      "link": "https://www.osetoreletrico.com.br/natal-seguro-distribuidoras-de-energia-alertam-para-riscos-de-choques-eletricos-e-incendios-com-decoracoes-natalinas/",
-      "resumo": "Grupo Equatorial, Enel, Energisa, Neoenergia e Abradee reúnem orientações para a instalação segura de pisca-piscas e enfeites elétricos, a prevenção de acidentes domésticos e o…",
-      "imagem": "",
-      "data": "2026-12-16T19:40:45.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
     }
   ],
   "newsletter": []
