@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-19T14:50:48.961Z",
+  "atualizadoEm": "2026-12-20T15:00:13.073Z",
   "setor": [
+    {
+      "titulo": "Hyundai Nexo roda 1.469 km sem abastecer e entra para o Guinness",
+      "link": "https://insideevs.uol.com.br/news/819488/hyundai-nexo-hidrogenio-recorde-guinness/",
+      "resumo": "Nova geração de SUV da Hyundai bate recorde mundial de autonomia e supera Toyota",
+      "imagem": "https://cdn.motor1.com/images/mgl/y21L2l/s3/hyundai-nexo-2027.jpg",
+      "data": "2026-12-20T13:00:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "ABVE e Sindicato do ABC unem-se para levar a eletromobilidade aos trabalhadores",
       "link": "https://abve.org.br/abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores",
@@ -126,15 +135,6 @@
       "data": "2026-12-17T14:46:44.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Motoristas de app com carros elétricos e híbridos mais que triplicam em um ano",
-      "link": "https://insideevs.uol.com.br/news/819086/eletricos-hibridos-disparam-motoristas-app/",
-      "resumo": "Número de eletrificados em atividade na 99 saltou de 34 mil para 115,2 mil, antecipando projeções feitas para 2030",
-      "imagem": "https://cdn.motor1.com/images/mgl/L3M4E3/s3/99.jpg",
-      "data": "2026-12-17T14:05:14.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
