@@ -1,6 +1,78 @@
 {
-  "atualizadoEm": "2026-12-20T15:00:13.073Z",
+  "atualizadoEm": "2026-12-21T18:32:25.483Z",
   "setor": [
+    {
+      "titulo": "Monitoramento de usina flutuante urbana aponta dejetos de aves como principal desafio de desempenho",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/21/monitoramento-de-usina-flutuante-urbana-aponta-dejetos-de-aves-como-principal-desafio-de-desempenho/",
+      "resumo": "Na coluna mensal do INCT-DAESF, os destaques de workshop no IEE-USP que reuniu resultados de campo sobre sujidade, temperatura e degradação e a experiência da indústria com usinas…",
+      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2026/12/image-35.png",
+      "data": "2026-12-21T18:27:03.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Entre a fábrica e o destino: os desafios logísticos por trás dos grandes equipamentos elétricos",
+      "link": "https://www.osetoreletrico.com.br/entre-a-fabrica-e-o-destino-os-desafios-logisticos-por-tras-dos-grandes-equipamentos-eletricos/",
+      "resumo": "Transporte de transformadores, geradores e outros componentes de grande porte exige planejamento de engenharia, estudos de rota, autorizações especiais e operações multimodais…",
+      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-54-1024x473.png",
+      "data": "2026-12-21T17:44:08.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Grupo Setta completa 30 anos acompanhando a evolução do mercado elétrico e industrial",
+      "link": "https://www.osetoreletrico.com.br/grupo-setta-completa-30-anos-acompanhando-a-evolucao-do-mercado-eletrico-e-industrial/",
+      "resumo": "Fundado em Patos de Minas, grupo expandiu sua atuação da distribuição de materiais elétricos à fabricação de equipamentos, engenharia e desenvolvimento de soluções digitais Em…",
+      "imagem": "https://www.osetoreletrico.com.br/wp-content/uploads/2026/12/image-56.png",
+      "data": "2026-12-21T17:44:00.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Do espaço à rede elétrica: o uso de satélites e sensoriamento remoto na gestão dos sistemas de energia",
+      "link": "https://www.osetoreletrico.com.br/do-espaco-a-rede-eletrica-o-uso-de-satelites-e-sensoriamento-remoto-na-gestao-dos-sistemas-de-energia/",
+      "resumo": "A integração de imagens orbitais, inteligência artificial e sistemas de gestão de energia inaugura uma nova perspectiva para a eficiência operacional, a confiabilidade e a…",
+      "imagem": "",
+      "data": "2026-12-21T17:43:50.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Projeções para curtailment de solares no Nordeste em 2029 variam de 14% a 29%",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/21/projecoes-para-curtailment-de-solares-no-nordeste-em-2029-variam-de-14-a-29/",
+      "resumo": "As novas regras sobre curtailment, a REN 1170, tem um efeito positivo ao distribuir as perdas de forma mais equitativa. No entanto, não resolve a falta de previsibilidade e a alta…",
+      "imagem": "",
+      "data": "2026-12-21T17:29:37.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Retrospectiva 2026: Armazenamento cresce 23% no segmento C&I em 2026",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/21/retrospectiva-2026-armazenamento-cresce-23-no-segmento-ci-em-2026/",
+      "resumo": "Contratação de sistemas BESS em média tensão deve alcançar 511 MWh no ano, segundo a Greener. Varejo, hotelaria, agroindústria, edifícios comerciais e instituições já adotam…",
+      "imagem": "",
+      "data": "2026-12-21T13:30:32.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Já testamos: novo Renault Megane E-Tech atualiza o que já era bom contra chineses",
+      "link": "https://insideevs.uol.com.br/reviews/819248/renault-megane-etech-teste-2027/",
+      "resumo": "Elétrico mantém os 220 cv, chega a 500 km no ciclo WLTP e recarrega de 15% a 80% em 24 minutos; mas deve ficar longe do Brasil",
+      "imagem": "https://cdn.motor1.com/images/mgl/8A0yN3/s3/renault-megane-e-tech-electrico-2027-primera-prueba.jpg",
+      "data": "2026-12-21T12:00:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Baterias a R$ 879, gás a R$ 2.420: o custo de separar as tecnologias nos leilões de capacidade",
+      "link": "https://eixos.com.br/politica/baterias-a-879-reais-gas-a-2-420-reais-o-custo-de-separar-as-tecnologias-nos-leiloes-de-capacidade/",
+      "resumo": "Baterias contratadas a R$ 879/kW.ano e térmicas a gás a R$ 2.420/kW.ano: a reserva de mercado por tecnologia no leilão de capacidade custou caro ao consumidor, escreve Erik Rego O…",
+      "imagem": "https://uploads.eixos.com.br/2026/12/Erik-Rego-e-professor-de-Mercados-de-Energia-da-Escola-Politecnica-da-Universidade-de-Sao-Paulo-%E2%80%94-USP-Foto-Divulgacao.jpg",
+      "data": "2026-12-21T09:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
     {
       "titulo": "Hyundai Nexo roda 1.469 km sem abastecer e entra para o Guinness",
       "link": "https://insideevs.uol.com.br/news/819488/hyundai-nexo-hidrogenio-recorde-guinness/",
@@ -29,33 +101,6 @@
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Revisão das tarifas de transporte de gás esbarra em novo impasse na ANP",
-      "link": "https://megawhat.uol.com.br/oleo-e-gas/revisao-das-tarifas-de-transporte-de-gas-esbarra-em-novo-impasse-na-anp/",
-      "resumo": "Imagem de gasoduto. Redes da NTS e da TAG têm interconexão em operação Uma divergência entre os diretores da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) sobre…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/gasoduto-640x360_Foto_Engie_TAG-1.jpg",
-      "data": "2026-12-18T19:41:54.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Vai e vem na Justiça trava desligamento de comercializadoras inadimplentes",
-      "link": "https://megawhat.uol.com.br/regulacao/vai-e-vem-na-justica-trava-desligamento-de-comercializadoras-inadimplentes/",
-      "resumo": "A tentativa de retirar comercializadoras inadimplentes do mercado de energia tem esbarrado em sucessivas decisões judiciais, em uma disputa sobre os limites das proteções…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lampada_Inovacao_Foto-Nejc-Soklic-on-Unsplash-18.jpg",
-      "data": "2026-12-18T19:06:48.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "A internacionalização da Petrobras como vetor da integração latino-americana",
-      "link": "https://megawhat.uol.com.br/opiniao-da-comunidade/a-internacionalizacao-da-petrobras-como-vetor-da-integracao-latino-americana/",
-      "resumo": "Por: Fernanda Brozoski Após concentrar suas operações no Brasil por quase dez anos, a Petrobras iniciou um novo ciclo de internacionalização, movimento retomado a partir de 2023…",
-      "imagem": "https://megawhat.uol.com.br/uploads.megawhat.energy/uploads/2026/12/Thumb-Opiniao-da-Comunidade-V2-Azul-e-Roxo-1.png",
-      "data": "2026-12-18T18:59:31.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
       "titulo": "GM anuncia aquisição da PACE e investimento adicional de R$ 1,4 bilhão no Brasil",
       "link": "https://abve.org.br/general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil",
       "resumo": "A General Motors anuncia um acordo para adquirir a PACE (Planta Automotiva do Ceará), localizada em Horizonte, no Ceará, onde já são produzidos os modelos Chevrolet Spark EUV…",
@@ -74,15 +119,6 @@
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Ônibus elétrico da UFSC completa 10 anos com mais de 180 mil km rodados movidos a energia solar",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/18/onibus-eletrico-da-ufsc-completa-10-anos-com-mais-de-180-mil-km-rodados-movidos-a-energia-solar/",
-      "resumo": "Primeiro ônibus 100% elétrico do país abastecido exclusivamente por energia solar já realizou cerca de 50 mil embarques, e suas baterias originais ganham agora uma segunda vida na…",
-      "imagem": "https://www.pv-magazine-brasil.com/wp-content/uploads/2026/12/eBus_UFSC_01-819x1024.png",
-      "data": "2026-12-18T17:08:22.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "Vai viajar de carro elétrico nas férias? Veja como planejar o trajeto e evitar imprevistos",
       "link": "https://insideevs.uol.com.br/news/819406/dicas-viagem-carro-eletrico-brasil/",
       "resumo": "Frota eletrificada cresce, rede de recarga se expande e viagens ficam mais viáveis, mas planejamento continua importante",
@@ -99,42 +135,6 @@
       "data": "2026-12-18T13:36:20.000Z",
       "fonte": "ABVE",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "América Latina e Caribe devem gerar 64,7% da eletricidade com renováveis em 2026 e Brasil alcança 90,9%",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/18/america-latina-e-caribe-devem-gerar-647-da-eletricidade-com-renovaveis-em-2026-e-brasil-alcanca-909/",
-      "resumo": "Participação das fontes renováveis na região é quase o dobro da média mundial, de 33,8%. Brasil está entre os países com maior índice, ao lado de Paraguai, Uruguai e Costa Rica. Os…",
-      "imagem": "",
-      "data": "2026-12-18T12:09:45.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Preços de módulos solares chineses permanecem estáveis apesar da queda nos preços de células e wafers",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/18/precos-de-modulos-solares-chineses-permanecem-estaveis-apesar-da-queda-nos-precos-de-celulas-e-wafers/",
-      "resumo": "Em sua atualização semanal para a pv magazine, a OPIS, empresa da Dow Jones, apresenta um panorama das principais tendências de preços da indústria fotovoltaica global.",
-      "imagem": "",
-      "data": "2026-12-18T12:08:50.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Renováveis pressionam Senado para aprovar PL das Baterias",
-      "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/renovaveis-pressionam-senado-para-aprovar-pl-das-baterias/",
-      "resumo": "Câmara aprova PL das Baterias e texto vai ao Senado. Associações tentam articular votação antes do recesso O post Renováveis pressionam Senado para aprovar PL das Baterias apareceu…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/55711648297_7a81cbdba6_b.jpg",
-      "data": "2026-12-17T21:03:57.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Câmara aprova projeto que prevê compartilhamento dos custos de armazenamento de energia em baterias",
-      "link": "https://www.osetoreletrico.com.br/camara-aprova-projeto-que-preve-compartilhamento-dos-custos-de-armazenamento-de-energia-em-baterias/",
-      "resumo": "Proposta estabelece que os custos dos sistemas de armazenamento de energia sejam rateados entre todos os consumidores finais, e não apenas entre os geradores. Texto segue para…",
-      "imagem": "",
-      "data": "2026-12-17T14:46:44.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
     }
   ],
   "newsletter": []
