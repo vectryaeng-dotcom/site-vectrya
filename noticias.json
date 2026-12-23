@@ -1,6 +1,96 @@
 {
-  "atualizadoEm": "2026-12-22T16:26:46.667Z",
+  "atualizadoEm": "2026-12-23T16:14:09.415Z",
   "setor": [
+    {
+      "titulo": "Queda de pipa em subestação deixa 600 mil sem energia em SP",
+      "link": "https://megawhat.uol.com.br/distribuicao/queda-de-pipa-em-subestacao-deixa-600-mil-sem-energia-em-sp/",
+      "resumo": "Necessidade adicional de potência de 4 GW seria contratada no leilão de reserva de capacidade, no produto com entrega em setembro de 2025. A queda de uma pipa no sistema de…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lampada-no-escuro_Photo-by-Rodion-Kutsaev-on-Unsplash-16.jpg",
+      "data": "2026-12-23T15:46:01.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Petrobras prorroga apuração da política de preços de diesel e gasolina de 2026",
+      "link": "https://megawhat.uol.com.br/combustiveis/petrobras-prorroga-apuracao-da-politica-de-precos-de-diesel-e-gasolina-de-2026/",
+      "resumo": "Abastecimento em posto de combustível. A Petrobras prorrogará, por até seis meses, o período de apuração da execução de sua estratégia comercial para diesel e gasolina de 2026…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Bomba-posto-gasolina-etanol-distribuicao-Foto-Marcelo-Camargo-Agencia-Brasil-11.jpg",
+      "data": "2026-12-23T15:38:45.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Petrobras contrata nova plataforma e assume 100% de ativos na Bacia de Campos",
+      "link": "https://megawhat.uol.com.br/economia-e-politica/petrobras-contrata-nova-plataforma-e-assume-100-de-ativos-na-bacia-de-campos/",
+      "resumo": "FPSO Anita Garibaldi, da Petrobras, que faz parte da revitalização de Marlim, na bacia de Campos A Petrobras firmou contrato com a Yinson para a construção da plataforma P-88…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/fpso_anita_garibaldi_4.jpg",
+      "data": "2026-12-23T15:35:58.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Diversidade gera inovação, e inovação move a energia",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/23/diversidade-gera-inovacao-e-inovacao-move-a-energia/",
+      "resumo": "No quarto artigo da série “O Futuro da Liderança na Transição Energética”, a Rede MESol aborda a relação entre diversidade, inovação e desempenho, mostrando por que equipes…",
+      "imagem": "",
+      "data": "2026-12-23T14:34:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Como as altas temperaturas afetam os veículos elétricos?",
+      "link": "https://abve.org.br/como-as-altas-temperaturas-afetam-os-veiculos-eletricos/?utm_source=rss&utm_medium=rss&utm_campaign=como-as-altas-temperaturas-afetam-os-veiculos-eletricos",
+      "resumo": "Com a chegada do verão e a elevação das temperaturas em diversas regiões do Brasil, uma dúvida pode surgir: como os veículos elétricos se comportam nos dias de calor intenso? […] O…",
+      "imagem": "",
+      "data": "2026-12-23T14:12:34.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Carros elétricos são um em cada três vendidos na Europa; veja como está o Brasil",
+      "link": "https://insideevs.uol.com.br/news/819906/mercado-eletricos-europa-comparado-brasil/",
+      "resumo": "Elétricos alcançaram participação de 33,5% no mercado europeu em novembro",
+      "imagem": "https://cdn.motor1.com/images/mgl/0eE01z/s3/renault-twingo-e-tech-electric-2026-in-rot.jpg",
+      "data": "2026-12-23T13:03:44.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Sabina, centro de ciência e educação de Santo André (SP), terá usina solar de 529 MWh por ano",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/23/sabina-centro-de-ciencia-e-educacao-de-santo-andre-sp-tera-usina-solar-de-529-mwh-por-ano/",
+      "resumo": "Projeto de R$ 3,98 milhões prevê instalação de sistema fotovoltaico na cobertura, modernização da iluminação e substituição de equipamentos de climatização. Intervenções devem…",
+      "imagem": "",
+      "data": "2026-12-23T12:32:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Distribuidoras australianas suspendem serviços online diante de riscos cibernéticos",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/23/australian-utilities-take-online-portals-offline-amid-cyber-risks/",
+      "resumo": "As distribuidoras de energia elétrica australianas Energex e Ergon Energy Network suspenderam temporariamente o acesso aos portais de consumidores, comercializadoras e prestadores…",
+      "imagem": "",
+      "data": "2026-12-23T10:25:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "VW abre caminho para vender na Europa carros feitos na China",
+      "link": "https://insideevs.uol.com.br/news/819777/diretoria-vw-aceita-tecnologia-chinesa/",
+      "resumo": "Aval para adaptar a eletrônica criada na China abre caminho para renovar carros da gama europeia e trazer novos modelos à linha ID",
+      "imagem": "https://cdn.motor1.com/images/mgl/KbgZwR/s3/volkswagen-unyx-08---xpeng.jpg",
+      "data": "2026-12-22T21:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Após atrasos, Porsche marca estreia do primeiro Boxster elétrico",
+      "link": "https://insideevs.uol.com.br/news/819772/porsche-boxster-data-de-estreia-anunciada/",
+      "resumo": "Conversível será apresentado em 23 de fevereiro de 2027 e abrirá a nova geração da linha 718 antes do Cayman",
+      "imagem": "https://cdn.motor1.com/images/mgl/2N9zXn/s3/porsche-718-boxster-ev-prototype-first-drive-review.jpg",
+      "data": "2026-12-22T16:01:00.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "ONS aponta necessidade de R$ 21,2 bilhões em obras de transmissão até 2031",
       "link": "https://eixos.com.br/energia-eletrica/ons-aponta-necessidade-de-r-212-bilhoes-em-obras-de-transmissao-ate-2031/",
@@ -8,15 +98,6 @@
       "imagem": "https://uploads.eixos.com.br/2026/08/Torre-de-transmissao-de-energia-de-alta-tensao-Foto-Pixabay.jpg",
       "data": "2026-12-22T15:20:29.000Z",
       "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Aneel adia efeitos da reforma tributária no setor elétrico para março",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/aneel-adia-efeitos-da-reforma-tributaria-no-setor-eletrico-para-marco/",
-      "resumo": "Foto: Pexels Aneel já comunicou ONS e CCEE sobre os ajustes na programação da operação e na formação do PLD; decisão do diretor-geral vai formalizar adiamento para março. O post…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/06/Contabilidade-Financas-Calculo-Precos-Foto-Pexels.jpg",
-      "data": "2026-12-22T15:07:59.000Z",
-      "fonte": "MegaWhat",
       "categoria": "Setor Elétrico"
     },
     {
@@ -29,24 +110,6 @@
       "categoria": "Setor Elétrico"
     },
     {
-      "titulo": "Data center e hidrogênio verde integram projetos de R$ 202 bi em ZPEs",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/data-center-e-hidrogenio-verde-integram-projetos-de-r-202-bi-em-zpes/",
-      "resumo": "Complexo Portuário do Pecém (ZPE Pecém) O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), por meio do Conselho Nacional das Zonas de Processamento de…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Complexo-Portuario-do-Pecem.jpg",
-      "data": "2026-12-22T14:13:11.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Nebulosidade fora de época desafia a geração solar em 2026",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/22/nebulosidade-fora-de-epoca-desafia-a-geracao-solar-em-2026/",
-      "resumo": "O balanço de 2026 evidencia diferenças importantes na disponibilidade de recurso solar entre as regiões brasileiras. Enquanto o Norte apresentou resultados amplamente positivos…",
-      "imagem": "",
-      "data": "2026-12-22T14:05:08.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "MME abre consulta para exportar excedentes eólicos e solares e atualiza regras para hidrelétricas e térmicas",
       "link": "https://eixos.com.br/politica/mme-abre-consulta-para-exportar-excedentes-eolicos-e-solares-e-atualiza-regras-para-hidreletricas-e-termicas/",
       "resumo": "Portarias foram publicadas em edição extra do DOU de segunda-feira (21/12) e buscam reduzir cortes de geração O post MME abre consulta para exportar excedentes eólicos e solares e…",
@@ -54,33 +117,6 @@
       "data": "2026-12-22T13:59:21.000Z",
       "fonte": "agência eixos",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "MMGD deve alcançar 73 GW em 2031 e ONS prevê 244 transformações com fluxo reverso no SIN",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/22/mmgd-deve-alcancar-73-gw-em-2031-e-ons-preve-244-transformacoes-com-fluxo-reverso-no-sin/",
-      "resumo": "Sumário Executivo do PAR/PEL 2026 aponta desafios operacionais com a expansão da geração distribuída, detalha novos mecanismos de controle e apresenta mapa inédito de capacidade…",
-      "imagem": "",
-      "data": "2026-12-22T13:54:57.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Governo quer exportar energia solar e eólica para reduzir cortes de geração",
-      "link": "https://megawhat.uol.com.br/politica-energetica/governo-quer-exportar-energia-solar-e-eolica-para-reduzir-cortes-de-geracao/",
-      "resumo": "Gerdau terá autoprodução com a Newave no parque solar Arinos. Modelo em discussão prevê declaração diária de preços pelos geradores; interligações com Argentina e Uruguai têm…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/01/Parque-solar-Arinos-1.jpg",
-      "data": "2026-12-22T13:33:44.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Data centers de IA devem responder por 24% da nova demanda global por armazenamento de energia em 2035",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/22/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
-      "resumo": "Na última década, a demanda global por armazenamento de energia foi impulsionada principalmente pela expansão das fontes solar e eólica, com a implantação inicial de sistemas de…",
-      "imagem": "",
-      "data": "2026-12-22T10:25:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
     },
     {
       "titulo": "Entre a fábrica e o destino: os desafios logísticos por trás dos grandes equipamentos elétricos",
@@ -99,42 +135,6 @@
       "data": "2026-12-21T17:44:00.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Do espaço à rede elétrica: o uso de satélites e sensoriamento remoto na gestão dos sistemas de energia",
-      "link": "https://www.osetoreletrico.com.br/do-espaco-a-rede-eletrica-o-uso-de-satelites-e-sensoriamento-remoto-na-gestao-dos-sistemas-de-energia/",
-      "resumo": "A integração de imagens orbitais, inteligência artificial e sistemas de gestão de energia inaugura uma nova perspectiva para a eficiência operacional, a confiabilidade e a…",
-      "imagem": "",
-      "data": "2026-12-21T17:43:50.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "ABVE e Sindicato do ABC unem-se para levar a eletromobilidade aos trabalhadores",
-      "link": "https://abve.org.br/abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores",
-      "resumo": "O presidente da ABVE, Ricardo Bastos, e o novo presidente do Sindicato dos Metalúrgicos do ABC, Wellington Damasceno, reuniram-se esta semana em São Bernardo do Campo e combinaram…",
-      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/Sindicato-001-1-300x297.jpg",
-      "data": "2026-12-18T21:31:34.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "GM anuncia aquisição da PACE e investimento adicional de R$ 1,4 bilhão no Brasil",
-      "link": "https://abve.org.br/general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil",
-      "resumo": "A General Motors anuncia um acordo para adquirir a PACE (Planta Automotiva do Ceará), localizada em Horizonte, no Ceará, onde já são produzidos os modelos Chevrolet Spark EUV…",
-      "imagem": "",
-      "data": "2026-12-18T18:42:27.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Férias de carro elétrico: cinco dicas para aproveitar a viagem com tranquilidade",
-      "link": "https://abve.org.br/ferias-de-carro-eletrico-cinco-dicas-para-aproveitar-a-viagem-com-tranquilidade/?utm_source=rss&utm_medium=rss&utm_campaign=ferias-de-carro-eletrico-cinco-dicas-para-aproveitar-a-viagem-com-tranquilidade",
-      "resumo": "Com quase 30 mil pontos de recarga públicos e semipúblicos no Brasil, viajar de carro elétrico está se tornando uma experiência cada vez mais prática e conveniente Praia, montanha…",
-      "imagem": "",
-      "data": "2026-12-18T13:36:20.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
