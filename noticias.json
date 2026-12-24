@@ -1,41 +1,68 @@
 {
-  "atualizadoEm": "2026-12-23T16:14:09.415Z",
+  "atualizadoEm": "2026-12-24T16:03:24.849Z",
   "setor": [
     {
-      "titulo": "Queda de pipa em subestação deixa 600 mil sem energia em SP",
-      "link": "https://megawhat.uol.com.br/distribuicao/queda-de-pipa-em-subestacao-deixa-600-mil-sem-energia-em-sp/",
-      "resumo": "Necessidade adicional de potência de 4 GW seria contratada no leilão de reserva de capacidade, no produto com entrega em setembro de 2025. A queda de uma pipa no sistema de…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/Lampada-no-escuro_Photo-by-Rodion-Kutsaev-on-Unsplash-16.jpg",
-      "data": "2026-12-23T15:46:01.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Petrobras prorroga apuração da política de preços de diesel e gasolina de 2026",
-      "link": "https://megawhat.uol.com.br/combustiveis/petrobras-prorroga-apuracao-da-politica-de-precos-de-diesel-e-gasolina-de-2026/",
-      "resumo": "Abastecimento em posto de combustível. A Petrobras prorrogará, por até seis meses, o período de apuração da execução de sua estratégia comercial para diesel e gasolina de 2026…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Bomba-posto-gasolina-etanol-distribuicao-Foto-Marcelo-Camargo-Agencia-Brasil-11.jpg",
-      "data": "2026-12-23T15:38:45.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Petrobras contrata nova plataforma e assume 100% de ativos na Bacia de Campos",
-      "link": "https://megawhat.uol.com.br/economia-e-politica/petrobras-contrata-nova-plataforma-e-assume-100-de-ativos-na-bacia-de-campos/",
-      "resumo": "FPSO Anita Garibaldi, da Petrobras, que faz parte da revitalização de Marlim, na bacia de Campos A Petrobras firmou contrato com a Yinson para a construção da plataforma P-88…",
-      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2024/05/fpso_anita_garibaldi_4.jpg",
-      "data": "2026-12-23T15:35:58.000Z",
-      "fonte": "MegaWhat",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Diversidade gera inovação, e inovação move a energia",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/23/diversidade-gera-inovacao-e-inovacao-move-a-energia/",
-      "resumo": "No quarto artigo da série “O Futuro da Liderança na Transição Energética”, a Rede MESol aborda a relação entre diversidade, inovação e desempenho, mostrando por que equipes…",
+      "titulo": "Retrospectiva 2026: Crédito incentivado e diferentes estratégias de implantação marcam estreia das baterias nos leilões",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/24/retrospectiva-2026-credito-incentivado-e-diferentes-estrategias-de-implantacao-marcam-estreia-das-baterias-nos-leiloes/",
+      "resumo": "A contratação inédita de 3 GW de disponibilidade de potência em sistemas de armazenamento mobilizou R$ 20,4 bilhões em investimentos previstos. Condições diferenciadas de…",
       "imagem": "",
-      "data": "2026-12-23T14:34:00.000Z",
+      "data": "2026-12-24T15:32:38.000Z",
       "fonte": "pv magazine Brasil",
       "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Após estreia das baterias, setor elétrico mira leilão de hidrelétricas reversíveis em 2027",
+      "link": "https://eixos.com.br/energia-eletrica/apos-estreia-das-baterias-setor-eletrico-mira-leilao-de-hidreletricas-reversiveis-em-2027/",
+      "resumo": "Modelo de contratação, regulação e financiamento devem ser alvo de debates nos próximos meses O post Após estreia das baterias, setor elétrico mira leilão de hidrelétricas…",
+      "imagem": "https://uploads.eixos.com.br/2024/09/Webysther_20190718150451_-_Santana_de_Parnaiba-1.jpg",
+      "data": "2026-12-24T15:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Produção de células para BESS em 2026 deve superar em 435 GWh a demanda prevista para 2027",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/24/producao-de-celulas-para-bess-em-2026-deve-superar-em-435-gwh-a-demanda-prevista-para-2027/",
+      "resumo": "Benchmark Mineral Intelligence prevê crescimento de 78% na produção global de células para armazenamento estacionário em 2026, com sinais de acúmulo de estoques na cadeia de…",
+      "imagem": "",
+      "data": "2026-12-24T13:02:00.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Mercado livre de energia entra em 2027 sob expectativa de abertura, mas agentes ainda veem questões pendentes",
+      "link": "https://eixos.com.br/energia-eletrica/mercado-livre-de-energia-entra-em-2027-sob-expectativa-de-abertura-mas-agentes-ainda-veem-questoes-pendentes/",
+      "resumo": "Comercializadoras a reformulam produtos e estratégias de mercado para atender novo perfil de consumidor O post Mercado livre de energia entra em 2027 sob expectativa de abertura…",
+      "imagem": "",
+      "data": "2026-12-24T13:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Bateria que pode baratear elétricos já roda no Brasil",
+      "link": "https://insideevs.uol.com.br/news/819921/bateria-lfp-solucao-eletricos-baratos/",
+      "resumo": "Usada em modelos como Dolphin Mini e Ora 5, química LFP pode cortar 29% do custo de fabricar a bateria, aponta estudo",
+      "imagem": "https://cdn.motor1.com/images/mgl/eoWnjN/s3/gwm-ora-5-ev-br.jpg",
+      "data": "2026-12-24T12:28:38.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "Mercado solar brasileiro entra em nova fase com avanço das baterias e desaceleração da GD",
+      "link": "https://www.pv-magazine-brasil.com/2026/12/24/mercado-solar-brasileiro-entra-em-nova-fase-com-avanco-das-baterias-e-desaceleracao-da-gd/",
+      "resumo": "Balanço da Greener aponta 3 GW de potência contratada nos primeiros leilões de armazenamento, 7,3 GW de novas conexões de geração distribuída e queda de 41% nas importações de…",
+      "imagem": "",
+      "data": "2026-12-24T12:08:28.000Z",
+      "fonte": "pv magazine Brasil",
+      "categoria": "Energia Solar"
+    },
+    {
+      "titulo": "Redata: a conta da indecisão chegou",
+      "link": "https://eixos.com.br/gas-natural/mercado-de-gas/redata-a-conta-da-indecisao-chegou/",
+      "resumo": "Incentivos do Redata perdem validade em 31 de dezembro sem regulamentação, e Brasília ainda disputa se o gás natural pode abastecer data centers enquanto o país perde 5 bilhões de…",
+      "imagem": "https://uploads.eixos.com.br/2026/09/Rafael-Lamastra-Jr.-e-presidente-do-Conselho-de-Administracao-da-Abegas-Foto-Divulgacao.jpeg",
+      "data": "2026-12-24T11:00:00.000Z",
+      "fonte": "agência eixos",
+      "categoria": "Setor Elétrico"
     },
     {
       "titulo": "Como as altas temperaturas afetam os veículos elétricos?",
@@ -56,24 +83,6 @@
       "categoria": "Mobilidade Elétrica"
     },
     {
-      "titulo": "Sabina, centro de ciência e educação de Santo André (SP), terá usina solar de 529 MWh por ano",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/23/sabina-centro-de-ciencia-e-educacao-de-santo-andre-sp-tera-usina-solar-de-529-mwh-por-ano/",
-      "resumo": "Projeto de R$ 3,98 milhões prevê instalação de sistema fotovoltaico na cobertura, modernização da iluminação e substituição de equipamentos de climatização. Intervenções devem…",
-      "imagem": "",
-      "data": "2026-12-23T12:32:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
-      "titulo": "Distribuidoras australianas suspendem serviços online diante de riscos cibernéticos",
-      "link": "https://www.pv-magazine-brasil.com/2026/12/23/australian-utilities-take-online-portals-offline-amid-cyber-risks/",
-      "resumo": "As distribuidoras de energia elétrica australianas Energex e Ergon Energy Network suspenderam temporariamente o acesso aos portais de consumidores, comercializadoras e prestadores…",
-      "imagem": "",
-      "data": "2026-12-23T10:25:00.000Z",
-      "fonte": "pv magazine Brasil",
-      "categoria": "Energia Solar"
-    },
-    {
       "titulo": "VW abre caminho para vender na Europa carros feitos na China",
       "link": "https://insideevs.uol.com.br/news/819777/diretoria-vw-aceita-tecnologia-chinesa/",
       "resumo": "Aval para adaptar a eletrônica criada na China abre caminho para renovar carros da gama europeia e trazer novos modelos à linha ID",
@@ -81,42 +90,6 @@
       "data": "2026-12-22T21:01:00.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "Após atrasos, Porsche marca estreia do primeiro Boxster elétrico",
-      "link": "https://insideevs.uol.com.br/news/819772/porsche-boxster-data-de-estreia-anunciada/",
-      "resumo": "Conversível será apresentado em 23 de fevereiro de 2027 e abrirá a nova geração da linha 718 antes do Cayman",
-      "imagem": "https://cdn.motor1.com/images/mgl/2N9zXn/s3/porsche-718-boxster-ev-prototype-first-drive-review.jpg",
-      "data": "2026-12-22T16:01:00.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "ONS aponta necessidade de R$ 21,2 bilhões em obras de transmissão até 2031",
-      "link": "https://eixos.com.br/energia-eletrica/ons-aponta-necessidade-de-r-212-bilhoes-em-obras-de-transmissao-ate-2031/",
-      "resumo": "Estudo recomenda 5.620 km de novas linhas e 28.080 MVA de transformação; geração distribuída deve saltar para 73,7 GW em 2030 O post ONS aponta necessidade de R$ 21,2 bilhões em…",
-      "imagem": "https://uploads.eixos.com.br/2026/08/Torre-de-transmissao-de-energia-de-alta-tensao-Foto-Pixabay.jpg",
-      "data": "2026-12-22T15:20:29.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "MME prorroga concessões das duas maiores hidrelétricas da Cemig por 30 anos",
-      "link": "https://eixos.com.br/energia-eletrica/mme-prorroga-concessoes-das-duas-maiores-hidreletricas-da-cemig-por-30-anos/",
-      "resumo": "Usinas somam 1.702 MW no Triângulo Mineiro e permanecerão sob operação da companhia até 2057 O post MME prorroga concessões das duas maiores hidrelétricas da Cemig por 30 anos…",
-      "imagem": "https://uploads.eixos.com.br/2026/12/Usina-de-Emborcacao.jpg",
-      "data": "2026-12-22T14:22:55.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "MME abre consulta para exportar excedentes eólicos e solares e atualiza regras para hidrelétricas e térmicas",
-      "link": "https://eixos.com.br/politica/mme-abre-consulta-para-exportar-excedentes-eolicos-e-solares-e-atualiza-regras-para-hidreletricas-e-termicas/",
-      "resumo": "Portarias foram publicadas em edição extra do DOU de segunda-feira (21/12) e buscam reduzir cortes de geração O post MME abre consulta para exportar excedentes eólicos e solares e…",
-      "imagem": "https://uploads.eixos.com.br/2026/09/Linhas-de-transmissao-de-eletricidade-de-alta-tensao-com-predios-em-area-urbana-ao-fundo-Foto-Peter-H-Pixabay.jpg",
-      "data": "2026-12-22T13:59:21.000Z",
-      "fonte": "agência eixos",
-      "categoria": "Setor Elétrico"
     },
     {
       "titulo": "Entre a fábrica e o destino: os desafios logísticos por trás dos grandes equipamentos elétricos",
@@ -135,6 +108,33 @@
       "data": "2026-12-21T17:44:00.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Do espaço à rede elétrica: o uso de satélites e sensoriamento remoto na gestão dos sistemas de energia",
+      "link": "https://www.osetoreletrico.com.br/do-espaco-a-rede-eletrica-o-uso-de-satelites-e-sensoriamento-remoto-na-gestao-dos-sistemas-de-energia/",
+      "resumo": "A integração de imagens orbitais, inteligência artificial e sistemas de gestão de energia inaugura uma nova perspectiva para a eficiência operacional, a confiabilidade e a…",
+      "imagem": "",
+      "data": "2026-12-21T17:43:50.000Z",
+      "fonte": "O Setor Elétrico",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "ABVE e Sindicato do ABC unem-se para levar a eletromobilidade aos trabalhadores",
+      "link": "https://abve.org.br/abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores",
+      "resumo": "O presidente da ABVE, Ricardo Bastos, e o novo presidente do Sindicato dos Metalúrgicos do ABC, Wellington Damasceno, reuniram-se esta semana em São Bernardo do Campo e combinaram…",
+      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/Sindicato-001-1-300x297.jpg",
+      "data": "2026-12-18T21:31:34.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
+    },
+    {
+      "titulo": "GM anuncia aquisição da PACE e investimento adicional de R$ 1,4 bilhão no Brasil",
+      "link": "https://abve.org.br/general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil",
+      "resumo": "A General Motors anuncia um acordo para adquirir a PACE (Planta Automotiva do Ceará), localizada em Horizonte, no Ceará, onde já são produzidos os modelos Chevrolet Spark EUV…",
+      "imagem": "",
+      "data": "2026-12-18T18:42:27.000Z",
+      "fonte": "ABVE",
+      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
