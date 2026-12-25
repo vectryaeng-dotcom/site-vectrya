@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-24T16:03:24.849Z",
+  "atualizadoEm": "2026-12-25T16:11:15.061Z",
   "setor": [
+    {
+      "titulo": "Qual é o carro elétrico mais eficiente do Brasil? Veja o top 10 dos nossos testes em 2026",
+      "link": "https://insideevs.uol.com.br/news/820028/ranking-testes-eletricos-eficientes-2026/",
+      "resumo": "Testes padronizados mostram os elétricos que aproveitaram melhor cada kWh de energia nos trajetos urbanos e rodoviários",
+      "imagem": "https://cdn.motor1.com/images/mgl/vx0kkK/s3/byd-dolphin-mini-gs-2026-br.jpg",
+      "data": "2026-12-25T11:45:22.000Z",
+      "fonte": "InsideEVs Brasil",
+      "categoria": "Mobilidade Elétrica"
+    },
     {
       "titulo": "Retrospectiva 2026: Crédito incentivado e diferentes estratégias de implantação marcam estreia das baterias nos leilões",
       "link": "https://www.pv-magazine-brasil.com/2026/12/24/retrospectiva-2026-credito-incentivado-e-diferentes-estrategias-de-implantacao-marcam-estreia-das-baterias-nos-leiloes/",
@@ -65,6 +74,33 @@
       "categoria": "Setor Elétrico"
     },
     {
+      "titulo": "Conta de luz terá bandeira verde em janeiro",
+      "link": "https://megawhat.uol.com.br/noticias/conta-de-luz-tera-bandeira-verde-em-janeiro/",
+      "resumo": "Bandeira tarifária Foto: Bravo Energia A Agência Nacional de Energia Elétrica (Aneel) acionou a bandeira tarifária verde para o mês de janeiro de 2027, sem cobrança adicional na…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/bandeiras-tarifarias-conta-de-luz-foto-bravo-energia-11.jpg",
+      "data": "2026-12-23T23:25:04.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia",
+      "link": "https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia/",
+      "resumo": "Fachada Petrobras (Divulgação) A Petrobras e a EDF power solutions anunciaram nesta quarta-feira, 23 de dezembro, parceria para a construção de uma usina eólica de 167,4 MW na…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/WacR9Ja6-Fachada-do-Edificio-Sede-da-Petrobras-Edise-Avenida-Chile-Rio-de-Janeiro-Foto-Agencia-Petrobras-Steferson-Faria-Divulgacao-32.jpg",
+      "data": "2026-12-23T21:46:52.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
+      "titulo": "Agentes veem incerteza regulatória na revisão tarifária de transporte de gás",
+      "link": "https://megawhat.uol.com.br/oleo-e-gas/agentes-veem-incerteza-regulatoria-na-revisao-tarifaria-de-transporte-de-gas/",
+      "resumo": "Gasoduto / Crédito: Free Images Agentes do setor de gás natural enviaram correspondência à Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) solicitando audiência…",
+      "imagem": "https://megawhat.uol.com.br/megawhat.uol.com.br/wp-content/uploads/2025/10/Gasoduto-Oleoduto-Dutos-Genericos-Mar-Foto-Free-Images-23-scaled-1.jpg",
+      "data": "2026-12-23T21:00:00.000Z",
+      "fonte": "MegaWhat",
+      "categoria": "Setor Elétrico"
+    },
+    {
       "titulo": "Como as altas temperaturas afetam os veículos elétricos?",
       "link": "https://abve.org.br/como-as-altas-temperaturas-afetam-os-veiculos-eletricos/?utm_source=rss&utm_medium=rss&utm_campaign=como-as-altas-temperaturas-afetam-os-veiculos-eletricos",
       "resumo": "Com a chegada do verão e a elevação das temperaturas em diversas regiões do Brasil, uma dúvida pode surgir: como os veículos elétricos se comportam nos dias de calor intenso? […] O…",
@@ -79,15 +115,6 @@
       "resumo": "Elétricos alcançaram participação de 33,5% no mercado europeu em novembro",
       "imagem": "https://cdn.motor1.com/images/mgl/0eE01z/s3/renault-twingo-e-tech-electric-2026-in-rot.jpg",
       "data": "2026-12-23T13:03:44.000Z",
-      "fonte": "InsideEVs Brasil",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "VW abre caminho para vender na Europa carros feitos na China",
-      "link": "https://insideevs.uol.com.br/news/819777/diretoria-vw-aceita-tecnologia-chinesa/",
-      "resumo": "Aval para adaptar a eletrônica criada na China abre caminho para renovar carros da gama europeia e trazer novos modelos à linha ID",
-      "imagem": "https://cdn.motor1.com/images/mgl/KbgZwR/s3/volkswagen-unyx-08---xpeng.jpg",
-      "data": "2026-12-22T21:01:00.000Z",
       "fonte": "InsideEVs Brasil",
       "categoria": "Mobilidade Elétrica"
     },
@@ -108,33 +135,6 @@
       "data": "2026-12-21T17:44:00.000Z",
       "fonte": "O Setor Elétrico",
       "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "Do espaço à rede elétrica: o uso de satélites e sensoriamento remoto na gestão dos sistemas de energia",
-      "link": "https://www.osetoreletrico.com.br/do-espaco-a-rede-eletrica-o-uso-de-satelites-e-sensoriamento-remoto-na-gestao-dos-sistemas-de-energia/",
-      "resumo": "A integração de imagens orbitais, inteligência artificial e sistemas de gestão de energia inaugura uma nova perspectiva para a eficiência operacional, a confiabilidade e a…",
-      "imagem": "",
-      "data": "2026-12-21T17:43:50.000Z",
-      "fonte": "O Setor Elétrico",
-      "categoria": "Setor Elétrico"
-    },
-    {
-      "titulo": "ABVE e Sindicato do ABC unem-se para levar a eletromobilidade aos trabalhadores",
-      "link": "https://abve.org.br/abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores/?utm_source=rss&utm_medium=rss&utm_campaign=abve-e-sindicato-dos-metalurgicos-do-abc-unem-se-para-levar-a-eletromobilidade-aos-trabalhadores",
-      "resumo": "O presidente da ABVE, Ricardo Bastos, e o novo presidente do Sindicato dos Metalúrgicos do ABC, Wellington Damasceno, reuniram-se esta semana em São Bernardo do Campo e combinaram…",
-      "imagem": "https://abve.org.br/wp-content/uploads/2026/12/Sindicato-001-1-300x297.jpg",
-      "data": "2026-12-18T21:31:34.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
-    },
-    {
-      "titulo": "GM anuncia aquisição da PACE e investimento adicional de R$ 1,4 bilhão no Brasil",
-      "link": "https://abve.org.br/general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil/?utm_source=rss&utm_medium=rss&utm_campaign=general-motors-anuncia-aquisicao-da-pace-e-investimento-adicional-de-r-14-bilhao-no-brasil",
-      "resumo": "A General Motors anuncia um acordo para adquirir a PACE (Planta Automotiva do Ceará), localizada em Horizonte, no Ceará, onde já são produzidos os modelos Chevrolet Spark EUV…",
-      "imagem": "",
-      "data": "2026-12-18T18:42:27.000Z",
-      "fonte": "ABVE",
-      "categoria": "Mobilidade Elétrica"
     }
   ],
   "newsletter": []
